@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "9a617f8e33d8986d36ae984f9c84503166545f109e8cdc8ce8aac9ba6909df6c",
+  "canonical_digest": "e9a4fd76fd7761fe8d502658bdeceaa40598c2dac23c78f163b79b6a434be16c",
   "counts": {
     "not_participating": 5,
     "participating": 0,
@@ -8,7 +8,7 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-28T19:42:38.349152+00:00",
+  "generated_at": "2026-12-28T19:42:40.403328+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 23,
@@ -471,7 +471,7 @@
   "participating": [],
   "repository": "vixttha/PC-Brain",
   "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
-  "source_head": "2047f61b89b69dbdb00de20930be70a5a42e87aa",
+  "source_head": "3d05e22af0fd78626bd8fd7d85918d6c3a88dacd",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -553,24 +553,51 @@
       "context_status": "recorded_current_revision",
       "continuation": [],
       "current_presence": "present",
-      "decision": null,
-      "decision_path": null,
+      "decision": {
+        "actor": "vixttha",
+        "authorization": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only",
+        "basis": "excluded",
+        "branch_id": "br_217417e52a3e49278537dea9c74dd865",
+        "decision_status": "accepted",
+        "evidence": [
+          {
+            "kind": "owner_declaration",
+            "recorded_at": "2026-12-28T19:42:38.349152+00:00",
+            "reference": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only",
+            "revision": "2047f61b89b69dbdb00de20930be70a5a42e87aa",
+            "source": "Owner"
+          }
+        ],
+        "expected_head": "2047f61b89b69dbdb00de20930be70a5a42e87aa",
+        "expected_tip": "20f74915bc4012a26ed89f490bdc7008055281b5",
+        "id": "mem_f51608fe1c0443b89f1a200becfbb22d",
+        "previous_membership_id": null,
+        "reason": "Owner policy: only explicitly authorized current project work scopes participate. System administration and independent infrastructure installation are not project work scopes.",
+        "recorded_at": "2026-12-28T19:42:38.349152+00:00",
+        "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
+        "schema_version": 1,
+        "scope_ids": [],
+        "state": "Not Participating",
+        "workspace_id": "ws_2bfaffd012e04f4d922916bdf3d5eb87"
+      },
+      "decision_path": "workspace/memberships/mem_f51608fe1c0443b89f1a200becfbb22d.json",
       "disposition": "Active",
       "effective_membership": "Unresolved",
       "freshness": "fresh",
       "historical_scopes": [],
       "integration": "Unknown",
-      "membership_history": [],
+      "membership_history": [
+        "workspace/memberships/mem_f51608fe1c0443b89f1a200becfbb22d.json"
+      ],
       "name": "README-HQ",
       "observation_path": "observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json",
       "purpose": "Infrastructure",
       "record_path": "branches/records/br_217417e52a3e49278537dea9c74dd865.json",
-      "recorded_membership": "Unresolved",
+      "recorded_membership": "Not Participating",
       "reports": [],
       "scopes": [],
       "tip": "20f74915bc4012a26ed89f490bdc7008055281b5",
       "uncertainty": [
-        "membership_not_evidenced",
         "metadata_operation_reconciliation_required"
       ]
     },
