@@ -1,23 +1,23 @@
-name: Code Stack review
+name: Code Stack canonical review
 on:
   push:
     branches: [Code-Stack]
     paths: ['.github/workflows/stack-review.yml']
 permissions:
-  contents: read
+  contents: write
 jobs:
   review:
+    if: github.actor == 'vixttha' && github.run_attempt == 1
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           fetch-depth: 0
-          persist-credentials: false
-      - name: Verify binding and run twice
+      - name: Verify and populate
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD^)" = ae725334aca832338cf959e1b4cf62eb0e2d43de
+          test "$(git rev-parse HEAD^)" = 71a25567ec46d3e6e957473b00b64cbfe6719f39
           git fetch https://github.com/vixttha/Code-Stack.git 60546fa78456211b94df660683b11e0e529e7b24
           python3 - <<'PY'
           import json,subprocess
@@ -25,13 +25,17 @@ jobs:
           assert m['target_repository']=='vixttha/PC-Brain' and m['product_branch']=='main'
           for p,v in m['package_files'].items():
               for ref in ['HEAD',m['source_commit']]:
-                  row=subprocess.check_output(['git','ls-tree',ref,'--',p],text=True).split()
-                  assert row[:3]==[v['mode'],'blob',v['sha']],(p,ref,row)
-          print('Verified',len(m['package_files']),'package paths against upstream')
+                  assert subprocess.check_output(['git','ls-tree',ref,'--',p],text=True).split()[:3]==[v['mode'],'blob',v['sha']]
           PY
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = b5abb641336530ffe4e62833374e6007025021fb
+          cat > state/context.json <<'EOF'
+          {"goals":[{"component":".","role":"native","need":"Owner-selected Rust canonical mechanical engine and embeddable library; no mandatory LLM or Python runtime."},{"component":".","role":"cli","need":"Rust JSON-first CLI and native distribution on Windows Linux macOS."},{"component":"dashboard","role":"browser","need":"Future TypeScript dashboard; deferred beyond v0.0.1."}]}
+          EOF
+          cat > /tmp/approvals.json <<'EOF'
+          [{"component":".","role":"native","language":"Rust","action":"adopt","reason":"Owner architecture lock PCB-STACK-001; qualification pending."},{"component":".","role":"cli","language":"Rust","action":"adopt","reason":"Same canonical Rust engine; owner architecture lock."},{"component":".","role":"cli","language":"Go","action":"defer","reason":"Retained qualification alternative, not production dependency."},{"component":"dashboard","role":"browser","language":"TypeScript","action":"adopt","reason":"Owner-approved future dashboard language; implementation deferred."}]
+          EOF
           for out in /tmp/review /tmp/repeat; do
-            python3 tools/stack.py --repo . --ref b5abb641336530ffe4e62833374e6007025021fb --project PC-Brain --template-commit 60546fa78456211b94df660683b11e0e529e7b24 --out "$out"
+            python3 tools/stack.py --repo . --ref b5abb641336530ffe4e62833374e6007025021fb --project PC-Brain --template-commit 60546fa78456211b94df660683b11e0e529e7b24 --context state/context.json --approve /tmp/approvals.json --out "$out"
           done
           diff -r /tmp/review /tmp/repeat
           python3 - <<'PY'
@@ -41,15 +45,15 @@ jobs:
           s=json.loads((p/'code-stack.json').read_text())
           assert r['source_commit']==s['source_commit']=='b5abb641336530ffe4e62833374e6007025021fb'
           assert r['source_repository']==s['source_repository']=='vixttha/PC-Brain'
-          assert s['schema_version']==3 and not s['approved_decisions']
+          assert len(s['approved_decisions'])==4 and all(x['status']=='current' for x in s['approved_decisions'])
           for n,h in r['outputs_sha256'].items():
               assert hashlib.sha256((p/n).read_bytes()).hexdigest()==h
-          print((p/'REPORT.md').read_text())
-          print('PASS deterministic output and receipt binding')
           PY
+          cp /tmp/review/{REPORT.md,code-stack.json,receipt.json} state/
+          git config user.name github-actions
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add state/context.json state/REPORT.md state/code-stack.json state/receipt.json
+          git commit -m 'Record owner-approved Rust-first stack and verified native review'
+          test "$(git ls-remote origin refs/heads/Code-Stack | cut -f1)" = "$GITHUB_SHA"
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = b5abb641336530ffe4e62833374e6007025021fb
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: code-stack-review
-          path: /tmp/review/
-          retention-days: 7
+          git push origin HEAD:refs/heads/Code-Stack
