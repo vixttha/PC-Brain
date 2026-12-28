@@ -1,0 +1,52 @@
+{
+  "canonical_digest": "3b947d406ad356cfd80db03f63510ce4973f4c13050c3b789fb63f5a15e3eb8a",
+  "counts": {
+    "not_participating": 0,
+    "participating": 0,
+    "unresolved": 0
+  },
+  "coverage": "unavailable",
+  "dependency_coverage": "recorded_scope_relationships_only",
+  "freshness": "unavailable",
+  "generated_at": "2026-12-28T18:48:29.928323+00:00",
+  "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
+  "investigation": {
+    "history_count": 0,
+    "latest_event_path": null,
+    "latest_receipt_path": null,
+    "latest_request_path": null,
+    "pending": [],
+    "receipt_count": 0,
+    "request_count": 0
+  },
+  "last_observed_at": null,
+  "last_successful_observation_at": null,
+  "last_successful_observation_id": null,
+  "limitations": [
+    "no observation recorded"
+  ],
+  "not_participating": [],
+  "observation_configuration": {
+    "host_schedule_activation": "unverified",
+    "interval_seconds": null,
+    "mode": "manual"
+  },
+  "observation_id": null,
+  "observation_path": null,
+  "observation_provenance": null,
+  "observation_source": null,
+  "operational_status": {
+    "latest_attempt_complete": false,
+    "live_inventory": "unverified",
+    "live_schedule": "unverified",
+    "pending_operations": 0
+  },
+  "participating": [],
+  "repository": "vixttha/PC-Brain",
+  "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
+  "source_head": "b5abb641336530ffe4e62833374e6007025021fb",
+  "stale_after_seconds": 604800,
+  "unresolved": [],
+  "view_version": 2,
+  "workspace_id": "ws_2bfaffd012e04f4d922916bdf3d5eb87"
+}

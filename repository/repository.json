@@ -1,0 +1,12 @@
+{
+  "canonical_branch": "A.R.C.H",
+  "default_branch": "main",
+  "id": "repo_1ae8049c9b694e22812fccb2628adff0",
+  "installed_at": "2026-12-28T18:48:29.928323+00:00",
+  "provider": "github",
+  "provider_id": 1514849925,
+  "repository": "vixttha/PC-Brain",
+  "schema_version": 1,
+  "source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
+  "workspace_id": "ws_2bfaffd012e04f4d922916bdf3d5eb87"
+}
