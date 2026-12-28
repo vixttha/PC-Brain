@@ -1,0 +1,745 @@
+{
+  "approved_decisions": [
+    {
+      "action": "defer",
+      "approved_at_source": "b5abb641336530ffe4e62833374e6007025021fb",
+      "approved_evidence": "aeba37a15ab9f201a087ceacb0cae5a13e30342a556fd79917641c0b5797f026",
+      "component": ".",
+      "language": "Go",
+      "reason": "Retained qualification alternative, not production dependency.",
+      "role": "cli",
+      "status": "current"
+    },
+    {
+      "action": "adopt",
+      "approved_at_source": "b5abb641336530ffe4e62833374e6007025021fb",
+      "approved_evidence": "dded0f6b7904d1d279867cdfc7a94fd0af33a760b3187a1892e2adbb499f65e2",
+      "component": ".",
+      "language": "Rust",
+      "reason": "Same canonical Rust engine; owner architecture lock.",
+      "role": "cli",
+      "status": "current"
+    },
+    {
+      "action": "adopt",
+      "approved_at_source": "b5abb641336530ffe4e62833374e6007025021fb",
+      "approved_evidence": "6efed87e7b6d15f91b4852ebb6fb078e52bb284801bff5d22e4091eb5515e38e",
+      "component": ".",
+      "language": "Rust",
+      "reason": "Owner architecture lock PCB-STACK-001; qualification pending.",
+      "role": "native",
+      "status": "current"
+    },
+    {
+      "action": "adopt",
+      "approved_at_source": "b5abb641336530ffe4e62833374e6007025021fb",
+      "approved_evidence": "b97a70f162a06212e26260cc3bc0ba96675ccca237b81152906b8685b2f8c694",
+      "component": "dashboard",
+      "language": "TypeScript",
+      "reason": "Owner-approved future dashboard language; implementation deferred.",
+      "role": "browser",
+      "status": "current"
+    }
+  ],
+  "catalog": {
+    "compared_profiles": [
+      "C++",
+      "Cython",
+      "Go",
+      "JavaScript",
+      "Python",
+      "Rust",
+      "TypeScript"
+    ],
+    "inventory_labels": [
+      "Assembly",
+      "Batch",
+      "C",
+      "C#",
+      "C++",
+      "CUDA C++",
+      "Clojure",
+      "ClojureScript",
+      "Cython",
+      "D",
+      "Dart",
+      "Elixir",
+      "Erlang",
+      "F#",
+      "Fortran",
+      "GDScript",
+      "GLSL",
+      "Go",
+      "HLSL",
+      "Haskell",
+      "Haxe",
+      "ISPC",
+      "Java",
+      "JavaScript",
+      "Julia",
+      "Kotlin",
+      "Lua",
+      "Metal Shading Language",
+      "Nim",
+      "OCaml",
+      "OSL",
+      "Objective-C++",
+      "Odin",
+      "PHP",
+      "Perl",
+      "PowerShell",
+      "Python",
+      "R",
+      "Ruby",
+      "Rust",
+      "SQL",
+      "Scala",
+      "Shell",
+      "Solidity",
+      "Swift",
+      "SystemVerilog",
+      "TypeScript",
+      "VHDL",
+      "Visual Basic",
+      "WGSL",
+      "Zig"
+    ],
+    "profiles_outside_detected_roles": [
+      "C#",
+      "Java",
+      "Kotlin",
+      "PHP",
+      "Ruby",
+      "Swift"
+    ]
+  },
+  "ci_definitions": [],
+  "component_intelligence": {
+    "components": [
+      {
+        "boundary_basis": [
+          {
+            "evidence": null,
+            "goal": {
+              "component": ".",
+              "role": "cli"
+            },
+            "kind": "goal"
+          },
+          {
+            "evidence": null,
+            "goal": {
+              "component": ".",
+              "role": "native"
+            },
+            "kind": "goal"
+          }
+        ],
+        "inherited_component": true,
+        "path": ".",
+        "roles": [
+          {
+            "classification": "planned",
+            "evidence": null,
+            "goal": {
+              "component": ".",
+              "role": "cli"
+            },
+            "kind": "functional",
+            "role": "cli"
+          },
+          {
+            "classification": "planned",
+            "evidence": null,
+            "goal": {
+              "component": ".",
+              "role": "native"
+            },
+            "kind": "ecosystem",
+            "role": "native"
+          }
+        ],
+        "root_fallback": true,
+        "runtime_verified": false,
+        "status": "mixed",
+        "technologies": [
+          {
+            "category": "data_format",
+            "dependency_scope": null,
+            "evidence": [
+              {
+                "blob": "67b5d58dd41d591f47b3c2c8fdfb2cfa387afd71",
+                "classification": "observed",
+                "declared_constraint": null,
+                "locator": "inherited-formats",
+                "path": "README.md",
+                "source_commit": "b5abb641336530ffe4e62833374e6007025021fb"
+              }
+            ],
+            "responsibility": "data-format",
+            "runtime_verified": false,
+            "technology_id": "format:markdown"
+          }
+        ]
+      },
+      {
+        "boundary_basis": [
+          {
+            "evidence": null,
+            "goal": {
+              "component": "dashboard",
+              "role": "browser"
+            },
+            "kind": "goal"
+          }
+        ],
+        "inherited_component": true,
+        "path": "dashboard",
+        "roles": [
+          {
+            "classification": "planned",
+            "evidence": null,
+            "goal": {
+              "component": "dashboard",
+              "role": "browser"
+            },
+            "kind": "functional",
+            "role": "browser"
+          }
+        ],
+        "root_fallback": false,
+        "runtime_verified": false,
+        "status": "planned-only",
+        "technologies": []
+      }
+    ],
+    "coverage": {
+      "association_units": 10,
+      "discovery": [
+        {
+          "category": "programming_language",
+          "detectors": [
+            "inventory"
+          ],
+          "status": "supported"
+        },
+        {
+          "category": "framework",
+          "detectors": [
+            "python",
+            "javascript",
+            "rust",
+            "go"
+          ],
+          "status": "supported"
+        },
+        {
+          "category": "runtime",
+          "detectors": [
+            "python",
+            "javascript",
+            "rust",
+            "go"
+          ],
+          "status": "supported"
+        },
+        {
+          "category": "library",
+          "detectors": [
+            "python",
+            "javascript",
+            "rust",
+            "go"
+          ],
+          "status": "supported"
+        },
+        {
+          "category": "database",
+          "detectors": [],
+          "status": "reserved"
+        },
+        {
+          "category": "application_engine",
+          "detectors": [
+            "godot",
+            "unity",
+            "blender"
+          ],
+          "status": "supported"
+        },
+        {
+          "category": "data_format",
+          "detectors": [
+            "inventory"
+          ],
+          "status": "supported"
+        },
+        {
+          "category": "build_system",
+          "detectors": [
+            "manifest",
+            "python",
+            "javascript",
+            "rust",
+            "go",
+            "tooling"
+          ],
+          "status": "supported"
+        },
+        {
+          "category": "communication_protocol",
+          "detectors": [],
+          "status": "reserved"
+        },
+        {
+          "category": "development_tooling",
+          "detectors": [
+            "python",
+            "javascript",
+            "rust",
+            "go",
+            "ci",
+            "tooling"
+          ],
+          "status": "supported"
+        },
+        {
+          "category": "deployment_technology",
+          "detectors": [
+            "tooling"
+          ],
+          "status": "supported"
+        }
+      ],
+      "limited": false,
+      "status": "partial"
+    },
+    "diagnostics": [
+      {
+        "code": "unresolved-functional-responsibility",
+        "path": ".",
+        "role": null
+      },
+      {
+        "code": "unresolved-functional-responsibility",
+        "path": "dashboard",
+        "role": null
+      }
+    ],
+    "limitations": [
+      "Static source and declared goals only; no runtime dependency, communication, compatibility or actual use verified.",
+      "Inherited component ownership is a path convention, not a verified architectural boundary; goal roots may influence ownership.",
+      "Shared identities and containment are static associations, not dependency edges.",
+      "Unknown or unsupported responsibilities remain unresolved; partial coverage is not evidence of absence.",
+      "New output omits unsafe paths and arbitrary goal text; inspect the inherited goal record for its requirement.",
+      "Limits: 2048 profiles, 16384 architecture association units (including evidence and index memberships), 2048 diagnostics."
+    ],
+    "relationships": [
+      {
+        "association": {
+          "component": ".",
+          "dependency_scope": null,
+          "technology_id": "format:markdown"
+        },
+        "kind": "technology-association"
+      }
+    ],
+    "schema_version": 1,
+    "shared_technologies": []
+  },
+  "components": [
+    {
+      "language_samples": {},
+      "languages": {},
+      "manifests": [],
+      "path": ".",
+      "roles": {
+        "cli": [],
+        "native": []
+      }
+    },
+    {
+      "language_samples": {},
+      "languages": {},
+      "manifests": [],
+      "path": "dashboard",
+      "roles": {
+        "browser": []
+      }
+    }
+  ],
+  "evidence": {
+    "README.md": {
+      "blob": "67b5d58dd41d591f47b3c2c8fdfb2cfa387afd71",
+      "path": "README.md",
+      "url": "https://github.com/vixttha/PC-Brain/blob/b5abb641336530ffe4e62833374e6007025021fb/README.md"
+    }
+  },
+  "goals": [
+    {
+      "component": ".",
+      "need": "Owner-selected Rust canonical mechanical engine and embeddable library; no mandatory LLM or Python runtime.",
+      "role": "native"
+    },
+    {
+      "component": ".",
+      "need": "Rust JSON-first CLI and native distribution on Windows Linux macOS.",
+      "role": "cli"
+    },
+    {
+      "component": "dashboard",
+      "need": "Future TypeScript dashboard; deferred beyond v0.0.1.",
+      "role": "browser"
+    }
+  ],
+  "inventory": {
+    "assets": [],
+    "formats": {
+      "Markdown": [
+        "README.md"
+      ]
+    },
+    "generated": [],
+    "languages": {},
+    "review_paths": [],
+    "vendored": []
+  },
+  "package_version": "v0.0.3.4",
+  "project": "PC-Brain",
+  "recommendations": [
+    {
+      "benefit": "A standard library and an existing Python codebase can cover scripting, CLIs and services without another toolchain.",
+      "component": ".",
+      "cost": "Deployments need a compatible interpreter and dependency environment. Measure CPU-heavy work on the target workload.",
+      "evidence_fingerprint": "a42851baa7d673ae2a15791df040a0360d935b3b8b2908d44003c40c966066ed",
+      "evidence_paths": [],
+      "goal": {
+        "component": ".",
+        "need": "Rust JSON-first CLI and native distribution on Windows Linux macOS.",
+        "role": "cli"
+      },
+      "language": "Python",
+      "primary_sources": [
+        "https://docs.python.org/3/tutorial/"
+      ],
+      "reason": "Candidate for the stated requirement. Confirm runtime, deployment and compatibility in a small pilot.",
+      "role": "cli",
+      "verdict": "adopt"
+    },
+    {
+      "benefit": "A compiled toolchain and module manifests fit standalone command-line tools and services.",
+      "component": ".",
+      "cost": "A second toolchain adds build and release work. Existing host integrations may need adapters.",
+      "evidence_fingerprint": "aeba37a15ab9f201a087ceacb0cae5a13e30342a556fd79917641c0b5797f026",
+      "evidence_paths": [],
+      "goal": {
+        "component": ".",
+        "need": "Rust JSON-first CLI and native distribution on Windows Linux macOS.",
+        "role": "cli"
+      },
+      "language": "Go",
+      "primary_sources": [
+        "https://go.dev/ref/mod"
+      ],
+      "reason": "Consider if a stated requirement gives this runtime a concrete advantage over the baseline.",
+      "role": "cli",
+      "verdict": "defer"
+    },
+    {
+      "benefit": "Runs in web browsers and can share code with JavaScript tooling.",
+      "component": ".",
+      "cost": "Plain JavaScript needs separate checks or annotations to catch type errors before execution.",
+      "evidence_fingerprint": "70ca83a748a30b57951d28700c3e1e859ac364730cc4d4c64ba582c660cb46fe",
+      "evidence_paths": [],
+      "goal": {
+        "component": ".",
+        "need": "Rust JSON-first CLI and native distribution on Windows Linux macOS.",
+        "role": "cli"
+      },
+      "language": "JavaScript",
+      "primary_sources": [
+        "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction"
+      ],
+      "reason": "Consider if a stated requirement gives this runtime a concrete advantage over the baseline.",
+      "role": "cli",
+      "verdict": "defer"
+    },
+    {
+      "benefit": "Cargo provides a standard build and package workflow for native tools and libraries.",
+      "component": ".",
+      "cost": "Native interop adds ABI, packaging and platform testing work. End-to-end speedup depends on the measured workload.",
+      "evidence_fingerprint": "dded0f6b7904d1d279867cdfc7a94fd0af33a760b3187a1892e2adbb499f65e2",
+      "evidence_paths": [],
+      "goal": {
+        "component": ".",
+        "need": "Rust JSON-first CLI and native distribution on Windows Linux macOS.",
+        "role": "cli"
+      },
+      "language": "Rust",
+      "primary_sources": [
+        "https://doc.rust-lang.org/cargo/reference/manifest.html"
+      ],
+      "reason": "Consider if a stated requirement gives this runtime a concrete advantage over the baseline.",
+      "role": "cli",
+      "verdict": "defer"
+    },
+    {
+      "benefit": "Checks JavaScript contracts statically and fits existing JavaScript tooling.",
+      "component": ".",
+      "cost": "Adds a type-checking and build configuration surface. Runtime boundary validation still matters.",
+      "evidence_fingerprint": "90320ee04ea20b817ab9884030c39108fe9c2e98e6b56fcfb20550b92daac80a",
+      "evidence_paths": [],
+      "goal": {
+        "component": ".",
+        "need": "Rust JSON-first CLI and native distribution on Windows Linux macOS.",
+        "role": "cli"
+      },
+      "language": "TypeScript",
+      "primary_sources": [
+        "https://www.typescriptlang.org/docs/handbook/intro.html"
+      ],
+      "reason": "Consider if a stated requirement gives this runtime a concrete advantage over the baseline.",
+      "role": "cli",
+      "verdict": "defer"
+    },
+    {
+      "benefit": "Can integrate existing native libraries through a compiled toolchain.",
+      "component": ".",
+      "cost": "Native builds, memory ownership and platform-specific distribution add maintenance.",
+      "evidence_fingerprint": "89985d2e6f64a6cc5db08465013c329bd4ccd6eb0331c6d869a9cdaf1a1f3e75",
+      "evidence_paths": [],
+      "goal": {
+        "component": ".",
+        "need": "Owner-selected Rust canonical mechanical engine and embeddable library; no mandatory LLM or Python runtime.",
+        "role": "native"
+      },
+      "language": "C++",
+      "primary_sources": [
+        "https://cmake.org/cmake/help/latest/guide/tutorial/index.html"
+      ],
+      "reason": "Profile the end-to-end workload and verify packaging on supported platforms before adopting a native toolchain.",
+      "role": "native",
+      "verdict": "defer"
+    },
+    {
+      "benefit": "Can compile a narrow Python-compatible kernel with optional static types.",
+      "component": ".",
+      "cost": "Adds compiled artifacts and platform-specific distribution. Profile before adopting.",
+      "evidence_fingerprint": "9e9b3f254e11b08f1ee8da0ee04bc9fac0a82ff3b6b5b1302726166903193386",
+      "evidence_paths": [],
+      "goal": {
+        "component": ".",
+        "need": "Owner-selected Rust canonical mechanical engine and embeddable library; no mandatory LLM or Python runtime.",
+        "role": "native"
+      },
+      "language": "Cython",
+      "primary_sources": [
+        "https://docs.cython.org/en/latest/src/quickstart/overview.html"
+      ],
+      "reason": "Profile the end-to-end workload and verify packaging on supported platforms before adopting a native toolchain.",
+      "role": "native",
+      "verdict": "defer"
+    },
+    {
+      "benefit": "Cargo provides a standard build and package workflow for native tools and libraries.",
+      "component": ".",
+      "cost": "Native interop adds ABI, packaging and platform testing work. End-to-end speedup depends on the measured workload.",
+      "evidence_fingerprint": "6efed87e7b6d15f91b4852ebb6fb078e52bb284801bff5d22e4091eb5515e38e",
+      "evidence_paths": [],
+      "goal": {
+        "component": ".",
+        "need": "Owner-selected Rust canonical mechanical engine and embeddable library; no mandatory LLM or Python runtime.",
+        "role": "native"
+      },
+      "language": "Rust",
+      "primary_sources": [
+        "https://doc.rust-lang.org/cargo/reference/manifest.html"
+      ],
+      "reason": "Profile the end-to-end workload and verify packaging on supported platforms before adopting a native toolchain.",
+      "role": "native",
+      "verdict": "defer"
+    },
+    {
+      "benefit": "Checks JavaScript contracts statically and fits existing JavaScript tooling.",
+      "component": "dashboard",
+      "cost": "Adds a type-checking and build configuration surface. Runtime boundary validation still matters.",
+      "evidence_fingerprint": "b97a70f162a06212e26260cc3bc0ba96675ccca237b81152906b8685b2f8c694",
+      "evidence_paths": [],
+      "goal": {
+        "component": "dashboard",
+        "need": "Future TypeScript dashboard; deferred beyond v0.0.1.",
+        "role": "browser"
+      },
+      "language": "TypeScript",
+      "primary_sources": [
+        "https://www.typescriptlang.org/docs/handbook/intro.html"
+      ],
+      "reason": "Candidate for the stated requirement. Confirm runtime, deployment and compatibility in a small pilot.",
+      "role": "browser",
+      "verdict": "adopt"
+    },
+    {
+      "benefit": "Runs in web browsers and can share code with JavaScript tooling.",
+      "component": "dashboard",
+      "cost": "Plain JavaScript needs separate checks or annotations to catch type errors before execution.",
+      "evidence_fingerprint": "ef807b57412fc9f71715b847a242cb7b4838215d231afd0a8e76f949034593a1",
+      "evidence_paths": [],
+      "goal": {
+        "component": "dashboard",
+        "need": "Future TypeScript dashboard; deferred beyond v0.0.1.",
+        "role": "browser"
+      },
+      "language": "JavaScript",
+      "primary_sources": [
+        "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction"
+      ],
+      "reason": "Consider if a stated requirement gives this runtime a concrete advantage over the baseline.",
+      "role": "browser",
+      "verdict": "defer"
+    }
+  ],
+  "refresh": {
+    "changed_paths": [],
+    "previous_commit": null,
+    "recommendations_for_review": [],
+    "state": "initial"
+  },
+  "schema_version": 3,
+  "source_commit": "b5abb641336530ffe4e62833374e6007025021fb",
+  "source_ref": "b5abb641336530ffe4e62833374e6007025021fb",
+  "source_repository": "vixttha/PC-Brain",
+  "technology_discovery": {
+    "coverage": [
+      {
+        "category": "programming_language",
+        "detectors": [
+          "inventory"
+        ],
+        "status": "supported"
+      },
+      {
+        "category": "framework",
+        "detectors": [
+          "python",
+          "javascript",
+          "rust",
+          "go"
+        ],
+        "status": "supported"
+      },
+      {
+        "category": "runtime",
+        "detectors": [
+          "python",
+          "javascript",
+          "rust",
+          "go"
+        ],
+        "status": "supported"
+      },
+      {
+        "category": "library",
+        "detectors": [
+          "python",
+          "javascript",
+          "rust",
+          "go"
+        ],
+        "status": "supported"
+      },
+      {
+        "category": "database",
+        "detectors": [],
+        "status": "reserved"
+      },
+      {
+        "category": "application_engine",
+        "detectors": [
+          "godot",
+          "unity",
+          "blender"
+        ],
+        "status": "supported"
+      },
+      {
+        "category": "data_format",
+        "detectors": [
+          "inventory"
+        ],
+        "status": "supported"
+      },
+      {
+        "category": "build_system",
+        "detectors": [
+          "manifest",
+          "python",
+          "javascript",
+          "rust",
+          "go",
+          "tooling"
+        ],
+        "status": "supported"
+      },
+      {
+        "category": "communication_protocol",
+        "detectors": [],
+        "status": "reserved"
+      },
+      {
+        "category": "development_tooling",
+        "detectors": [
+          "python",
+          "javascript",
+          "rust",
+          "go",
+          "ci",
+          "tooling"
+        ],
+        "status": "supported"
+      },
+      {
+        "category": "deployment_technology",
+        "detectors": [
+          "tooling"
+        ],
+        "status": "supported"
+      }
+    ],
+    "diagnostics": [],
+    "limitations": [
+      "Static pinned source signals only; runtime and installed versions unknown.",
+      "Direct supported declarations only; no transitive or lockfile resolution.",
+      "Unmatched packages have unknown classification; reserved categories have no detectors.",
+      "Inherited ownership and component conventions are bounded; presence is not proof of use.",
+      "Names and version constraints use bounded grammar; do not place secrets in names or paths.",
+      "Limits: 256 KiB per manifest, 32 levels, 16384 nodes, 2048 manifests, 16384 observations, 2048 diagnostics."
+    ],
+    "schema_version": 1,
+    "technologies": [
+      {
+        "category": "data_format",
+        "component": ".",
+        "dependency_scope": null,
+        "ecosystem": null,
+        "evidence": [
+          {
+            "blob": "67b5d58dd41d591f47b3c2c8fdfb2cfa387afd71",
+            "classification": "observed",
+            "declared_constraint": null,
+            "locator": "inherited-formats",
+            "path": "README.md",
+            "source_commit": "b5abb641336530ffe4e62833374e6007025021fb"
+          }
+        ],
+        "installed_version": null,
+        "name": "Markdown",
+        "runtime_verified": false,
+        "runtime_version": null,
+        "technology_id": "format:markdown"
+      }
+    ]
+  },
+  "template_version": "v0.0.3",
+  "tooling": [],
+  "tracked_entries": 1
+}

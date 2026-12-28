@@ -1,0 +1,19 @@
+{
+  "evidence_paths_bound": 1,
+  "external_links_fetched": 0,
+  "outputs_sha256": {
+    "REPORT.md": "6321bf1167cef10257224d2ecb4851f59f729c21306b1c7f79fc3768d6d233e2",
+    "code-stack.json": "69c2d01c31d3c6c1f2a18c1f502ce2b1c2ce93519e6ab4704cf2b65548c6313a"
+  },
+  "package_version": "v0.0.3.4",
+  "receipt_version": 1,
+  "recommendations": 10,
+  "result": "pass",
+  "runtime_validated": false,
+  "source_commit": "b5abb641336530ffe4e62833374e6007025021fb",
+  "source_ref": "b5abb641336530ffe4e62833374e6007025021fb",
+  "source_repository": "vixttha/PC-Brain",
+  "template_commit": "60546fa78456211b94df660683b11e0e529e7b24",
+  "template_version": "v0.0.3",
+  "tracked_entries": 1
+}

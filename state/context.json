@@ -1,0 +1,1 @@
+{"goals":[{"component":".","role":"native","need":"Owner-selected Rust canonical mechanical engine and embeddable library; no mandatory LLM or Python runtime."},{"component":".","role":"cli","need":"Rust JSON-first CLI and native distribution on Windows Linux macOS."},{"component":"dashboard","role":"browser","need":"Future TypeScript dashboard; deferred beyond v0.0.1."}]}
