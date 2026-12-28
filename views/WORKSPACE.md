@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 1182d3e8723459de5d4e44f0c41f19d57a17cd8f
+Projection input head: 4be38fb68c1f488c80cdf0d39d4fff07929d8199
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;42&#58;05&#46;660562&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;42&#58;06&#46;258706&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -18,7 +18,7 @@ Last complete observation: 2026&#45;12&#45;28T19&#58;41&#58;36&#46;666436&#43;00
 
 Observation source: github&#58;rest
 
-Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 1
+Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 0
 
 Recorded acceptance references are not independently authenticated. Integration is not release. Relationships are recorded claims, not an exhaustive dependency scan.
 
@@ -32,8 +32,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 
 - [Latest recorded event](../history/events/evt_5e91acfbbb8c476a83d7fb257fd8af35.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_e8ead364459649d69d566b7b96379cd5.json) — 10 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 9 · [Latest recorded receipt](../operations/receipts/op_00b81640654544b2a2f813b0edf85e64.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_e8ead364459649d69d566b7b96379cd5.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 10 · [Latest recorded receipt](../operations/receipts/op_062c2081eb6c4e96af989f8491776987.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -98,6 +97,6 @@ None recorded.
   - [Branch context](../history/events/evt_5e91acfbbb8c476a83d7fb257fd8af35.json): Permanent README engineering infrastructure&#59; independently installed development candidate&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
   - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+  - Uncertainty: membership_not_evidenced
 - [Veraphify](../branches/records/br_ff810f849a994e77932b179e62583fc7.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip e2dc22c39f7a78ec5a65320836b8f5fb9ec5f020
   - Uncertainty: membership_not_evidenced
