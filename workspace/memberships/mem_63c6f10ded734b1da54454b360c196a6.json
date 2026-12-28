@@ -1,0 +1,27 @@
+{
+  "actor": "vixttha",
+  "authorization": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only",
+  "basis": "excluded",
+  "branch_id": "br_97dee437921b4b45a9fdcbada71b3c17",
+  "decision_status": "accepted",
+  "evidence": [
+    {
+      "kind": "owner_declaration",
+      "recorded_at": "2026-12-28T19:42:45.876046+00:00",
+      "reference": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only",
+      "revision": "3b741bc0fc2b70d6f0e566e6e332d200a8b80c70",
+      "source": "Owner"
+    }
+  ],
+  "expected_head": "3b741bc0fc2b70d6f0e566e6e332d200a8b80c70",
+  "expected_tip": "b5abb641336530ffe4e62833374e6007025021fb",
+  "id": "mem_63c6f10ded734b1da54454b360c196a6",
+  "previous_membership_id": null,
+  "reason": "Owner policy: only explicitly authorized current project work scopes participate. System administration and independent infrastructure installation are not project work scopes.",
+  "recorded_at": "2026-12-28T19:42:45.876046+00:00",
+  "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
+  "schema_version": 1,
+  "scope_ids": [],
+  "state": "Not Participating",
+  "workspace_id": "ws_2bfaffd012e04f4d922916bdf3d5eb87"
+}

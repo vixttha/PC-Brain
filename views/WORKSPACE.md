@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 3b741bc0fc2b70d6f0e566e6e332d200a8b80c70
+Projection input head: 2765d4f74068e5192390cfe93ec6bcca89f11938
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;42&#58;45&#46;876046&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;42&#58;47&#46;874575&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -101,8 +101,9 @@ None recorded.
 
 ## Unresolved or requiring reconciliation (1)
 
-- [main](../branches/records/br_97dee437921b4b45a9fdcbada71b3c17.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Release; disposition Active; completion Unknown; integration Unknown; tip b5abb641336530ffe4e62833374e6007025021fb
+- [main](../branches/records/br_97dee437921b4b45a9fdcbada71b3c17.json) — Unresolved; recorded membership Not Participating; Unknown; present; purpose Release; disposition Active; completion Unknown; integration Unknown; tip b5abb641336530ffe4e62833374e6007025021fb
   - [Branch context](../history/events/evt_578b01f26bce473590b5c86675004f24.json): PC&#45;Brain primary product and release coordination branch&#59; no release inferred&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
   - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+  - [Latest decision](../workspace/memberships/mem_63c6f10ded734b1da54454b360c196a6.json) · basis excluded
+  - Uncertainty: metadata_operation_reconciliation_required
