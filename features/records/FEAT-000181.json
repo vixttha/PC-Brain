@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000181",
+  "title": "Portable JSON knowledge export",
+  "summary": "Candidate capability for Portable knowledge exchange; Portable JSON knowledge export.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000034"
+  ],
+  "acceptance_criteria": [
+    "Export authorized fixture in versioned JSON without secrets"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

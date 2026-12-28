@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000148",
+  "title": "Index rebuilding",
+  "summary": "Candidate capability for Recoverable and reliable operation; Index rebuilding.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000028"
+  ],
+  "acceptance_criteria": [
+    "Rebuild index from canonical data and compare results"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

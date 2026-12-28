@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000126",
+  "title": "Archive traversal protection",
+  "summary": "Candidate capability for Privacy-first computer intelligence; Archive traversal protection.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000023"
+  ],
+  "acceptance_criteria": [
+    "Reject archive entry escaping extraction root"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

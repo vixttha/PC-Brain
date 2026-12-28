@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000150",
+  "title": "Health monitoring",
+  "summary": "Candidate capability for Recoverable and reliable operation; Health monitoring.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000028"
+  ],
+  "acceptance_criteria": [
+    "Report healthy and simulated degraded states"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

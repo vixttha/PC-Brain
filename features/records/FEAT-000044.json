@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000044",
+  "title": "Document content extraction",
+  "summary": "Candidate capability for Intelligent filesystem understanding; Document content extraction.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Extract supported document fixture within configured limits"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

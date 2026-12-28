@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000118",
+  "title": "Path inclusion policies",
+  "summary": "Candidate capability for Privacy-first computer intelligence; Path inclusion policies.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000023"
+  ],
+  "acceptance_criteria": [
+    "Scan only explicitly included fixture roots"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

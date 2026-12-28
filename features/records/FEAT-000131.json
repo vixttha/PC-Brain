@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000131",
+  "title": "Request permission enforcement",
+  "summary": "Candidate capability for Secure and restricted agent access; Request permission enforcement.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000024"
+  ],
+  "acceptance_criteria": [
+    "Deny unauthorized entity and operation access"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

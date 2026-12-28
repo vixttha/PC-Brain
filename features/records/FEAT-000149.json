@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000149",
+  "title": "Resource usage diagnostics",
+  "summary": "Candidate capability for Lightweight background operation; Resource usage diagnostics.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000026"
+  ],
+  "acceptance_criteria": [
+    "Report measured CPU memory and storage usage"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

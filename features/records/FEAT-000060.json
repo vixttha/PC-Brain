@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000060",
+  "title": "RAM discovery",
+  "summary": "Candidate capability for Software and hardware awareness; RAM discovery.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000011"
+  ],
+  "acceptance_criteria": [
+    "Report total and available memory with units"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

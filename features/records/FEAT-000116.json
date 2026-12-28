@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000116",
+  "title": "Metadata access policies",
+  "summary": "Candidate capability for Privacy-first computer intelligence; Metadata access policies.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000023"
+  ],
+  "acceptance_criteria": [
+    "Allow metadata independently of content"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

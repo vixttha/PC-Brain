@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000147",
+  "title": "Database integrity checking",
+  "summary": "Candidate capability for Recoverable and reliable operation; Database integrity checking.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000028"
+  ],
+  "acceptance_criteria": [
+    "Detect corrupt fixture and refuse unsafe writes"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

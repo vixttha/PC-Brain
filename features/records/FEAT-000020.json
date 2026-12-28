@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000020",
+  "title": "Canonical SQLite database",
+  "summary": "Candidate capability for Persistent computer knowledge; Canonical SQLite database.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000005"
+  ],
+  "acceptance_criteria": [
+    "Persist and reopen fixture using SQLite adapter"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

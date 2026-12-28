@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000171",
+  "title": "Independent component distribution",
+  "summary": "Candidate capability for Independently reusable components; Independent component distribution.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000030"
+  ],
+  "acceptance_criteria": [
+    "Use supported component without unrelated runtime dependencies"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

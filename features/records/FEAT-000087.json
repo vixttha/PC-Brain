@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000087",
+  "title": "Revision guards",
+  "summary": "Candidate capability for LLM-first command-line interface; Revision guards.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000017"
+  ],
+  "acceptance_criteria": [
+    "Reject stale revision request without mutation"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

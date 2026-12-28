@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000113",
+  "title": "Search result evidence navigation",
+  "summary": "Candidate capability for Context-aware knowledge delivery; Search result evidence navigation.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000020"
+  ],
+  "acceptance_criteria": [
+    "Open matching evidence reference from result"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

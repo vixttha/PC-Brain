@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000175",
+  "title": "AI-generated suggestion isolation",
+  "summary": "Candidate capability for Optional local AI enhancement; AI-generated suggestion isolation.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000032"
+  ],
+  "acceptance_criteria": [
+    "Prevent suggestion from becoming verified observation without evidence"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000033",
+  "title": "Multi-drive inventory",
+  "summary": "Candidate capability for Complete computer mapping; Multi-drive inventory.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000008"
+  ],
+  "acceptance_criteria": [
+    "Inventory two authorized volumes with distinct identities"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000036",
+  "title": "File metadata extraction",
+  "summary": "Candidate capability for Intelligent filesystem understanding; File metadata extraction.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Match size and timestamps against fixture filesystem"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

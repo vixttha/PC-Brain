@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000174",
+  "title": "Optional local LLM adapter",
+  "summary": "Candidate capability for Optional local AI enhancement; Optional local LLM adapter.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000032"
+  ],
+  "acceptance_criteria": [
+    "Run core offline without model and isolate optional adapter failure"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

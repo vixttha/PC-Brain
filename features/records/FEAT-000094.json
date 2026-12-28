@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000094",
+  "title": "SQLite FTS5 full-text search",
+  "summary": "Candidate capability for Intelligent search and information retrieval; SQLite FTS5 full-text search.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000019"
+  ],
+  "acceptance_criteria": [
+    "Find expected indexed fixture terms using FTS5"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

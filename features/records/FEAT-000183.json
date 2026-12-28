@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000183",
+  "title": "Backup and restore",
+  "summary": "Candidate capability for Portable knowledge exchange; Backup and restore.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000034"
+  ],
+  "acceptance_criteria": [
+    "Restore fixture backup and compare canonical records"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

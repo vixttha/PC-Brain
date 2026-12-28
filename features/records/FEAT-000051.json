@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000051",
+  "title": "Dependency discovery",
+  "summary": "Candidate capability for Source code relationship intelligence; Dependency discovery.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000013"
+  ],
+  "acceptance_criteria": [
+    "Parse supported manifest without executing project code"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

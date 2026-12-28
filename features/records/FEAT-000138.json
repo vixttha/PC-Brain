@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000138",
+  "title": "Bounded worker concurrency",
+  "summary": "Candidate capability for Lightweight background operation; Bounded worker concurrency.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000026"
+  ],
+  "acceptance_criteria": [
+    "Observe no more than default two active workers"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

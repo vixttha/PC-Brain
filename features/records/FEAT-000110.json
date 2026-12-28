@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000110",
+  "title": "Project explorer",
+  "summary": "Candidate capability for Interactive computer knowledge dashboard; Project explorer.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000021"
+  ],
+  "acceptance_criteria": [
+    "Display discovered fixture projects and details"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

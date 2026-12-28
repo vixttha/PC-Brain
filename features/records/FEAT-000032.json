@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000032",
+  "title": "Storage volume discovery",
+  "summary": "Candidate capability for Complete computer mapping; Storage volume discovery.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000008"
+  ],
+  "acceptance_criteria": [
+    "Enumerate authorized mounted fixture volumes"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

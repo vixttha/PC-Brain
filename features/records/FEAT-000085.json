@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000085",
+  "title": "Structured error reporting",
+  "summary": "Candidate capability for LLM-first command-line interface; Structured error reporting.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000017"
+  ],
+  "acceptance_criteria": [
+    "Return stable error code and nonzero exit for invalid request"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

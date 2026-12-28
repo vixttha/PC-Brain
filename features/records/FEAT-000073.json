@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000073",
+  "title": "Skill metadata and registration",
+  "summary": "Candidate capability for Portable skills and plugins; Skill metadata and registration.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000016"
+  ],
+  "acceptance_criteria": [
+    "Reject duplicate or malformed skill metadata"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

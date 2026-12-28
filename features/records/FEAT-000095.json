@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000095",
+  "title": "Filename search",
+  "summary": "Candidate capability for Intelligent search and information retrieval; Filename search.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000019"
+  ],
+  "acceptance_criteria": [
+    "Find expected exact and partial filename matches"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

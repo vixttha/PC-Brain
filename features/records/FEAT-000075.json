@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000075",
+  "title": "Plugin capability interface",
+  "summary": "Candidate capability for Portable skills and plugins; Plugin capability interface.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000016"
+  ],
+  "acceptance_criteria": [
+    "Validate internal extension contract; no third-party loader required"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

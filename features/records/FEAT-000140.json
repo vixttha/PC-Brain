@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000140",
+  "title": "Storage budget enforcement",
+  "summary": "Candidate capability for Lightweight background operation; Storage budget enforcement.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000026"
+  ],
+  "acceptance_criteria": [
+    "Enforce configurable default 5 GB budget without corrupting catalog"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

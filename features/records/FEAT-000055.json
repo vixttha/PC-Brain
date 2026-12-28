@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000055",
+  "title": "Installed software inventory",
+  "summary": "Candidate capability for Software and hardware awareness; Installed software inventory.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000011"
+  ],
+  "acceptance_criteria": [
+    "Compare supported platform fixture against expected installed entries"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

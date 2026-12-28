@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000057",
+  "title": "Operating system discovery",
+  "summary": "Candidate capability for Software and hardware awareness; Operating system discovery.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000011"
+  ],
+  "acceptance_criteria": [
+    "Report OS and version from platform adapter"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

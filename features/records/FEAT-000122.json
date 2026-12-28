@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000122",
+  "title": "Multiple secret detection mechanisms",
+  "summary": "Candidate capability for Automatic sensitive information protection; Multiple secret detection mechanisms.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000025"
+  ],
+  "acceptance_criteria": [
+    "Exercise independent detectors and combine deny outcomes"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

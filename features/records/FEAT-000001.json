@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000001",
+  "title": "Deterministic intelligence engine",
+  "summary": "Candidate capability for Universal reusable intelligence engine; Deterministic intelligence engine.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000001"
+  ],
+  "acceptance_criteria": [
+    "Run identical seeded fixtures twice offline; normalized outputs match"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

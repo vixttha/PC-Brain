@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000153",
+  "title": "Native platform packaging",
+  "summary": "Candidate capability for Cross-platform independence; Native platform packaging.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000027"
+  ],
+  "acceptance_criteria": [
+    "Install and uninstall on each supported OS without mandatory model"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

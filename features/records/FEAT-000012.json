@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000012",
+  "title": "Universal relationship model",
+  "summary": "Candidate capability for Universal knowledge representation; Universal relationship model.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000004"
+  ],
+  "acceptance_criteria": [
+    "Reject unregistered edge types and missing endpoints"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

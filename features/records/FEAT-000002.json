@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000002",
+  "title": "Mechanical rule evaluation",
+  "summary": "Candidate capability for Completely mechanical intelligence without mandatory AI; Mechanical rule evaluation.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000002"
+  ],
+  "acceptance_criteria": [
+    "Evaluate fixed rules against positive and negative fixtures; expected outcomes match"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

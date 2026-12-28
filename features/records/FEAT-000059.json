@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000059",
+  "title": "GPU discovery",
+  "summary": "Candidate capability for Software and hardware awareness; GPU discovery.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000011"
+  ],
+  "acceptance_criteria": [
+    "Report supported GPU identity or explicit unavailable state"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

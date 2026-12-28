@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000102",
+  "title": "Deterministic result ranking",
+  "summary": "Candidate capability for Intelligent search and information retrieval; Deterministic result ranking.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000019"
+  ],
+  "acceptance_criteria": [
+    "Repeat tied query and obtain stable ordering"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

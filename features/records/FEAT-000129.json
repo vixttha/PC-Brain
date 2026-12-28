@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000129",
+  "title": "Loopback-only service defaults",
+  "summary": "Candidate capability for Secure and restricted agent access; Loopback-only service defaults.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000024"
+  ],
+  "acceptance_criteria": [
+    "Verify default listener binds only loopback"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

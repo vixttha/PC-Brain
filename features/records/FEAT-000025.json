@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000025",
+  "title": "Observation deduplication",
+  "summary": "Candidate capability for Persistent computer knowledge; Observation deduplication.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000005"
+  ],
+  "acceptance_criteria": [
+    "Replay identical observation without duplicate canonical entry"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

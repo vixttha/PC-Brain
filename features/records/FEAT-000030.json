@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000030",
+  "title": "Knowledge consistency validation",
+  "summary": "Candidate capability for Evidence-backed intelligence; Knowledge consistency validation.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000006"
+  ],
+  "acceptance_criteria": [
+    "Reject dangling references and incompatible schema versions"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

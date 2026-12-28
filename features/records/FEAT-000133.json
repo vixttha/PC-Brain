@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000133",
+  "title": "No raw secret exposure in outputs",
+  "summary": "Candidate capability for Automatic sensitive information protection; No raw secret exposure in outputs.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000025"
+  ],
+  "acceptance_criteria": [
+    "Scan index logs receipts and responses for synthetic secret; none present"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

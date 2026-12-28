@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000079",
+  "title": "CLI graph commands",
+  "summary": "Candidate capability for LLM-first command-line interface; CLI graph commands.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000017"
+  ],
+  "acceptance_criteria": [
+    "Return bounded authorized fixture edges"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

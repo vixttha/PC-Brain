@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000137",
+  "title": "Background scanning scheduler",
+  "summary": "Candidate capability for Lightweight background operation; Background scanning scheduler.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000026"
+  ],
+  "acceptance_criteria": [
+    "Execute due fixture job and avoid overlapping duplicate"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

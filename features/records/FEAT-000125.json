@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000125",
+  "title": "Symlink and junction safety",
+  "summary": "Candidate capability for Privacy-first computer intelligence; Symlink and junction safety.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000023"
+  ],
+  "acceptance_criteria": [
+    "Reject fixture link escaping allowed root"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

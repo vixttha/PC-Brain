@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000086",
+  "title": "Operation receipts",
+  "summary": "Candidate capability for LLM-first command-line interface; Operation receipts.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000017"
+  ],
+  "acceptance_criteria": [
+    "Return operation ID revision and outcome for fixture"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

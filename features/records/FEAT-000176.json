@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000176",
+  "title": "Explicit federation authorization",
+  "summary": "Candidate capability for Authorized multi-computer intelligence; Explicit federation authorization.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000033"
+  ],
+  "acceptance_criteria": [
+    "Reject remote connection without explicit grant"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000019",
+  "title": "Stable entity identifiers",
+  "summary": "Candidate capability for Universal knowledge representation; Stable entity identifiers.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000004"
+  ],
+  "acceptance_criteria": [
+    "Repeat discovery in same namespace and origin; identity remains stable"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

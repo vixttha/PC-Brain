@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000165",
+  "title": "Application adapter registration",
+  "summary": "Candidate capability for Universal application adapter ecosystem; Application adapter registration.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000031"
+  ],
+  "acceptance_criteria": [
+    "Register two independent adapters with unique namespaces"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

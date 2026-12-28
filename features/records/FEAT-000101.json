@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000101",
+  "title": "Search filtering",
+  "summary": "Candidate capability for Intelligent search and information retrieval; Search filtering.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000019"
+  ],
+  "acceptance_criteria": [
+    "Combine filters and return only matching records"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

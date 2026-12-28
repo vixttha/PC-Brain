@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000014",
+  "title": "Evidence records",
+  "summary": "Candidate capability for Evidence-backed intelligence; Evidence records.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000006"
+  ],
+  "acceptance_criteria": [
+    "Retrieve evidence by stable reference and reject invalid reference"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000024",
+  "title": "Evidence freshness tracking",
+  "summary": "Candidate capability for Evidence-backed intelligence; Evidence freshness tracking.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000006"
+  ],
+  "acceptance_criteria": [
+    "Mark expired fixture stale under configured policy"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

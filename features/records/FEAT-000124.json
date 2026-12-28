@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000124",
+  "title": "Fail-closed secret handling",
+  "summary": "Candidate capability for Automatic sensitive information protection; Fail-closed secret handling.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000025"
+  ],
+  "acceptance_criteria": [
+    "Simulate detector failure and withhold content"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000160",
+  "title": "Dependency and license verification",
+  "summary": "Candidate capability for Mechanical engineering verification; Dependency and license verification.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000029"
+  ],
+  "acceptance_criteria": [
+    "Inventory pinned dependencies and flag incompatible or unknown licenses"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

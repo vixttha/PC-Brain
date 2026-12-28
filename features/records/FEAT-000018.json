@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000018",
+  "title": "Context records",
+  "summary": "Candidate capability for Universal knowledge representation; Context records.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000004"
+  ],
+  "acceptance_criteria": [
+    "Produce bounded derived context view from canonical records"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

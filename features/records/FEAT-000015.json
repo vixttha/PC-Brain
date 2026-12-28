@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000015",
+  "title": "Capability records",
+  "summary": "Candidate capability for Universal knowledge representation; Capability records.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000004"
+  ],
+  "acceptance_criteria": [
+    "Round-trip capability descriptor with version and identifier"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

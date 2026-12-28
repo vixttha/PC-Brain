@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000111",
+  "title": "Hardware and software dashboard",
+  "summary": "Candidate capability for Interactive computer knowledge dashboard; Hardware and software dashboard.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000021"
+  ],
+  "acceptance_criteria": [
+    "Display available inventory and explicit unknowns"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

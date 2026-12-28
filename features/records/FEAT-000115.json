@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000115",
+  "title": "Explicit access authorization",
+  "summary": "Candidate capability for Secure and restricted agent access; Explicit access authorization.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000024"
+  ],
+  "acceptance_criteria": [
+    "Reject missing grant and enforce scope and expiry"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

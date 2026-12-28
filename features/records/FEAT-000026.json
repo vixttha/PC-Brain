@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000026",
+  "title": "Relationship deduplication",
+  "summary": "Candidate capability for Universal knowledge representation; Relationship deduplication.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000004"
+  ],
+  "acceptance_criteria": [
+    "Replay identical edge without duplicate edge"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000063",
+  "title": "Machine-readable operating contract",
+  "summary": "Candidate capability for Agent operating contracts; Machine-readable operating contract.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000015"
+  ],
+  "acceptance_criteria": [
+    "Validate contract schema and reject malformed contract"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000172",
+  "title": "Optional local embedding provider",
+  "summary": "Candidate capability for Optional local AI enhancement; Optional local embedding provider.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000032"
+  ],
+  "acceptance_criteria": [
+    "Disable provider and retain mechanical search; enable fixture provider explicitly"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

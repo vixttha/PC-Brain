@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000091",
+  "title": "MCP capability discovery",
+  "summary": "Candidate capability for Universal MCP connectivity; MCP capability discovery.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000018"
+  ],
+  "acceptance_criteria": [
+    "Advertise only supported authorized capabilities"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

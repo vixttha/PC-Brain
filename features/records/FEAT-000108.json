@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000108",
+  "title": "Interactive graph visualization",
+  "summary": "Candidate capability for Visual relationship exploration; Interactive graph visualization.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000022"
+  ],
+  "acceptance_criteria": [
+    "Select fixture node and display its edges"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

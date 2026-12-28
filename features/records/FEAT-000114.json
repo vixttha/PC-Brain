@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000114",
+  "title": "Read-only agent access",
+  "summary": "Candidate capability for Secure and restricted agent access; Read-only agent access.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000024"
+  ],
+  "acceptance_criteria": [
+    "Reject agent mutation requests on consuming interfaces"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

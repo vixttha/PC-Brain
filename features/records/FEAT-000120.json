@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000120",
+  "title": "Sensitive directory protection",
+  "summary": "Candidate capability for Automatic sensitive information protection; Sensitive directory protection.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000025"
+  ],
+  "acceptance_criteria": [
+    "Exclude configured sensitive fixture directories"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000080",
+  "title": "CLI verification commands",
+  "summary": "Candidate capability for LLM-first command-line interface; CLI verification commands.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000017"
+  ],
+  "acceptance_criteria": [
+    "Report valid and invalid fixture status accurately"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

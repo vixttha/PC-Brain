@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000027",
+  "title": "Knowledge revision history",
+  "summary": "Candidate capability for Historical knowledge and change awareness; Knowledge revision history.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000007"
+  ],
+  "acceptance_criteria": [
+    "Retrieve prior revision after update"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

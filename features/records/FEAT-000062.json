@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000062",
+  "title": "System resource observation",
+  "summary": "Candidate capability for Software and hardware awareness; System resource observation.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000011"
+  ],
+  "acceptance_criteria": [
+    "Return timestamped resource measurements with units"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

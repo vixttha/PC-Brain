@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000170",
+  "title": "Integrated product distribution",
+  "summary": "Candidate capability for Independently reusable components; Integrated product distribution.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000030"
+  ],
+  "acceptance_criteria": [
+    "Install integrated package and discover included components"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

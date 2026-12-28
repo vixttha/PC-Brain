@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000035",
+  "title": "File discovery",
+  "summary": "Candidate capability for Intelligent filesystem understanding; File discovery.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Enumerate permitted files and report inaccessible entries"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

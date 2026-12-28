@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000162",
+  "title": "Standalone intelligence service",
+  "summary": "Candidate capability for Independently reusable components; Standalone intelligence service.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000030"
+  ],
+  "acceptance_criteria": [
+    "Start service without CLI or MCP client"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000167",
+  "title": "Application-specific observation providers",
+  "summary": "Candidate capability for Universal application adapter ecosystem; Application-specific observation providers.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000031"
+  ],
+  "acceptance_criteria": [
+    "Ingest fixture observations through adapter contract"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

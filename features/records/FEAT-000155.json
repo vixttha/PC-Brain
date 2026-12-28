@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000155",
+  "title": "Integration testing",
+  "summary": "Candidate capability for Mechanical engineering verification; Integration testing.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000029"
+  ],
+  "acceptance_criteria": [
+    "Run library service CLI and MCP integration fixtures"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

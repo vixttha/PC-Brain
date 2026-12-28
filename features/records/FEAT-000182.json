@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000182",
+  "title": "Validated knowledge import",
+  "summary": "Candidate capability for Portable knowledge exchange; Validated knowledge import.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000034"
+  ],
+  "acceptance_criteria": [
+    "Reject malformed or unauthorized import transactionally"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

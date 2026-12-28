@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000141",
+  "title": "File size limits",
+  "summary": "Candidate capability for Lightweight background operation; File size limits.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000026"
+  ],
+  "acceptance_criteria": [
+    "Skip text above 25 MB and documents above 100 MB by default"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

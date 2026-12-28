@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000127",
+  "title": "Archive expansion limits",
+  "summary": "Candidate capability for Privacy-first computer intelligence; Archive expansion limits.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000023"
+  ],
+  "acceptance_criteria": [
+    "Abort fixture exceeding configured expanded size or entry bounds"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

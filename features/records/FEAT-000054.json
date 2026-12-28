@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000054",
+  "title": "Source code relationship extraction",
+  "summary": "Candidate capability for Source code relationship intelligence; Source code relationship extraction.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000013"
+  ],
+  "acceptance_criteria": [
+    "Recover expected import edges from fixture with provenance"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

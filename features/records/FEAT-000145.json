@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000145",
+  "title": "Interrupted scan recovery",
+  "summary": "Candidate capability for Recoverable and reliable operation; Interrupted scan recovery.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000028"
+  ],
+  "acceptance_criteria": [
+    "Resume interrupted scan without duplicate records"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

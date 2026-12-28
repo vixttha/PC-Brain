@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000128",
+  "title": "Extraction resource isolation",
+  "summary": "Candidate capability for Privacy-first computer intelligence; Extraction resource isolation.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000023"
+  ],
+  "acceptance_criteria": [
+    "Terminate extractor exceeding sandbox resource limits"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

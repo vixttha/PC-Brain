@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000105",
+  "title": "Graph traversal",
+  "summary": "Candidate capability for Visual relationship exploration; Graph traversal.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000022"
+  ],
+  "acceptance_criteria": [
+    "Traverse fixture with depth and node bounds"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

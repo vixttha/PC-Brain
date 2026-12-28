@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000076",
+  "title": "CLI discovery commands",
+  "summary": "Candidate capability for LLM-first command-line interface; CLI discovery commands.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000017"
+  ],
+  "acceptance_criteria": [
+    "Return authorized discovery results in JSON"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

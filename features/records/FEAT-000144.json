@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000144",
+  "title": "Graceful cancellation",
+  "summary": "Candidate capability for Recoverable and reliable operation; Graceful cancellation.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000028"
+  ],
+  "acceptance_criteria": [
+    "Cancel fixture operation and leave consistent state"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

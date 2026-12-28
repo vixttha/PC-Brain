@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000159",
+  "title": "Free public CI verification",
+  "summary": "Candidate capability for Independence from paid infrastructure; Free public CI verification.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000035"
+  ],
+  "acceptance_criteria": [
+    "Verify workflows use only authorized free public runners"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

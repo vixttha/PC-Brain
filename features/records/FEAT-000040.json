@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000040",
+  "title": "Incremental filesystem scanning",
+  "summary": "Candidate capability for Intelligent filesystem understanding; Incremental filesystem scanning.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Rescan changed fixture and avoid unchanged content reads"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

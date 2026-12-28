@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000180",
+  "title": "Federated evidence provenance",
+  "summary": "Candidate capability for Authorized multi-computer intelligence; Federated evidence provenance.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000033"
+  ],
+  "acceptance_criteria": [
+    "Preserve peer identity and source revision on returned evidence"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

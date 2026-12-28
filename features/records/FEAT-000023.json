@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000023",
+  "title": "Evidence provenance tracking",
+  "summary": "Candidate capability for Evidence-backed intelligence; Evidence provenance tracking.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000006"
+  ],
+  "acceptance_criteria": [
+    "Trace observation to source and revision"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

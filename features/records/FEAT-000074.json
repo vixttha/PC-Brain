@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000074",
+  "title": "Portable skill execution interface",
+  "summary": "Candidate capability for Portable skills and plugins; Portable skill execution interface.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000016"
+  ],
+  "acceptance_criteria": [
+    "Run authorized fixture skill without harness-specific dependency"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

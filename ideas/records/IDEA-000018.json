@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000018",
+  "title": "Universal MCP connectivity",
+  "summary": "Candidate PC-Brain roadmap objective: Universal MCP connectivity. Catalog retention is not implementation approval.",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "PC-Brain master inventory conversation; owner authorized candidate retention and population on 2026-12-28."
+  },
+  "lifecycle_status": "captured",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "unknown",
+  "complexity": "unknown",
+  "categories": [
+    "P04 Agent Interoperability"
+  ],
+  "benefits": [],
+  "risks": [],
+  "related_ideas": [
+    "IDEA-000014"
+  ],
+  "evidence": []
+}

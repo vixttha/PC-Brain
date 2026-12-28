@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000132",
+  "title": "Audit event logging",
+  "summary": "Candidate capability for Secure and restricted agent access; Audit event logging.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000024"
+  ],
+  "acceptance_criteria": [
+    "Record grant and denial without secret payload"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

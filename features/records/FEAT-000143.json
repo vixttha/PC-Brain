@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000143",
+  "title": "Extraction memory limits",
+  "summary": "Candidate capability for Lightweight background operation; Extraction memory limits.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000026"
+  ],
+  "acceptance_criteria": [
+    "Stop extractor exceeding default 256 MB budget"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

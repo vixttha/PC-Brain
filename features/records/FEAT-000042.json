@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000042",
+  "title": "Deleted file reconciliation",
+  "summary": "Candidate capability for Intelligent filesystem understanding; Deleted file reconciliation.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Mark removed fixture absent without losing history"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

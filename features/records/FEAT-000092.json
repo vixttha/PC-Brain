@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000092",
+  "title": "CLI and MCP behavioral parity",
+  "summary": "Candidate capability for Universal agent compatibility; CLI and MCP behavioral parity.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000014"
+  ],
+  "acceptance_criteria": [
+    "Compare normalized results for same principal query and revision"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

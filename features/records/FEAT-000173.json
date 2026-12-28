@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000173",
+  "title": "Optional semantic search",
+  "summary": "Candidate capability for Optional local AI enhancement; Optional semantic search.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000032"
+  ],
+  "acceptance_criteria": [
+    "Return labeled semantic results only when enabled"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

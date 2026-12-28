@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000037",
+  "title": "File type identification",
+  "summary": "Candidate capability for Intelligent filesystem understanding; File type identification.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Classify known types and report unknown safely"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

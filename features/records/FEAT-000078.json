@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000078",
+  "title": "CLI inspection commands",
+  "summary": "Candidate capability for LLM-first command-line interface; CLI inspection commands.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000017"
+  ],
+  "acceptance_criteria": [
+    "Return selected entity or structured not-found error"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

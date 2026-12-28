@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000072",
+  "title": "Skill discovery",
+  "summary": "Candidate capability for Portable skills and plugins; Skill discovery.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000016"
+  ],
+  "acceptance_criteria": [
+    "Enumerate installed core skills without executing them"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

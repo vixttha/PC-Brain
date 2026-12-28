@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000154",
+  "title": "Automated unit testing",
+  "summary": "Candidate capability for Mechanical engineering verification; Automated unit testing.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000029"
+  ],
+  "acceptance_criteria": [
+    "Run deterministic unit suite and retain revision-bound results"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000135",
+  "title": "Linux compatibility",
+  "summary": "Candidate capability for Cross-platform independence; Linux compatibility.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000027"
+  ],
+  "acceptance_criteria": [
+    "Run supported fixture suite on Linux"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000139",
+  "title": "RAM budget enforcement",
+  "summary": "Candidate capability for Lightweight background operation; RAM budget enforcement.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000026"
+  ],
+  "acceptance_criteria": [
+    "Measure workload against default 1.5 GB ceiling and degrade safely"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

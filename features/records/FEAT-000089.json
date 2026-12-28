@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000089",
+  "title": "MCP tools",
+  "summary": "Candidate capability for Universal MCP connectivity; MCP tools.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000018"
+  ],
+  "acceptance_criteria": [
+    "Expose only authorized read-only tools"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

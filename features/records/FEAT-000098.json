@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000098",
+  "title": "Content search",
+  "summary": "Candidate capability for Intelligent search and information retrieval; Content search.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000019"
+  ],
+  "acceptance_criteria": [
+    "Return allowed matching content without denied text"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

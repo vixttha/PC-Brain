@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000006",
+  "title": "Deterministic relationship resolution",
+  "summary": "Candidate capability for Deterministic observation and reasoning; Deterministic relationship resolution.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000003"
+  ],
+  "acceptance_criteria": [
+    "Resolve same candidate edges identically regardless of input order"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

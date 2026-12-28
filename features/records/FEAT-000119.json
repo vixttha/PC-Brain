@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000119",
+  "title": "Path exclusion policies",
+  "summary": "Candidate capability for Privacy-first computer intelligence; Path exclusion policies.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000023"
+  ],
+  "acceptance_criteria": [
+    "Exclude denied descendants even under allowed root"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

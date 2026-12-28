@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000061",
+  "title": "Storage hardware discovery",
+  "summary": "Candidate capability for Software and hardware awareness; Storage hardware discovery.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000011"
+  ],
+  "acceptance_criteria": [
+    "Report supported disk identity and capacity"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

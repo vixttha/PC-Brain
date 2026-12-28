@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000090",
+  "title": "MCP resources",
+  "summary": "Candidate capability for Universal MCP connectivity; MCP resources.",
+  "kind": "capability",
+  "lifecycle_status": "proposed",
+  "implementation_status": "not_planned",
+  "idea_ids": [
+    "IDEA-000018"
+  ],
+  "acceptance_criteria": [
+    "Read scoped context resource and reject unauthorized URI"
+  ],
+  "testing": {
+    "status": "untested"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}
