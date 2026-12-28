@@ -603,7 +603,9 @@
     },
     {
       "activity": "Unknown",
-      "attention": [],
+      "attention": [
+        "metadata_operation_reconciliation_required"
+      ],
       "bound_default_name": false,
       "classification_provenance": "recorded_not_authenticated",
       "completion": "Unknown",
@@ -652,6 +654,7 @@
         "status": "commit_timestamp_claim",
         "tip": "85709533348077d8d7b287f21e2ed29510829efc"
       },
+      "pending_metadata_operation_path": "operations/requests/op_a2877322043f44d98eea31ce194a789f.json",
       "possible_predecessors": [],
       "presence": "present",
       "previous_names": [],
@@ -947,7 +950,7 @@
       "tip": "e2dc22c39f7a78ec5a65320836b8f5fb9ec5f020"
     }
   ],
-  "canonical_digest": "8333d3f323c9279e8e50490e3dabfcc68af41aa61b0907f33c96a63751c50ef6",
+  "canonical_digest": "82346b76b880b306f2f7f6db69e131bea9177801e3f2c3e2b7c5e1158c6d96f7",
   "counts": {
     "absent": 0,
     "present": 8,
@@ -956,16 +959,22 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-28T19:41:48.068874+00:00",
+  "generated_at": "2026-12-28T19:41:48.823871+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 13,
     "latest_event_path": "history/events/evt_a9c08aedba984e12b3c8396f5a66ded7.json",
     "latest_receipt_path": "operations/receipts/op_dc0596c3a26a411f85dd86dd8ecd5946.json",
-    "latest_request_path": "operations/requests/op_11be65fdf4624d52940bb53a07666744.json",
-    "pending": [],
+    "latest_request_path": "operations/requests/op_a2877322043f44d98eea31ce194a789f.json",
+    "pending": [
+      {
+        "outcome": "pending",
+        "receipt_paths": [],
+        "request_path": "operations/requests/op_a2877322043f44d98eea31ce194a789f.json"
+      }
+    ],
     "receipt_count": 4,
-    "request_count": 4
+    "request_count": 5
   },
   "last_observed_at": "2026-12-28T19:41:36.666436+00:00",
   "last_successful_observation_at": "2026-12-28T19:41:36.666436+00:00",
@@ -1029,11 +1038,11 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 0
+    "pending_operations": 1
   },
   "repository": "vixttha/PC-Brain",
   "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
-  "source_head": "3e0f10c58e1e29f565afc0307c57e68d46968ed1",
+  "source_head": "aa3e0e25e64ae3df8bb936d111c93bc0cab44645",
   "stale_after_seconds": 604800,
   "view_version": 1
 }
