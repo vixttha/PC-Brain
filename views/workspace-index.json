@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "da911f415e7e523016404f3c831ec77fff7a06f58cf2162761b66ce98b38af3a",
+  "canonical_digest": "4c3b391f0a89ef438b9e27a91e0da4da32ee688037897cf36aa4af37d1654544",
   "counts": {
     "not_participating": 0,
     "participating": 0,
@@ -8,16 +8,22 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-28T19:41:36.666436+00:00",
+  "generated_at": "2026-12-28T19:41:37.682042+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 9,
     "latest_event_path": "history/events/evt_ebee3c4269ce48cdb004c25b93dc3a51.json",
     "latest_receipt_path": null,
-    "latest_request_path": null,
-    "pending": [],
+    "latest_request_path": "operations/requests/op_8516b6ff39bf4681861ee76a7af9ee80.json",
+    "pending": [
+      {
+        "outcome": "pending",
+        "receipt_paths": [],
+        "request_path": "operations/requests/op_8516b6ff39bf4681861ee76a7af9ee80.json"
+      }
+    ],
     "receipt_count": 0,
-    "request_count": 0
+    "request_count": 1
   },
   "last_observed_at": "2026-12-28T19:41:36.666436+00:00",
   "last_successful_observation_at": "2026-12-28T19:41:36.666436+00:00",
@@ -82,12 +88,12 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 0
+    "pending_operations": 1
   },
   "participating": [],
   "repository": "vixttha/PC-Brain",
   "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
-  "source_head": "6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4",
+  "source_head": "cc296a5f6defca4be91977a513b484fd785d856d",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -145,7 +151,8 @@
       "scopes": [],
       "tip": "87420262c8b06397fa4e6288012042bd5436ceb6",
       "uncertainty": [
-        "membership_not_evidenced"
+        "membership_not_evidenced",
+        "metadata_operation_reconciliation_required"
       ]
     },
     {
