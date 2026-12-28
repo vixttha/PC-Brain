@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: af166932a40712389c00ede3b21096a9ea4a34c6
+Projection input head: 5b76951daf74ff0cd2d1e967feadae8bafd9d553
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;42&#58;42&#46;160210&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;42&#58;44&#46;102978&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -101,8 +101,9 @@ None recorded.
   - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
   - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
   - Uncertainty: membership_not_evidenced
-- [Veraphify](../branches/records/br_ff810f849a994e77932b179e62583fc7.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip e2dc22c39f7a78ec5a65320836b8f5fb9ec5f020
+- [Veraphify](../branches/records/br_ff810f849a994e77932b179e62583fc7.json) — Unresolved; recorded membership Not Participating; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip e2dc22c39f7a78ec5a65320836b8f5fb9ec5f020
   - [Branch context](../history/events/evt_1a2da1afb53b4987bf8b45ef7023c31e.json): Permanent relationship&#44; discovery and snapshot evidence infrastructure&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
   - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+  - [Latest decision](../workspace/memberships/mem_52e459ece39b437b8cc0cfefaeec80a7.json) · basis excluded
+  - Uncertainty: metadata_operation_reconciliation_required
