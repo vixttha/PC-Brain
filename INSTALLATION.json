@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "tool": "README HQ",
+  "version": "v0.0.7.9",
+  "package_version": "v0.0.7",
+  "source_repository": "vixttha/README-HQ",
+  "source_commit": "471938794058f70e931227cfb8acae3ac673327a",
+  "product_repository": "vixttha/PC-Brain",
+  "product_baseline": "b5abb641336530ffe4e62833374e6007025021fb",
+  "installation_branch": "README-HQ",
+  "files": [
+    {
+      "source_path": "distribution/.gitattributes",
+      "path": ".gitattributes",
+      "source_blob": "3e1cf5a71820aa5ddf9e7af77c717209d54abc09",
+      "installed_blob": "3e1cf5a71820aa5ddf9e7af77c717209d54abc09",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/AGENTS.md",
+      "path": "AGENTS.md",
+      "source_blob": "f8576e10d615b9a6ef65a5343b3acbff42d67da5",
+      "installed_blob": "f8576e10d615b9a6ef65a5343b3acbff42d67da5",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/DISTRIBUTION.json",
+      "path": "DISTRIBUTION.json",
+      "source_blob": "e2599d0d214be92664f418388b379401486bd1fb",
+      "installed_blob": "e2599d0d214be92664f418388b379401486bd1fb",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/ENGINEERING-LAWS.md",
+      "path": "ENGINEERING-LAWS.md",
+      "source_blob": "8f1956821ee179334c20e3f4a3d49dae2f5cbaf2",
+      "installed_blob": "8f1956821ee179334c20e3f4a3d49dae2f5cbaf2",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/LICENSE",
+      "path": "LICENSE",
+      "source_blob": "90abd0e6c64a135f42451762337a397bf27f4862",
+      "installed_blob": "90abd0e6c64a135f42451762337a397bf27f4862",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/NOTICE.md",
+      "path": "NOTICE.md",
+      "source_blob": "a6972f1549c2cd35ba39ac42c357965081ee991b",
+      "installed_blob": "a6972f1549c2cd35ba39ac42c357965081ee991b",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/README-GUIDE.md",
+      "path": "README-GUIDE.md",
+      "source_blob": "579dd0b858e1faa48a618b242ad8db6780656da9",
+      "installed_blob": "579dd0b858e1faa48a618b242ad8db6780656da9",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/README.md",
+      "path": "README.md",
+      "source_blob": "71bd96f8e0a8c4dc9fb09081b1988c29b1d5d45c",
+      "installed_blob": "71bd96f8e0a8c4dc9fb09081b1988c29b1d5d45c",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/REUSE.md",
+      "path": "REUSE.md",
+      "source_blob": "3fd88e8e1664c9ed3aa1ac8960303aa65e01cfe8",
+      "installed_blob": "3fd88e8e1664c9ed3aa1ac8960303aa65e01cfe8",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/examples/first_action_demo.py",
+      "path": "examples/first_action_demo.py",
+      "source_blob": "e10b0acdef96eaba0a3392ceddb23ad67d7c8fbf",
+      "installed_blob": "e10b0acdef96eaba0a3392ceddb23ad67d7c8fbf",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/graphify-hq/template/v0.0.8/CHANGELOG.md",
+      "path": "graphify-hq/template/v0.0.8/CHANGELOG.md",
+      "source_blob": "7ac6ba826ec9fd89306251e23c973f0e1d88dd88",
+      "installed_blob": "7ac6ba826ec9fd89306251e23c973f0e1d88dd88",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/graphify-hq/template/v0.0.8/README.md",
+      "path": "graphify-hq/template/v0.0.8/README.md",
+      "source_blob": "7494c3e030fc0c9dccdde47584720d7f64c38df2",
+      "installed_blob": "7494c3e030fc0c9dccdde47584720d7f64c38df2",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/graphify-hq/template/v0.0.8/evidence_map.py",
+      "path": "graphify-hq/template/v0.0.8/evidence_map.py",
+      "source_blob": "f259e8a1881ae0e73c12f237fcb87c845a53831f",
+      "installed_blob": "f259e8a1881ae0e73c12f237fcb87c845a53831f",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/graphify-hq/template/v0.0.8/github_provenance.py",
+      "path": "graphify-hq/template/v0.0.8/github_provenance.py",
+      "source_blob": "f5b533f679c9b9c50bc0e4fc866e3f913510b01f",
+      "installed_blob": "f5b533f679c9b9c50bc0e4fc866e3f913510b01f",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/graphify-hq/template/v0.0.8/requirements.txt",
+      "path": "graphify-hq/template/v0.0.8/requirements.txt",
+      "source_blob": "7fb87d30171f43c660d6c901e6bf5639bf6b75fa",
+      "installed_blob": "7fb87d30171f43c660d6c901e6bf5639bf6b75fa",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/graphify-hq/template/v0.0.8/self-map.json",
+      "path": "graphify-hq/template/v0.0.8/self-map.json",
+      "source_blob": "c8e7bc3f5c83cd61a2d4d1185135cd692a8f53ed",
+      "installed_blob": "c8e7bc3f5c83cd61a2d4d1185135cd692a8f53ed",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/graphify-hq/template/v0.0.8/self_map.py",
+      "path": "graphify-hq/template/v0.0.8/self_map.py",
+      "source_blob": "a9996a3e7d3699da9f867bcfe5037bf19d66653e",
+      "installed_blob": "a9996a3e7d3699da9f867bcfe5037bf19d66653e",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/graphify-hq/template/v0.0.8/test_evidence_map.py",
+      "path": "graphify-hq/template/v0.0.8/test_evidence_map.py",
+      "source_blob": "92284adedac9fbab856438e8be51936bab038e19",
+      "installed_blob": "92284adedac9fbab856438e8be51936bab038e19",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/learning/README.md",
+      "path": "learning/README.md",
+      "source_blob": "e839c72123f682fc988900c12587e68cd8996608",
+      "installed_blob": "e839c72123f682fc988900c12587e68cd8996608",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/learning/intake.py",
+      "path": "learning/intake.py",
+      "source_blob": "4d27c99e5317434dbb5c979b064c8b96703f39b7",
+      "installed_blob": "4d27c99e5317434dbb5c979b064c8b96703f39b7",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/licensing/APPROVED-SCOPE.json",
+      "path": "licensing/APPROVED-SCOPE.json",
+      "source_blob": "e7f7207d0fb9eb8463862b35d0f0c0689a5edcc4",
+      "installed_blob": "e7f7207d0fb9eb8463862b35d0f0c0689a5edcc4",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/licensing/PROPOSED-SCOPE.md",
+      "path": "licensing/PROPOSED-SCOPE.md",
+      "source_blob": "245541a697b789025bf8a2a1da6f7c3ed2c620f0",
+      "installed_blob": "245541a697b789025bf8a2a1da6f7c3ed2c620f0",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/licensing/PolyForm-Strict-1.0.0.md",
+      "path": "licensing/PolyForm-Strict-1.0.0.md",
+      "source_blob": "90abd0e6c64a135f42451762337a397bf27f4862",
+      "installed_blob": "90abd0e6c64a135f42451762337a397bf27f4862",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/licensing/PolyForm-text-permission.md",
+      "path": "licensing/PolyForm-text-permission.md",
+      "source_blob": "c801ad3329f26ed923accd6b3724ce5aa94ebb50",
+      "installed_blob": "c801ad3329f26ed923accd6b3724ce5aa94ebb50",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/templates/README.md",
+      "path": "templates/README.md",
+      "source_blob": "8050b18734f6b414191dfa5ffdf16d1a282835d1",
+      "installed_blob": "8050b18734f6b414191dfa5ffdf16d1a282835d1",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/templates/archive-index.json",
+      "path": "templates/archive-index.json",
+      "source_blob": "1745d7867ca226bb1e714707b7ffc32ce84a37af",
+      "installed_blob": "1745d7867ca226bb1e714707b7ffc32ce84a37af",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/tests/test_archive.py",
+      "path": "tests/test_archive.py",
+      "source_blob": "af5cc8684f432e571420db6420f7b37b945dd6e6",
+      "installed_blob": "af5cc8684f432e571420db6420f7b37b945dd6e6",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/tools/check_archive.py",
+      "path": "tools/check_archive.py",
+      "source_blob": "a6f9eb7ac04872ef539b63ca21aca71ef7a5fc21",
+      "installed_blob": "a6f9eb7ac04872ef539b63ca21aca71ef7a5fc21",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/tools/check_readme_hq.py",
+      "path": "tools/check_readme_hq.py",
+      "source_blob": "aea996f387843e3354971d9f17580d2522acc24b",
+      "installed_blob": "aea996f387843e3354971d9f17580d2522acc24b",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/tools/hq_data.py",
+      "path": "tools/hq_data.py",
+      "source_blob": "0e3a14c9c03796e94d5625fe00e13e1c0ed7753b",
+      "installed_blob": "0e3a14c9c03796e94d5625fe00e13e1c0ed7753b",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/tools/hq_navigation.py",
+      "path": "tools/hq_navigation.py",
+      "source_blob": "8ad8b4d8ad23947f5f316f317dfa78f16d7cc1e8",
+      "installed_blob": "8ad8b4d8ad23947f5f316f317dfa78f16d7cc1e8",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/tools/hq_smoke.py",
+      "path": "tools/hq_smoke.py",
+      "source_blob": "ee49a297fff1188812e8ba8e1c2f9cca83417860",
+      "installed_blob": "ee49a297fff1188812e8ba8e1c2f9cca83417860",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/tools/markdown-requirements.txt",
+      "path": "tools/markdown-requirements.txt",
+      "source_blob": "652f68d1771c58fc35ac5ae02549d41ad0dff1f6",
+      "installed_blob": "652f68d1771c58fc35ac5ae02549d41ad0dff1f6",
+      "mode": "100644"
+    },
+    {
+      "source_path": "distribution/tools/requirements.txt",
+      "path": "tools/requirements.txt",
+      "source_blob": "a67455d966c7f266da50076fae066a7833d8c061",
+      "installed_blob": "a67455d966c7f266da50076fae066a7833d8c061",
+      "mode": "100644"
+    }
+  ],
+  "status": "owner-authorized development candidate; not a published release",
+  "authorization": "2026-12-28 explicit PC-Brain public dedicated-branch exception only; original notices retained",
+  "verification": {
+    "archive_tests": "4/4 passed",
+    "dependency_installation": "not performed; Markdown renderer dependency absent in executor"
+  }
+}
