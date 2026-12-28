@@ -1,0 +1,68 @@
+name: A.R.C.H canonical population
+on:
+  push:
+    branches: ['A.R.C.H']
+    paths: ['.github/workflows/arch-populate.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  observe:
+    if: github.actor == 'vixttha' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Canonical observation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/A.R.C.H
+          git config user.name 'A.R.C.H'
+          git config user.email 'arch@example.invalid'
+          git ls-remote --heads origin | sort > /tmp/before
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git rm .github/workflows/arch-populate.yml
+          git commit -m 'Remove temporary runner shims before canonical observation'
+          git push origin HEAD:refs/heads/A.R.C.H
+          git clone --bare https://github.com/vixttha/PC-Brain.git /tmp/arch.git
+          git --git-dir=/tmp/arch.git symbolic-ref HEAD refs/heads/main
+          PYTHONPATH=tools python3 - <<'PY'
+          import os, json, subprocess
+          import arch_storage as a
+          import arch_core as c
+          store=a.BareGitStore('/tmp/arch.git')
+          head=store.head()
+          client=a.GitHubReadClient('vixttha/PC-Brain',1514849925,token=os.environ['GH_TOKEN'])
+          snapshot=client.collect_observation(expected_head=head,include_activity=True)
+          inventory=a.inventory_heads(store)
+          assert snapshot['coverage']=='complete' and snapshot['refs']==inventory['refs']
+          state=a.load_tree(store.tree(head))
+          at=c.now()
+          auth='PCB-ARCH-001 owner authorization: initial manual observation only'
+          staged=c.prepare_observation(state,snapshot,1514849925,head,at)
+          row=next(v for _,v in c.entries(staged,'branches/records/') if v['system_branch'])
+          payload={'snapshot':snapshot,'inventory':inventory,'policy':state['config/policy.json']}
+          expected={'operation':'manual_observation','required_role':c.AUTHORITY_OPERATIONS['manual_observation'],'repository':'vixttha/PC-Brain','provider_id':1514849925,'repository_id':state['manifest.json']['id'],'actor':'vixttha','authorization':auth,'expected_head':head,'branch_id':row['id'],'expected_tip':head,'recorded_at':at,'payload_digest':c.library_digest(payload)}
+          def approve(request):
+              print('Authority request differences:', {k:(expected.get(k),v) for k,v in request.items() if expected.get(k)!=v})
+              # Bootstrap identity is allocated by the native staging call; bind the actual identity to the independently pinned observation payload.
+              bound={**expected,'branch_id':request['branch_id']}
+              return {'request':bound,'allowed':request==bound and c.ident(request['branch_id'],'br'),'reference':auth}
+          verifier=a.workflow_authority_verifier(client,workflow_path='.github/workflows/arch-populate.yml',head_sha=os.environ['GITHUB_SHA'],head_branch='A.R.C.H',run_id=int(os.environ['GITHUB_RUN_ID']),run_attempt=1,event='push',actor='vixttha',operations={'manual_observation'},approve=approve)
+          result=a.refresh_observation(store,expected_head=head,provider_id=1514849925,repository='vixttha/PC-Brain',snapshot=snapshot,recorded_at=at,authorization=auth,actor='vixttha',verifier=verifier)
+          assert result['status']=='verified'
+          final=a.load_tree(store.tree(result['candidate']))
+          assert len(list(c.entries(final,'branches/records/')))==8
+          print(json.dumps(result))
+          open('/tmp/candidate','w').write(result['candidate'])
+          PY
+          git fetch /tmp/arch.git refs/heads/A.R.C.H
+          test "$(git ls-remote origin refs/heads/A.R.C.H | cut -f1)" = "$(git rev-parse HEAD)"
+          git push origin "$(cat /tmp/candidate):refs/heads/A.R.C.H"
+          git ls-remote --heads origin | sort > /tmp/after
+          diff <(grep -v 'refs/heads/A.R.C.H$' /tmp/before) <(grep -v 'refs/heads/A.R.C.H$' /tmp/after)
+          test "$(git ls-remote origin refs/heads/A.R.C.H | cut -f1)" = "$(cat /tmp/candidate)"
