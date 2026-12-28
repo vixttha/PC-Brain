@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "Lydite",
+    "presence": "present",
+    "tip": "85709533348077d8d7b287f21e2ed29510829efc"
+  },
+  "before": null,
+  "branch_id": "br_0a02d5fdb1df467b892a3bc75449fe9d",
+  "id": "evt_7cee2db4b2b14b7caa4a08cae165505a",
+  "kind": "discovered",
+  "observation_id": "obs_d65bf45d0ab645b0a3d7ddf8e68dd9c3",
+  "recorded_at": "2026-12-28T19:08:18.765917+00:00",
+  "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
+  "schema_version": 1
+}

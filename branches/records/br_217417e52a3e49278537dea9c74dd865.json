@@ -1,0 +1,22 @@
+{
+  "activity": "Unknown",
+  "completion": "Unknown",
+  "disposition": "Unknown",
+  "first_seen": "2026-12-28T19:08:18.765917+00:00",
+  "historical_role": "Unknown",
+  "id": "br_217417e52a3e49278537dea9c74dd865",
+  "identity_state": "observed",
+  "integration": "Unknown",
+  "last_observation": "obs_d65bf45d0ab645b0a3d7ddf8e68dd9c3",
+  "last_seen": "2026-12-28T19:08:18.765917+00:00",
+  "name": "README-HQ",
+  "possible_predecessors": [],
+  "presence": "present",
+  "previous_names": [],
+  "purpose": "Unknown",
+  "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
+  "restrictions": "Unknown",
+  "schema_version": 1,
+  "system_branch": false,
+  "tip": "20f74915bc4012a26ed89f490bdc7008055281b5"
+}
