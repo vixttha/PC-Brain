@@ -1,0 +1,55 @@
+name: Code Stack review
+on:
+  push:
+    branches: [Code-Stack]
+    paths: ['.github/workflows/stack-review.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify binding and run twice
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = ae725334aca832338cf959e1b4cf62eb0e2d43de
+          git fetch https://github.com/vixttha/Code-Stack.git 60546fa78456211b94df660683b11e0e529e7b24
+          python3 - <<'PY'
+          import json,subprocess
+          m=json.load(open('install-manifest.json'))
+          assert m['target_repository']=='vixttha/PC-Brain' and m['product_branch']=='main'
+          for p,v in m['package_files'].items():
+              for ref in ['HEAD',m['source_commit']]:
+                  row=subprocess.check_output(['git','ls-tree',ref,'--',p],text=True).split()
+                  assert row[:3]==[v['mode'],'blob',v['sha']],(p,ref,row)
+          print('Verified',len(m['package_files']),'package paths against upstream')
+          PY
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = b5abb641336530ffe4e62833374e6007025021fb
+          for out in /tmp/review /tmp/repeat; do
+            python3 tools/stack.py --repo . --ref b5abb641336530ffe4e62833374e6007025021fb --project PC-Brain --template-commit 60546fa78456211b94df660683b11e0e529e7b24 --out "$out"
+          done
+          diff -r /tmp/review /tmp/repeat
+          python3 - <<'PY'
+          import json,hashlib,pathlib
+          p=pathlib.Path('/tmp/review')
+          r=json.loads((p/'receipt.json').read_text())
+          s=json.loads((p/'code-stack.json').read_text())
+          assert r['source_commit']==s['source_commit']=='b5abb641336530ffe4e62833374e6007025021fb'
+          assert r['source_repository']==s['source_repository']=='vixttha/PC-Brain'
+          assert s['schema_version']==3 and not s['approved_decisions']
+          for n,h in r['outputs_sha256'].items():
+              assert hashlib.sha256((p/n).read_bytes()).hexdigest()==h
+          print((p/'REPORT.md').read_text())
+          print('PASS deterministic output and receipt binding')
+          PY
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = b5abb641336530ffe4e62833374e6007025021fb
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: code-stack-review
+          path: /tmp/review/
+          retention-days: 7
