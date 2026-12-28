@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 1287b7b02c4bbea29ee25b22358f988ee6098331
+Projection input head: 4057fee27e0b38e44c89be202c30bcd3b45149e3
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;42&#58;12&#46;317229&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;42&#58;13&#46;022521&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -18,7 +18,7 @@ Last complete observation: 2026&#45;12&#45;28T19&#58;41&#58;36&#46;666436&#43;00
 
 Observation source: github&#58;rest
 
-Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 1
+Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 0
 
 Recorded acceptance references are not independently authenticated. Integration is not release. Relationships are recorded claims, not an exhaustive dependency scan.
 
@@ -32,8 +32,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 
 - [Latest recorded event](../history/events/evt_1a2da1afb53b4987bf8b45ef7023c31e.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_3ad291a4e5364479986fb34ff65f6d1e.json) — 12 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 11 · [Latest recorded receipt](../operations/receipts/op_0d66735a65a142c981aa84199dbe94bd.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_3ad291a4e5364479986fb34ff65f6d1e.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 12 · [Latest recorded receipt](../operations/receipts/op_051010d593c1493a8185b7067b61290c.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -103,4 +102,4 @@ None recorded.
   - [Branch context](../history/events/evt_1a2da1afb53b4987bf8b45ef7023c31e.json): Permanent relationship&#44; discovery and snapshot evidence infrastructure&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
   - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+  - Uncertainty: membership_not_evidenced
