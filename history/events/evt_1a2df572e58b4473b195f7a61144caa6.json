@@ -1,0 +1,67 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "README-HQ",
+    "presence": "present",
+    "tip": "20f74915bc4012a26ed89f490bdc7008055281b5"
+  },
+  "after_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Active",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Infrastructure",
+    "restrictions": "Unknown"
+  },
+  "authorization": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only",
+  "before": {
+    "name": "README-HQ",
+    "presence": "present",
+    "tip": "20f74915bc4012a26ed89f490bdc7008055281b5"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_217417e52a3e49278537dea9c74dd865",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-28T19:42:00.635518+00:00",
+      "reference": "https://github.com/vixttha/PC-Brain/commit/20f74915bc4012a26ed89f490bdc7008055281b5",
+      "revision": "20f74915bc4012a26ed89f490bdc7008055281b5",
+      "source": "GitHub"
+    },
+    {
+      "kind": "owner_declaration",
+      "recorded_at": "2026-12-28T19:42:00.635518+00:00",
+      "reference": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only",
+      "revision": "20f74915bc4012a26ed89f490bdc7008055281b5",
+      "source": "Owner"
+    }
+  ],
+  "expected_head": "5524b50f68361f757426728dd07ba951967d9bdc",
+  "id": "evt_1a2df572e58b4473b195f7a61144caa6",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_1dbeac2c5de04ddab30f4a41c6149347",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Owner-approved persistent branch role; other dimensions remain unknown without evidence.",
+  "recorded_at": "2026-12-28T19:42:00.635518+00:00",
+  "replacement_branch_id": null,
+  "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "3796c7f0564901780f6e5c2d401fb69f6cabbc18",
+  "workspace_membership_id": null
+}
