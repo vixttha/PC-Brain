@@ -1,0 +1,41 @@
+{
+  "branch_id": "br_21fdf063c28f4c9ea03d668c69764449",
+  "changed_records": [
+    {
+      "after": "36c26af8ce66dfcd1f54aa99b45114f0de6ca7ec",
+      "before": "80a85e5fb5fbaac0fe52896f99b2ae0640a6f2e4",
+      "path": "branches/records/br_21fdf063c28f4c9ea03d668c69764449.json"
+    },
+    {
+      "after": "a10ae550b06927245f6a8226c461edd3bde580f5",
+      "before": null,
+      "path": "history/events/evt_1c979bd7fa7a43e1bd6de2396232b8fe.json"
+    }
+  ],
+  "expected_head": "bdee9b7a1d050df9e936318e6685ff09cc3d5bad",
+  "id": "op_984c9f4d2a1b46e8b6d5dd5282ca1eaa",
+  "intent_head": "e2962e9e7a81ccb62c07b8490a81419e040255b3",
+  "kind": "metadata",
+  "limitations": [],
+  "observed_head": "bdee9b7a1d050df9e936318e6685ff09cc3d5bad",
+  "observed_refs": {
+    "A.R.C.H": "bdee9b7a1d050df9e936318e6685ff09cc3d5bad",
+    "Brand-Identity": "87420262c8b06397fa4e6288012042bd5436ceb6",
+    "Code-Stack": "ae725334aca832338cf959e1b4cf62eb0e2d43de",
+    "Lydite": "85709533348077d8d7b287f21e2ed29510829efc",
+    "Provenistem": "1cff0f35fa21263a9ea00462ad6726ef5ee3852f",
+    "README-HQ": "20f74915bc4012a26ed89f490bdc7008055281b5",
+    "Veraphify": "e2dc22c39f7a78ec5a65320836b8f5fb9ec5f020",
+    "main": "b5abb641336530ffe4e62833374e6007025021fb"
+  },
+  "observed_tree": "ea3ef0af4e48aa1f1434ef436bc10bdefc90e739",
+  "operation": "context_decision",
+  "outcome": "verified",
+  "previous_receipt_id": null,
+  "readback_reference": "historical isolated Git effect tree and current unrelated ref readback",
+  "record_type": "receipt",
+  "recorded_at": "2026-12-28T19:42:00.090121+00:00",
+  "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
+  "request_id": "op_7d1595ade9744e95ba89b488657c0b6d",
+  "schema_version": 1
+}

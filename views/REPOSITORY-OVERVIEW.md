@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;PC&#45;Brain
 
-Projection input head: e2962e9e7a81ccb62c07b8490a81419e040255b3
+Projection input head: bdee9b7a1d050df9e936318e6685ff09cc3d5bad
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;41&#58;59&#46;518966&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;42&#58;00&#46;090121&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -34,8 +34,7 @@ Known identities: 8 | Present: 8 | Absent: 0 | Unresolved: 0
 
 - [Latest recorded event](../history/events/evt_1c979bd7fa7a43e1bd6de2396232b8fe.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_7d1595ade9744e95ba89b488657c0b6d.json) — 8 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 7 · [Latest recorded receipt](../operations/receipts/op_5cd425963a3848b6bb59e20e96fbddd9.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_7d1595ade9744e95ba89b488657c0b6d.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 8 · [Latest recorded receipt](../operations/receipts/op_984c9f4d2a1b46e8b6d5dd5282ca1eaa.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -50,7 +49,7 @@ Recorded branch events: 17. Use the machine-readable index, historical_timeline 
 
 Observation configuration: manual | External triggering: not established by saved view
 
-Live inventory: unverified by saved view | Pending operations: 1
+Live inventory: unverified by saved view | Pending operations: 0
 
 Scope: visible&#95;repository&#95;heads | Access: authorized&#95;visible
 
@@ -96,10 +95,10 @@ Each identity appears once below. Open its record or context for detail; exact o
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
   - [Observation](../observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json) · tip b5abb641336530ffe4e62833374e6007025021fb · [discovered](../history/events/evt_72a1854f879c4cf5acae06635409bffb.json) · 1 event(s)
-- [Provenistem](../branches/records/br_21fdf063c28f4c9ea03d668c69764449.json) — present / fresh / identity observed / metadata_operation_reconciliation_required
+- [Provenistem](../branches/records/br_21fdf063c28f4c9ea03d668c69764449.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Infrastructure / Active / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json) · tip 1cff0f35fa21263a9ea00462ad6726ef5ee3852f · [context](../history/events/evt_1c979bd7fa7a43e1bd6de2396232b8fe.json) · 3 event(s) · [Unresolved metadata operation](../operations/requests/op_7d1595ade9744e95ba89b488657c0b6d.json) · [Context](../history/events/evt_1c979bd7fa7a43e1bd6de2396232b8fe.json): Permanent roadmap and feature&#45;inventory infrastructure&#59; candidate master inventory and version scope retained on its own branch&#46; (recorded_current_revision)
+  - [Observation](../observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json) · tip 1cff0f35fa21263a9ea00462ad6726ef5ee3852f · [context](../history/events/evt_1c979bd7fa7a43e1bd6de2396232b8fe.json) · 3 event(s) · [Context](../history/events/evt_1c979bd7fa7a43e1bd6de2396232b8fe.json): Permanent roadmap and feature&#45;inventory infrastructure&#59; candidate master inventory and version scope retained on its own branch&#46; (recorded_current_revision)
 - [README&#45;HQ](../branches/records/br_217417e52a3e49278537dea9c74dd865.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown

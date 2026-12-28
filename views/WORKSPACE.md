@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: e2962e9e7a81ccb62c07b8490a81419e040255b3
+Projection input head: bdee9b7a1d050df9e936318e6685ff09cc3d5bad
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;41&#58;59&#46;518966&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;42&#58;00&#46;090121&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -18,7 +18,7 @@ Last complete observation: 2026&#45;12&#45;28T19&#58;41&#58;36&#46;666436&#43;00
 
 Observation source: github&#58;rest
 
-Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 1
+Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 0
 
 Recorded acceptance references are not independently authenticated. Integration is not release. Relationships are recorded claims, not an exhaustive dependency scan.
 
@@ -32,8 +32,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 
 - [Latest recorded event](../history/events/evt_1c979bd7fa7a43e1bd6de2396232b8fe.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_7d1595ade9744e95ba89b488657c0b6d.json) — 8 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 7 · [Latest recorded receipt](../operations/receipts/op_5cd425963a3848b6bb59e20e96fbddd9.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_7d1595ade9744e95ba89b488657c0b6d.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 8 · [Latest recorded receipt](../operations/receipts/op_984c9f4d2a1b46e8b6d5dd5282ca1eaa.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -93,7 +92,7 @@ None recorded.
   - [Branch context](../history/events/evt_1c979bd7fa7a43e1bd6de2396232b8fe.json): Permanent roadmap and feature&#45;inventory infrastructure&#59; candidate master inventory and version scope retained on its own branch&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
   - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+  - Uncertainty: membership_not_evidenced
 - [README&#45;HQ](../branches/records/br_217417e52a3e49278537dea9c74dd865.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 20f74915bc4012a26ed89f490bdc7008055281b5
   - Uncertainty: membership_not_evidenced
 - [Veraphify](../branches/records/br_ff810f849a994e77932b179e62583fc7.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip e2dc22c39f7a78ec5a65320836b8f5fb9ec5f020
