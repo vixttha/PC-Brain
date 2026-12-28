@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 944d56cd9f4a3692f89e82ddc931c4d76bd54318
+Projection input head: ca003793829c6ddd5eecaf0fb98a6b76efb2e480
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;41&#58;40&#46;021106&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;41&#58;42&#46;049193&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_e413929806ef40e68e01ab4fd95acac3.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_c05200131b754e20930c32b2980a331e.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_fa1335ddd00d4beeafb48b91dfed6f36.json) — 2 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 1 · [Latest recorded receipt](../operations/receipts/op_7a7b989a3bd948d1b5b58ed4a59b06ed.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_fa1335ddd00d4beeafb48b91dfed6f36.json) — pending; inspect actual readback; never redispatch automatically.
@@ -73,6 +73,9 @@ None recorded.
 - [A&#46;R&#46;C&#46;H](../branches/records/br_cd38fea2918141c9b2bb42c9a1fce25f.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4
   - Uncertainty: membership_not_evidenced
 - [Brand&#45;Identity](../branches/records/br_f4b7db0d2f3942cdb261e163153e5fa0.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip 87420262c8b06397fa4e6288012042bd5436ceb6
+  - [Branch context](../history/events/evt_c05200131b754e20930c32b2980a331e.json): Permanent brand identity infrastructure&#46; (recorded_current_revision)
+  - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
+  - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
   - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
 - [Code&#45;Stack](../branches/records/br_17fc59a253f34c478890dc2313e564a1.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip ae725334aca832338cf959e1b4cf62eb0e2d43de
   - Uncertainty: membership_not_evidenced
