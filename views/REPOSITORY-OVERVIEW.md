@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;PC&#45;Brain
 
-Projection input head: bfaec3ac5a35f0efbbe060104a5e022e398ab542
+Projection input head: 7e11b24401716bb17ea7e809dd11232c30285736
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;41&#58;53&#46;587241&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;41&#58;54&#46;153584&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -34,8 +34,7 @@ Known identities: 8 | Present: 8 | Absent: 0 | Unresolved: 0
 
 - [Latest recorded event](../history/events/evt_edb99aeec4c74811b74b2d8d7128cb09.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_ecb436b20b9e4fdfa786bd41b1094563.json) — 6 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 5 · [Latest recorded receipt](../operations/receipts/op_42267ab46265412e8545f483998355b1.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_ecb436b20b9e4fdfa786bd41b1094563.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 6 · [Latest recorded receipt](../operations/receipts/op_85e308a5d774480693052a5ac18b52c2.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -50,7 +49,7 @@ Recorded branch events: 15. Use the machine-readable index, historical_timeline 
 
 Observation configuration: manual | External triggering: not established by saved view
 
-Live inventory: unverified by saved view | Pending operations: 1
+Live inventory: unverified by saved view | Pending operations: 0
 
 Scope: visible&#95;repository&#95;heads | Access: authorized&#95;visible
 
@@ -88,10 +87,10 @@ Each identity appears once below. Open its record or context for detail; exact o
   - Purpose / disposition / historical role: Infrastructure / Active / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
   - [Observation](../observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json) · tip ae725334aca832338cf959e1b4cf62eb0e2d43de · [context](../history/events/evt_a9c08aedba984e12b3c8396f5a66ded7.json) · 3 event(s) · [Context](../history/events/evt_a9c08aedba984e12b3c8396f5a66ded7.json): Permanent code&#45;stack intelligence infrastructure&#59; separately installed development candidate&#46; (recorded_current_revision)
-- [Lydite](../branches/records/br_0a02d5fdb1df467b892a3bc75449fe9d.json) — present / fresh / identity observed / metadata_operation_reconciliation_required
+- [Lydite](../branches/records/br_0a02d5fdb1df467b892a3bc75449fe9d.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Infrastructure / Active / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json) · tip 85709533348077d8d7b287f21e2ed29510829efc · [context](../history/events/evt_edb99aeec4c74811b74b2d8d7128cb09.json) · 3 event(s) · [Unresolved metadata operation](../operations/requests/op_ecb436b20b9e4fdfa786bd41b1094563.json) · [Context](../history/events/evt_edb99aeec4c74811b74b2d8d7128cb09.json): Permanent test&#45;vault and verification evidence infrastructure&#46; (recorded_current_revision)
+  - [Observation](../observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json) · tip 85709533348077d8d7b287f21e2ed29510829efc · [context](../history/events/evt_edb99aeec4c74811b74b2d8d7128cb09.json) · 3 event(s) · [Context](../history/events/evt_edb99aeec4c74811b74b2d8d7128cb09.json): Permanent test&#45;vault and verification evidence infrastructure&#46; (recorded_current_revision)
 - [main](../branches/records/br_97dee437921b4b45a9fdcbada71b3c17.json) (default branch) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
