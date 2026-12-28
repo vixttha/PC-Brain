@@ -1,0 +1,44 @@
+{
+  "actor": "vixttha",
+  "authority_reference": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only; verified owner-triggered GitHub Actions run 52370987985/1",
+  "authorization": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only",
+  "branch_id": "br_217417e52a3e49278537dea9c74dd865",
+  "expected_head": "5524b50f68361f757426728dd07ba951967d9bdc",
+  "expected_refs": {
+    "A.R.C.H": "5524b50f68361f757426728dd07ba951967d9bdc",
+    "Brand-Identity": "87420262c8b06397fa4e6288012042bd5436ceb6",
+    "Code-Stack": "ae725334aca832338cf959e1b4cf62eb0e2d43de",
+    "Lydite": "85709533348077d8d7b287f21e2ed29510829efc",
+    "Provenistem": "1cff0f35fa21263a9ea00462ad6726ef5ee3852f",
+    "README-HQ": "20f74915bc4012a26ed89f490bdc7008055281b5",
+    "Veraphify": "e2dc22c39f7a78ec5a65320836b8f5fb9ec5f020",
+    "main": "b5abb641336530ffe4e62833374e6007025021fb"
+  },
+  "expected_tip": "20f74915bc4012a26ed89f490bdc7008055281b5",
+  "expected_tree": "3796c7f0564901780f6e5c2d401fb69f6cabbc18",
+  "id": "op_2c906e4a2cc44ff7bb763e850b35deaf",
+  "kind": "metadata",
+  "name": "README-HQ",
+  "operation": "lifecycle_decision",
+  "payload_digest": "8480a8ef12bbb0af4d4e9bfcd2b8acf84707a68f8e0900ebadd75660b5eb53cd",
+  "planned_changes": [
+    {
+      "after": "43804c031f5036d4384b0a64f1c7764f07391578",
+      "before": "04947b44654c4dbe73f471c5381aa46b011911a9",
+      "path": "branches/records/br_217417e52a3e49278537dea9c74dd865.json"
+    },
+    {
+      "after": "42364c56a856bdea4bdbf379d613e6dc20867c31",
+      "before": null,
+      "path": "history/events/evt_1a2df572e58b4473b195f7a61144caa6.json"
+    }
+  ],
+  "preservation_plan": "canonical metadata only; preserve every project ref and all prior records",
+  "preservation_ref": null,
+  "reason": "Owner-approved persistent branch role; other dimensions remain unknown without evidence.",
+  "record_type": "request",
+  "recorded_at": "2026-12-28T19:42:00.635518+00:00",
+  "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
+  "schema_version": 1,
+  "target_presence": "present"
+}
