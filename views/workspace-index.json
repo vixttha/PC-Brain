@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "b66932a5926fea77ff5e5548a79da327260d2a28fd733ac68392a7635e343e0a",
+  "canonical_digest": "849dbea815a2e104d1450ac9cfdb15e29e37967d16d9b1779d0228d413eef87f",
   "counts": {
     "not_participating": 0,
     "participating": 0,
@@ -8,11 +8,11 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-28T19:41:42.932984+00:00",
+  "generated_at": "2026-12-28T19:41:44.478683+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
-    "history_count": 11,
-    "latest_event_path": "history/events/evt_c05200131b754e20930c32b2980a331e.json",
+    "history_count": 12,
+    "latest_event_path": "history/events/evt_ac46d880d76f4e70a0ed796901d415ca.json",
     "latest_receipt_path": "operations/receipts/op_b497449fac60427cb42385cc6eee6920.json",
     "latest_request_path": "operations/requests/op_45686f08668446119fedeb8452b7c178.json",
     "pending": [
@@ -93,7 +93,7 @@
   "participating": [],
   "repository": "vixttha/PC-Brain",
   "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
-  "source_head": "2a0f7bafa4ce31b526984a0f942f6790c8591ba0",
+  "source_head": "9f59862b904c74b38a447ef60f2cf224da7b172f",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -188,7 +188,7 @@
       "current_presence": "present",
       "decision": null,
       "decision_path": null,
-      "disposition": "Unknown",
+      "disposition": "Active",
       "effective_membership": "Unresolved",
       "freshness": "fresh",
       "historical_scopes": [],
@@ -196,7 +196,7 @@
       "membership_history": [],
       "name": "Code-Stack",
       "observation_path": "observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json",
-      "purpose": "Unknown",
+      "purpose": "Infrastructure",
       "record_path": "branches/records/br_17fc59a253f34c478890dc2313e564a1.json",
       "recorded_membership": "Unresolved",
       "reports": [],
