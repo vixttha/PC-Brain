@@ -1,0 +1,39 @@
+{
+  "actor": "vixttha",
+  "authority_reference": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only; verified owner-triggered GitHub Actions run 52370987985/1",
+  "authorization": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only",
+  "branch_id": "br_97dee437921b4b45a9fdcbada71b3c17",
+  "expected_head": "3b741bc0fc2b70d6f0e566e6e332d200a8b80c70",
+  "expected_refs": {
+    "A.R.C.H": "3b741bc0fc2b70d6f0e566e6e332d200a8b80c70",
+    "Brand-Identity": "87420262c8b06397fa4e6288012042bd5436ceb6",
+    "Code-Stack": "ae725334aca832338cf959e1b4cf62eb0e2d43de",
+    "Lydite": "85709533348077d8d7b287f21e2ed29510829efc",
+    "Provenistem": "1cff0f35fa21263a9ea00462ad6726ef5ee3852f",
+    "README-HQ": "20f74915bc4012a26ed89f490bdc7008055281b5",
+    "Veraphify": "e2dc22c39f7a78ec5a65320836b8f5fb9ec5f020",
+    "main": "b5abb641336530ffe4e62833374e6007025021fb"
+  },
+  "expected_tip": "b5abb641336530ffe4e62833374e6007025021fb",
+  "expected_tree": "69db6d9dfa3127d63ee1134b9f490be18a4bdb67",
+  "id": "op_b97b48d4e8304153a5c10cbcd40c96d2",
+  "kind": "metadata",
+  "name": "main",
+  "operation": "workspace_decision",
+  "payload_digest": "b33c972f2828a46e79b861694bb79dd3ebceae6926695d843d40555077a17d98",
+  "planned_changes": [
+    {
+      "after": "673af3b4655e102377382b8b5911c0a197f2034b",
+      "before": null,
+      "path": "workspace/memberships/mem_63c6f10ded734b1da54454b360c196a6.json"
+    }
+  ],
+  "preservation_plan": "canonical metadata only; preserve every project ref and all prior records",
+  "preservation_ref": null,
+  "reason": "Owner policy: only explicitly authorized current project work scopes participate. System administration and independent infrastructure installation are not project work scopes.",
+  "record_type": "request",
+  "recorded_at": "2026-12-28T19:42:45.876046+00:00",
+  "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
+  "schema_version": 1,
+  "target_presence": "present"
+}
