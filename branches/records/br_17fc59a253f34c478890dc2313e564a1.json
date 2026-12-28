@@ -1,6 +1,30 @@
 {
   "activity": "Unknown",
   "completion": "Unknown",
+  "context": {
+    "data": {
+      "description": "Permanent code-stack intelligence infrastructure; separately installed development candidate.",
+      "next_context": "Read the pinned branch source and current owner-authorized task before changing it.",
+      "pull_requests": [],
+      "relationships": [],
+      "remaining": "Future work requires an explicitly authorized revision-bound scope. No unsupported dependency, release or completion claim.",
+      "source_references": [
+        {
+          "path": null,
+          "reference": "https://github.com/vixttha/PC-Brain/commit/ae725334aca832338cf959e1b4cf62eb0e2d43de",
+          "revision": "ae725334aca832338cf959e1b4cf62eb0e2d43de"
+        },
+        {
+          "path": null,
+          "reference": "https://github.com/vixttha/PC-Brain/commit/b5abb641336530ffe4e62833374e6007025021fb",
+          "revision": "b5abb641336530ffe4e62833374e6007025021fb"
+        }
+      ],
+      "what_happened": "Recovered 2 reachable Git commit(s) at the observed tip; exact source references retained. Installation is not a release or integration claim."
+    },
+    "event_id": "evt_a9c08aedba984e12b3c8396f5a66ded7",
+    "revision": "ae725334aca832338cf959e1b4cf62eb0e2d43de"
+  },
   "disposition": "Active",
   "first_seen": "2026-12-28T19:08:18.765917+00:00",
   "historical_role": "Unknown",
