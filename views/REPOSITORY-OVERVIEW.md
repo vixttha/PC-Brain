@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;PC&#45;Brain
 
-Projection input head: 678aab5d730c791a255c9d92c16250b5e77274e2
+Projection input head: 42639ab732535da3628aa119f84dd5bd864e5ac5
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;42&#58;26&#46;165637&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;42&#58;26&#46;927819&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -34,8 +34,7 @@ Known identities: 8 | Present: 8 | Absent: 0 | Unresolved: 0
 
 - [Latest recorded event](../history/events/evt_578b01f26bce473590b5c86675004f24.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_5189fb84e20c4c2d90cb2a6e32e94e55.json) — 16 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 15 · [Latest recorded receipt](../operations/receipts/op_af5cf5f81c574396a54c8d7ebe62efbb.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_5189fb84e20c4c2d90cb2a6e32e94e55.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 16 · [Latest recorded receipt](../operations/receipts/op_63fc652b286140f0be270c18b0a98dc8.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -50,7 +49,7 @@ Recorded branch events: 23. Use the machine-readable index, historical_timeline 
 
 Observation configuration: manual | External triggering: not established by saved view
 
-Live inventory: unverified by saved view | Pending operations: 1
+Live inventory: unverified by saved view | Pending operations: 0
 
 Scope: visible&#95;repository&#95;heads | Access: authorized&#95;visible
 
@@ -80,10 +79,10 @@ Each identity appears once below. Open its record or context for detail; exact o
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
   - [Observation](../observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json) · tip 6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4 · [tip_changed](../history/events/evt_ebee3c4269ce48cdb004c25b93dc3a51.json) · 2 event(s)
-- [Brand&#45;Identity](../branches/records/br_f4b7db0d2f3942cdb261e163153e5fa0.json) — present / fresh / identity observed / metadata_operation_reconciliation_required
+- [Brand&#45;Identity](../branches/records/br_f4b7db0d2f3942cdb261e163153e5fa0.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Infrastructure / Active / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json) · tip 87420262c8b06397fa4e6288012042bd5436ceb6 · [context](../history/events/evt_c05200131b754e20930c32b2980a331e.json) · 3 event(s) · [Unresolved metadata operation](../operations/requests/op_5189fb84e20c4c2d90cb2a6e32e94e55.json) · [Context](../history/events/evt_c05200131b754e20930c32b2980a331e.json): Permanent brand identity infrastructure&#46; (recorded_current_revision)
+  - [Observation](../observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json) · tip 87420262c8b06397fa4e6288012042bd5436ceb6 · [context](../history/events/evt_c05200131b754e20930c32b2980a331e.json) · 3 event(s) · [Context](../history/events/evt_c05200131b754e20930c32b2980a331e.json): Permanent brand identity infrastructure&#46; (recorded_current_revision)
 - [Code&#45;Stack](../branches/records/br_17fc59a253f34c478890dc2313e564a1.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Infrastructure / Active / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
