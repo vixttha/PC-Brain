@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "d604cbc388fab1de4c70561d473ea3b71b1d9a537696f06ab7c97602b3c4d5bb",
+  "canonical_digest": "dcfdc45052cfa30519970eb4020a7c5aa4a012b3f62207710d57c25bd6f3f493",
   "counts": {
     "not_participating": 0,
     "participating": 0,
@@ -8,21 +8,15 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-28T19:41:50.438432+00:00",
+  "generated_at": "2026-12-28T19:41:50.966221+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 14,
     "latest_event_path": "history/events/evt_4f0e9ae79f4d4efe854789dfcd373303.json",
-    "latest_receipt_path": "operations/receipts/op_dc0596c3a26a411f85dd86dd8ecd5946.json",
+    "latest_receipt_path": "operations/receipts/op_42267ab46265412e8545f483998355b1.json",
     "latest_request_path": "operations/requests/op_a2877322043f44d98eea31ce194a789f.json",
-    "pending": [
-      {
-        "outcome": "pending",
-        "receipt_paths": [],
-        "request_path": "operations/requests/op_a2877322043f44d98eea31ce194a789f.json"
-      }
-    ],
-    "receipt_count": 4,
+    "pending": [],
+    "receipt_count": 5,
     "request_count": 5
   },
   "last_observed_at": "2026-12-28T19:41:36.666436+00:00",
@@ -88,12 +82,12 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 1
+    "pending_operations": 0
   },
   "participating": [],
   "repository": "vixttha/PC-Brain",
   "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
-  "source_head": "ba651ab8ec0f54f36318d5f07993c41a6781e574",
+  "source_head": "d1e3a86f96855765c858a8948701d17629525e43",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -255,8 +249,7 @@
       "scopes": [],
       "tip": "85709533348077d8d7b287f21e2ed29510829efc",
       "uncertainty": [
-        "membership_not_evidenced",
-        "metadata_operation_reconciliation_required"
+        "membership_not_evidenced"
       ]
     },
     {

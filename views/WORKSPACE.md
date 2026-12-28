@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: ba651ab8ec0f54f36318d5f07993c41a6781e574
+Projection input head: d1e3a86f96855765c858a8948701d17629525e43
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;41&#58;50&#46;438432&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;41&#58;50&#46;966221&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -18,7 +18,7 @@ Last complete observation: 2026&#45;12&#45;28T19&#58;41&#58;36&#46;666436&#43;00
 
 Observation source: github&#58;rest
 
-Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 1
+Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 0
 
 Recorded acceptance references are not independently authenticated. Integration is not release. Relationships are recorded claims, not an exhaustive dependency scan.
 
@@ -32,8 +32,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 
 - [Latest recorded event](../history/events/evt_4f0e9ae79f4d4efe854789dfcd373303.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_a2877322043f44d98eea31ce194a789f.json) — 5 recorded requests; use operations/requests/ or operation_history for others.
-- Operation receipts: 4 · [Latest recorded receipt](../operations/receipts/op_dc0596c3a26a411f85dd86dd8ecd5946.json); historical outcomes are not current host proof.
-- [Request requiring reconciliation](../operations/requests/op_a2877322043f44d98eea31ce194a789f.json) — pending; inspect actual readback; never redispatch automatically.
+- Operation receipts: 5 · [Latest recorded receipt](../operations/receipts/op_42267ab46265412e8545f483998355b1.json); historical outcomes are not current host proof.
 
 ## Lifecycle investigation
 
@@ -83,7 +82,7 @@ None recorded.
   - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
   - Uncertainty: membership_not_evidenced
 - [Lydite](../branches/records/br_0a02d5fdb1df467b892a3bc75449fe9d.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip 85709533348077d8d7b287f21e2ed29510829efc
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+  - Uncertainty: membership_not_evidenced
 - [main](../branches/records/br_97dee437921b4b45a9fdcbada71b3c17.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip b5abb641336530ffe4e62833374e6007025021fb
   - Uncertainty: membership_not_evidenced
 - [Provenistem](../branches/records/br_21fdf063c28f4c9ea03d668c69764449.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 1cff0f35fa21263a9ea00462ad6726ef5ee3852f
