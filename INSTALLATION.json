@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "tool": "Brand-Identity",
+  "version": "v0.0.2",
+  "source_repository": "vixttha/Brand-Identity-Template",
+  "source_commit": "87d0f9aedbe69ca4b16815d6b3329efcf5889da9",
+  "product_repository": "vixttha/PC-Brain",
+  "product_baseline": "b5abb641336530ffe4e62833374e6007025021fb",
+  "installation_branch": "Brand-Identity",
+  "files": [
+    {
+      "source_path": "brand-identity/01-strategy/brief.md",
+      "path": "brand-identity/01-strategy/brief.md",
+      "source_blob": "76f34446584ff193be6a26f184f73e133d6f7efd",
+      "mode": "100644",
+      "installed_blob": "76f34446584ff193be6a26f184f73e133d6f7efd"
+    },
+    {
+      "source_path": "brand-identity/01-strategy/creative-decision.json",
+      "path": "brand-identity/01-strategy/creative-decision.json",
+      "source_blob": "6ef0d4afcdf851a56ebde362c350e97fadc3b378",
+      "mode": "100644",
+      "installed_blob": "6ef0d4afcdf851a56ebde362c350e97fadc3b378"
+    },
+    {
+      "source_path": "brand-identity/01-strategy/creative-direction.md",
+      "path": "brand-identity/01-strategy/creative-direction.md",
+      "source_blob": "32612efb165b02f00ab168cd791ab0e7f67e296a",
+      "mode": "100644",
+      "installed_blob": "32612efb165b02f00ab168cd791ab0e7f67e296a"
+    },
+    {
+      "source_path": "brand-identity/02-naming/naming.md",
+      "path": "brand-identity/02-naming/naming.md",
+      "source_blob": "9284df28dd2d1be87907a767ed3f5ddd7c04ba38",
+      "mode": "100644",
+      "installed_blob": "9284df28dd2d1be87907a767ed3f5ddd7c04ba38"
+    },
+    {
+      "source_path": "brand-identity/03-messaging/voice.md",
+      "path": "brand-identity/03-messaging/voice.md",
+      "source_blob": "63808d3411c7024d07431a628c6ac41ecbd2833e",
+      "mode": "100644",
+      "installed_blob": "63808d3411c7024d07431a628c6ac41ecbd2833e"
+    },
+    {
+      "source_path": "brand-identity/04-logo/logo.md",
+      "path": "brand-identity/04-logo/logo.md",
+      "source_blob": "2d9ea30f39f1ad07270d4e04110cba86a104b4b3",
+      "mode": "100644",
+      "installed_blob": "2d9ea30f39f1ad07270d4e04110cba86a104b4b3"
+    },
+    {
+      "source_path": "brand-identity/05-wordmark/wordmark.md",
+      "path": "brand-identity/05-wordmark/wordmark.md",
+      "source_blob": "ef64da89979f8fe91121ccb98b4ef09fd2e99349",
+      "mode": "100644",
+      "installed_blob": "ef64da89979f8fe91121ccb98b4ef09fd2e99349"
+    },
+    {
+      "source_path": "brand-identity/06-visual-system/system.md",
+      "path": "brand-identity/06-visual-system/system.md",
+      "source_blob": "36915db3654640017e260c55ec76c22b94992a0f",
+      "mode": "100644",
+      "installed_blob": "36915db3654640017e260c55ec76c22b94992a0f"
+    },
+    {
+      "source_path": "brand-identity/07-applications/applications.md",
+      "path": "brand-identity/07-applications/applications.md",
+      "source_blob": "b0c100127bb46511ea26ac6f9eb0e023021580dd",
+      "mode": "100644",
+      "installed_blob": "b0c100127bb46511ea26ac6f9eb0e023021580dd"
+    },
+    {
+      "source_path": "brand-identity/08-review/review.md",
+      "path": "brand-identity/08-review/review.md",
+      "source_blob": "c25c5a961b36fbe33caa035e852b8e9b3133a786",
+      "mode": "100644",
+      "installed_blob": "c25c5a961b36fbe33caa035e852b8e9b3133a786"
+    },
+    {
+      "source_path": "brand-identity/09-assets/README.md",
+      "path": "brand-identity/09-assets/README.md",
+      "source_blob": "e614369ab86328ad86c77d50844464fdcbc7b238",
+      "mode": "100644",
+      "installed_blob": "e614369ab86328ad86c77d50844464fdcbc7b238"
+    },
+    {
+      "source_path": "brand-identity/09-assets/manifest.json",
+      "path": "brand-identity/09-assets/manifest.json",
+      "source_blob": "5051bd5c870a8565bc93abd3a9e36a86f686c9e1",
+      "mode": "100644",
+      "installed_blob": "54253fae2d812b0969f4f186876d11336b4dceaa"
+    },
+    {
+      "source_path": "brand-identity/LICENSE",
+      "path": "brand-identity/LICENSE",
+      "source_blob": "3a31b6b1dcedea9bb0ca27243d3d7b0cb504a4f5",
+      "mode": "100644",
+      "installed_blob": "3a31b6b1dcedea9bb0ca27243d3d7b0cb504a4f5"
+    },
+    {
+      "source_path": "brand-identity/README.md",
+      "path": "brand-identity/README.md",
+      "source_blob": "2da17292c098a3e2884e19e5a6cf2779ac75399f",
+      "mode": "100644",
+      "installed_blob": "2da17292c098a3e2884e19e5a6cf2779ac75399f"
+    },
+    {
+      "source_path": "brand-identity/png_integrity.py",
+      "path": "brand-identity/png_integrity.py",
+      "source_blob": "d4ed0bb4bdfb37e1dcc65ca77f61753ed43a95de",
+      "mode": "100644",
+      "installed_blob": "d4ed0bb4bdfb37e1dcc65ca77f61753ed43a95de"
+    },
+    {
+      "source_path": "brand-identity/test_assets.py",
+      "path": "brand-identity/test_assets.py",
+      "source_blob": "37fc1a9246369162618edc975cfa3b57cd4c2fcb",
+      "mode": "100644",
+      "installed_blob": "37fc1a9246369162618edc975cfa3b57cd4c2fcb"
+    },
+    {
+      "source_path": "brand-identity/test_verify.py",
+      "path": "brand-identity/test_verify.py",
+      "source_blob": "a9efb3dcece03769ee7a8ceeb07d78d8fb8a2dd7",
+      "mode": "100644",
+      "installed_blob": "a9efb3dcece03769ee7a8ceeb07d78d8fb8a2dd7"
+    },
+    {
+      "source_path": "brand-identity/verify.py",
+      "path": "brand-identity/verify.py",
+      "source_blob": "1fdef3e1770d4b38aebc97e86232502e75c46162",
+      "mode": "100644",
+      "installed_blob": "1fdef3e1770d4b38aebc97e86232502e75c46162"
+    }
+  ],
+  "adaptations": [
+    "brand-identity/09-assets/manifest.json: kind set to project; empty assets retained"
+  ],
+  "status": "installed workspace; project use not started"
+}
