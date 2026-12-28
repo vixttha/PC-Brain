@@ -1,0 +1,36 @@
+{
+  "branch_id": "br_21fdf063c28f4c9ea03d668c69764449",
+  "changed_records": [
+    {
+      "after": "c8fdf06fcafeea9c123d2f1cba39ee8a56953102",
+      "before": null,
+      "path": "workspace/memberships/mem_a3b3d4fb19a74afe8499151f043b9249.json"
+    }
+  ],
+  "expected_head": "6974a0230e55f73316bdc369c04cf1d422dfe062",
+  "id": "op_1e864093da8e44c7acf0a951af261675",
+  "intent_head": "496cdee811a22187146740565fd06b142bc263cb",
+  "kind": "metadata",
+  "limitations": [],
+  "observed_head": "6974a0230e55f73316bdc369c04cf1d422dfe062",
+  "observed_refs": {
+    "A.R.C.H": "6974a0230e55f73316bdc369c04cf1d422dfe062",
+    "Brand-Identity": "87420262c8b06397fa4e6288012042bd5436ceb6",
+    "Code-Stack": "ae725334aca832338cf959e1b4cf62eb0e2d43de",
+    "Lydite": "85709533348077d8d7b287f21e2ed29510829efc",
+    "Provenistem": "1cff0f35fa21263a9ea00462ad6726ef5ee3852f",
+    "README-HQ": "20f74915bc4012a26ed89f490bdc7008055281b5",
+    "Veraphify": "e2dc22c39f7a78ec5a65320836b8f5fb9ec5f020",
+    "main": "b5abb641336530ffe4e62833374e6007025021fb"
+  },
+  "observed_tree": "3ca3f2367e00508d3aced42e2518dfe634c202c4",
+  "operation": "workspace_decision",
+  "outcome": "verified",
+  "previous_receipt_id": null,
+  "readback_reference": "historical isolated Git effect tree and current unrelated ref readback",
+  "record_type": "receipt",
+  "recorded_at": "2026-12-28T19:42:37.510943+00:00",
+  "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
+  "request_id": "op_ed4365d11ea34d0e9e514bbb94654d3e",
+  "schema_version": 1
+}

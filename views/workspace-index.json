@@ -1,28 +1,22 @@
 {
-  "canonical_digest": "9d2d0237d8bef653629d1f5b85785cfbbe8ee77910b62df6eb589b773b2d8145",
+  "canonical_digest": "ae2d718f823bf94d21d7fa4c8ced9c96b42af9bc0755d9cb7fb4ee563bb88ab5",
   "counts": {
-    "not_participating": 4,
+    "not_participating": 5,
     "participating": 0,
-    "unresolved": 4
+    "unresolved": 3
   },
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-28T19:42:36.699786+00:00",
+  "generated_at": "2026-12-28T19:42:37.510943+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 23,
     "latest_event_path": "history/events/evt_578b01f26bce473590b5c86675004f24.json",
-    "latest_receipt_path": "operations/receipts/op_7a28b36fd01046899a0037e30a6511cb.json",
+    "latest_receipt_path": "operations/receipts/op_1e864093da8e44c7acf0a951af261675.json",
     "latest_request_path": "operations/requests/op_ed4365d11ea34d0e9e514bbb94654d3e.json",
-    "pending": [
-      {
-        "outcome": "pending",
-        "receipt_paths": [],
-        "request_path": "operations/requests/op_ed4365d11ea34d0e9e514bbb94654d3e.json"
-      }
-    ],
-    "receipt_count": 18,
+    "pending": [],
+    "receipt_count": 19,
     "request_count": 19
   },
   "last_observed_at": "2026-12-28T19:41:36.666436+00:00",
@@ -318,120 +312,6 @@
       "scopes": [],
       "tip": "85709533348077d8d7b287f21e2ed29510829efc",
       "uncertainty": []
-    }
-  ],
-  "observation_configuration": {
-    "host_schedule_activation": "unverified",
-    "interval_seconds": null,
-    "mode": "manual"
-  },
-  "observation_id": "obs_1dbeac2c5de04ddab30f4a41c6149347",
-  "observation_path": "observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json",
-  "observation_provenance": {
-    "activity": {
-      "A.R.C.H": {
-        "committed_at": "2026-12-28T19:41:21Z",
-        "tip": "6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4"
-      },
-      "Brand-Identity": {
-        "committed_at": "2026-12-28T18:43:19Z",
-        "tip": "87420262c8b06397fa4e6288012042bd5436ceb6"
-      },
-      "Code-Stack": {
-        "committed_at": "2026-12-28T18:47:45Z",
-        "tip": "ae725334aca832338cf959e1b4cf62eb0e2d43de"
-      },
-      "Lydite": {
-        "committed_at": "2026-12-28T18:43:05Z",
-        "tip": "85709533348077d8d7b287f21e2ed29510829efc"
-      },
-      "Provenistem": {
-        "committed_at": "2026-12-28T18:34:46Z",
-        "tip": "1cff0f35fa21263a9ea00462ad6726ef5ee3852f"
-      },
-      "README-HQ": {
-        "committed_at": "2026-12-28T18:48:07Z",
-        "tip": "20f74915bc4012a26ed89f490bdc7008055281b5"
-      },
-      "Veraphify": {
-        "committed_at": "2026-12-28T18:43:58Z",
-        "tip": "e2dc22c39f7a78ec5a65320836b8f5fb9ec5f020"
-      },
-      "main": {
-        "committed_at": "2026-12-28T08:39:50Z",
-        "tip": "b5abb641336530ffe4e62833374e6007025021fb"
-      }
-    },
-    "completed_at": "2026-12-28T19:41:26.868700+00:00",
-    "metadata": {
-      "activity": "complete",
-      "integration": "not_requested",
-      "release": "not_requested"
-    },
-    "permission_scope": "authorized_visible",
-    "reference": "GitHub REST visible repository branches; authority: PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only; verified owner-triggered GitHub Actions run 52370987985/1; actor: vixttha; request digest: 4e07e8eb3e0ae8dae318eba12763d59ce285cae9dba3a8721e1f49adc7c840ee",
-    "scope": "visible_repository_heads",
-    "started_at": "2026-12-28T19:41:23.519288+00:00"
-  },
-  "observation_source": "github:rest",
-  "operational_status": {
-    "latest_attempt_complete": true,
-    "live_inventory": "unverified",
-    "live_schedule": "unverified",
-    "pending_operations": 1
-  },
-  "participating": [],
-  "repository": "vixttha/PC-Brain",
-  "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
-  "source_head": "496cdee811a22187146740565fd06b142bc263cb",
-  "stale_after_seconds": 604800,
-  "unresolved": [
-    {
-      "activity": "Unknown",
-      "authority_status": "external_verification_required",
-      "branch_context": {
-        "data": {
-          "description": "PC-Brain primary product and release coordination branch; no release inferred.",
-          "next_context": "Read the pinned branch source and current owner-authorized task before changing it.",
-          "pull_requests": [],
-          "relationships": [],
-          "remaining": "Future work requires an explicitly authorized revision-bound scope. No unsupported dependency, release or completion claim.",
-          "source_references": [
-            {
-              "path": null,
-              "reference": "https://github.com/vixttha/PC-Brain/commit/b5abb641336530ffe4e62833374e6007025021fb",
-              "revision": "b5abb641336530ffe4e62833374e6007025021fb"
-            }
-          ],
-          "what_happened": "Recovered 1 reachable Git commit(s) at the observed tip; exact source references retained. Installation is not a release or integration claim."
-        },
-        "event_id": "evt_578b01f26bce473590b5c86675004f24",
-        "revision": "b5abb641336530ffe4e62833374e6007025021fb"
-      },
-      "branch_id": "br_97dee437921b4b45a9fdcbada71b3c17",
-      "completion": "Unknown",
-      "context_status": "recorded_current_revision",
-      "continuation": [],
-      "current_presence": "present",
-      "decision": null,
-      "decision_path": null,
-      "disposition": "Active",
-      "effective_membership": "Unresolved",
-      "freshness": "fresh",
-      "historical_scopes": [],
-      "integration": "Unknown",
-      "membership_history": [],
-      "name": "main",
-      "observation_path": "observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json",
-      "purpose": "Release",
-      "record_path": "branches/records/br_97dee437921b4b45a9fdcbada71b3c17.json",
-      "recorded_membership": "Unresolved",
-      "reports": [],
-      "scopes": [],
-      "tip": "b5abb641336530ffe4e62833374e6007025021fb",
-      "uncertainty": [
-        "membership_not_evidenced"
-      ]
     },
     {
       "activity": "Unknown",
@@ -504,7 +384,7 @@
       },
       "decision_path": "workspace/memberships/mem_a3b3d4fb19a74afe8499151f043b9249.json",
       "disposition": "Active",
-      "effective_membership": "Unresolved",
+      "effective_membership": "Not Participating",
       "freshness": "fresh",
       "historical_scopes": [],
       "integration": "Unknown",
@@ -519,8 +399,120 @@
       "reports": [],
       "scopes": [],
       "tip": "1cff0f35fa21263a9ea00462ad6726ef5ee3852f",
+      "uncertainty": []
+    }
+  ],
+  "observation_configuration": {
+    "host_schedule_activation": "unverified",
+    "interval_seconds": null,
+    "mode": "manual"
+  },
+  "observation_id": "obs_1dbeac2c5de04ddab30f4a41c6149347",
+  "observation_path": "observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json",
+  "observation_provenance": {
+    "activity": {
+      "A.R.C.H": {
+        "committed_at": "2026-12-28T19:41:21Z",
+        "tip": "6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4"
+      },
+      "Brand-Identity": {
+        "committed_at": "2026-12-28T18:43:19Z",
+        "tip": "87420262c8b06397fa4e6288012042bd5436ceb6"
+      },
+      "Code-Stack": {
+        "committed_at": "2026-12-28T18:47:45Z",
+        "tip": "ae725334aca832338cf959e1b4cf62eb0e2d43de"
+      },
+      "Lydite": {
+        "committed_at": "2026-12-28T18:43:05Z",
+        "tip": "85709533348077d8d7b287f21e2ed29510829efc"
+      },
+      "Provenistem": {
+        "committed_at": "2026-12-28T18:34:46Z",
+        "tip": "1cff0f35fa21263a9ea00462ad6726ef5ee3852f"
+      },
+      "README-HQ": {
+        "committed_at": "2026-12-28T18:48:07Z",
+        "tip": "20f74915bc4012a26ed89f490bdc7008055281b5"
+      },
+      "Veraphify": {
+        "committed_at": "2026-12-28T18:43:58Z",
+        "tip": "e2dc22c39f7a78ec5a65320836b8f5fb9ec5f020"
+      },
+      "main": {
+        "committed_at": "2026-12-28T08:39:50Z",
+        "tip": "b5abb641336530ffe4e62833374e6007025021fb"
+      }
+    },
+    "completed_at": "2026-12-28T19:41:26.868700+00:00",
+    "metadata": {
+      "activity": "complete",
+      "integration": "not_requested",
+      "release": "not_requested"
+    },
+    "permission_scope": "authorized_visible",
+    "reference": "GitHub REST visible repository branches; authority: PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only; verified owner-triggered GitHub Actions run 52370987985/1; actor: vixttha; request digest: 4e07e8eb3e0ae8dae318eba12763d59ce285cae9dba3a8721e1f49adc7c840ee",
+    "scope": "visible_repository_heads",
+    "started_at": "2026-12-28T19:41:23.519288+00:00"
+  },
+  "observation_source": "github:rest",
+  "operational_status": {
+    "latest_attempt_complete": true,
+    "live_inventory": "unverified",
+    "live_schedule": "unverified",
+    "pending_operations": 0
+  },
+  "participating": [],
+  "repository": "vixttha/PC-Brain",
+  "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
+  "source_head": "6974a0230e55f73316bdc369c04cf1d422dfe062",
+  "stale_after_seconds": 604800,
+  "unresolved": [
+    {
+      "activity": "Unknown",
+      "authority_status": "external_verification_required",
+      "branch_context": {
+        "data": {
+          "description": "PC-Brain primary product and release coordination branch; no release inferred.",
+          "next_context": "Read the pinned branch source and current owner-authorized task before changing it.",
+          "pull_requests": [],
+          "relationships": [],
+          "remaining": "Future work requires an explicitly authorized revision-bound scope. No unsupported dependency, release or completion claim.",
+          "source_references": [
+            {
+              "path": null,
+              "reference": "https://github.com/vixttha/PC-Brain/commit/b5abb641336530ffe4e62833374e6007025021fb",
+              "revision": "b5abb641336530ffe4e62833374e6007025021fb"
+            }
+          ],
+          "what_happened": "Recovered 1 reachable Git commit(s) at the observed tip; exact source references retained. Installation is not a release or integration claim."
+        },
+        "event_id": "evt_578b01f26bce473590b5c86675004f24",
+        "revision": "b5abb641336530ffe4e62833374e6007025021fb"
+      },
+      "branch_id": "br_97dee437921b4b45a9fdcbada71b3c17",
+      "completion": "Unknown",
+      "context_status": "recorded_current_revision",
+      "continuation": [],
+      "current_presence": "present",
+      "decision": null,
+      "decision_path": null,
+      "disposition": "Active",
+      "effective_membership": "Unresolved",
+      "freshness": "fresh",
+      "historical_scopes": [],
+      "integration": "Unknown",
+      "membership_history": [],
+      "name": "main",
+      "observation_path": "observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json",
+      "purpose": "Release",
+      "record_path": "branches/records/br_97dee437921b4b45a9fdcbada71b3c17.json",
+      "recorded_membership": "Unresolved",
+      "reports": [],
+      "scopes": [],
+      "tip": "b5abb641336530ffe4e62833374e6007025021fb",
       "uncertainty": [
-        "metadata_operation_reconciliation_required"
+        "membership_not_evidenced"
       ]
     },
     {
