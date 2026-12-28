@@ -1,0 +1,67 @@
+{
+  "coverage": "complete",
+  "expected_head": "6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4",
+  "id": "obs_1dbeac2c5de04ddab30f4a41c6149347",
+  "limitations": [],
+  "pages": 1,
+  "provenance": {
+    "activity": {
+      "A.R.C.H": {
+        "committed_at": "2026-12-28T19:41:21Z",
+        "tip": "6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4"
+      },
+      "Brand-Identity": {
+        "committed_at": "2026-12-28T18:43:19Z",
+        "tip": "87420262c8b06397fa4e6288012042bd5436ceb6"
+      },
+      "Code-Stack": {
+        "committed_at": "2026-12-28T18:47:45Z",
+        "tip": "ae725334aca832338cf959e1b4cf62eb0e2d43de"
+      },
+      "Lydite": {
+        "committed_at": "2026-12-28T18:43:05Z",
+        "tip": "85709533348077d8d7b287f21e2ed29510829efc"
+      },
+      "Provenistem": {
+        "committed_at": "2026-12-28T18:34:46Z",
+        "tip": "1cff0f35fa21263a9ea00462ad6726ef5ee3852f"
+      },
+      "README-HQ": {
+        "committed_at": "2026-12-28T18:48:07Z",
+        "tip": "20f74915bc4012a26ed89f490bdc7008055281b5"
+      },
+      "Veraphify": {
+        "committed_at": "2026-12-28T18:43:58Z",
+        "tip": "e2dc22c39f7a78ec5a65320836b8f5fb9ec5f020"
+      },
+      "main": {
+        "committed_at": "2026-12-28T08:39:50Z",
+        "tip": "b5abb641336530ffe4e62833374e6007025021fb"
+      }
+    },
+    "completed_at": "2026-12-28T19:41:26.868700+00:00",
+    "metadata": {
+      "activity": "complete",
+      "integration": "not_requested",
+      "release": "not_requested"
+    },
+    "permission_scope": "authorized_visible",
+    "reference": "GitHub REST visible repository branches; authority: PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only; verified owner-triggered GitHub Actions run 52370987985/1; actor: vixttha; request digest: 4e07e8eb3e0ae8dae318eba12763d59ce285cae9dba3a8721e1f49adc7c840ee",
+    "scope": "visible_repository_heads",
+    "started_at": "2026-12-28T19:41:23.519288+00:00"
+  },
+  "recorded_at": "2026-12-28T19:41:36.666436+00:00",
+  "refs": {
+    "A.R.C.H": "6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4",
+    "Brand-Identity": "87420262c8b06397fa4e6288012042bd5436ceb6",
+    "Code-Stack": "ae725334aca832338cf959e1b4cf62eb0e2d43de",
+    "Lydite": "85709533348077d8d7b287f21e2ed29510829efc",
+    "Provenistem": "1cff0f35fa21263a9ea00462ad6726ef5ee3852f",
+    "README-HQ": "20f74915bc4012a26ed89f490bdc7008055281b5",
+    "Veraphify": "e2dc22c39f7a78ec5a65320836b8f5fb9ec5f020",
+    "main": "b5abb641336530ffe4e62833374e6007025021fb"
+  },
+  "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
+  "schema_version": 1,
+  "source": "github:rest"
+}

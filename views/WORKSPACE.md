@@ -4,17 +4,17 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 6760f7b5deed3c5ca647aa98fb1909a70e50b3e8
+Projection input head: 6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;08&#58;18&#46;765917&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;41&#58;36&#46;666436&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
-Last attempted observation: 2026&#45;12&#45;28T19&#58;08&#58;18&#46;765917&#43;00&#58;00
+Last attempted observation: 2026&#45;12&#45;28T19&#58;41&#58;36&#46;666436&#43;00&#58;00
 
-Last complete observation: 2026&#45;12&#45;28T19&#58;08&#58;18&#46;765917&#43;00&#58;00
+Last complete observation: 2026&#45;12&#45;28T19&#58;41&#58;36&#46;666436&#43;00&#58;00
 
 Observation source: github&#58;rest
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_e569be0838db4ac1849ebc7c150107a3.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_ebee3c4269ce48cdb004c25b93dc3a51.json) — use the branch record and machine-readable index to select other events.
 
 ## Lifecycle investigation
 
@@ -67,7 +67,7 @@ None recorded.
 
 ## Unresolved or requiring reconciliation (8)
 
-- [A&#46;R&#46;C&#46;H](../branches/records/br_cd38fea2918141c9b2bb42c9a1fce25f.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 6760f7b5deed3c5ca647aa98fb1909a70e50b3e8
+- [A&#46;R&#46;C&#46;H](../branches/records/br_cd38fea2918141c9b2bb42c9a1fce25f.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4
   - Uncertainty: membership_not_evidenced
 - [Brand&#45;Identity](../branches/records/br_f4b7db0d2f3942cdb261e163153e5fa0.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 87420262c8b06397fa4e6288012042bd5436ceb6
   - Uncertainty: membership_not_evidenced
