@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 52042bbff2295e7961a4c33b5e1332b62e73ee02
+Projection input head: 678aab5d730c791a255c9d92c16250b5e77274e2
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;42&#58;24&#46;234904&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;42&#58;26&#46;165637&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -71,11 +71,12 @@ None recorded.
 
 ## Unresolved or requiring reconciliation (7)
 
-- [Brand&#45;Identity](../branches/records/br_f4b7db0d2f3942cdb261e163153e5fa0.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip 87420262c8b06397fa4e6288012042bd5436ceb6
+- [Brand&#45;Identity](../branches/records/br_f4b7db0d2f3942cdb261e163153e5fa0.json) — Unresolved; recorded membership Not Participating; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip 87420262c8b06397fa4e6288012042bd5436ceb6
   - [Branch context](../history/events/evt_c05200131b754e20930c32b2980a331e.json): Permanent brand identity infrastructure&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
   - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+  - [Latest decision](../workspace/memberships/mem_7e8776428fc1447dbdc235e8e6323751.json) · basis excluded
+  - Uncertainty: metadata_operation_reconciliation_required
 - [Code&#45;Stack](../branches/records/br_17fc59a253f34c478890dc2313e564a1.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip ae725334aca832338cf959e1b4cf62eb0e2d43de
   - [Branch context](../history/events/evt_a9c08aedba984e12b3c8396f5a66ded7.json): Permanent code&#45;stack intelligence infrastructure&#59; separately installed development candidate&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;

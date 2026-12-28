@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "d7ba54f6189cd1d7a89bd519ac25cb88bf6be706f993f449003fca14c64b02a8",
+  "canonical_digest": "44491f30cd91c40bd8aea77ec3fe79fbcbc7c18653ef6d1f28f9e6cf9cd76be1",
   "counts": {
     "not_participating": 1,
     "participating": 0,
@@ -8,7 +8,7 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-28T19:42:24.234904+00:00",
+  "generated_at": "2026-12-28T19:42:26.165637+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 23,
@@ -149,7 +149,7 @@
   "participating": [],
   "repository": "vixttha/PC-Brain",
   "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
-  "source_head": "52042bbff2295e7961a4c33b5e1332b62e73ee02",
+  "source_head": "678aab5d730c791a255c9d92c16250b5e77274e2",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -184,24 +184,51 @@
       "context_status": "recorded_current_revision",
       "continuation": [],
       "current_presence": "present",
-      "decision": null,
-      "decision_path": null,
+      "decision": {
+        "actor": "vixttha",
+        "authorization": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only",
+        "basis": "excluded",
+        "branch_id": "br_f4b7db0d2f3942cdb261e163153e5fa0",
+        "decision_status": "accepted",
+        "evidence": [
+          {
+            "kind": "owner_declaration",
+            "recorded_at": "2026-12-28T19:42:24.234904+00:00",
+            "reference": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only",
+            "revision": "52042bbff2295e7961a4c33b5e1332b62e73ee02",
+            "source": "Owner"
+          }
+        ],
+        "expected_head": "52042bbff2295e7961a4c33b5e1332b62e73ee02",
+        "expected_tip": "87420262c8b06397fa4e6288012042bd5436ceb6",
+        "id": "mem_7e8776428fc1447dbdc235e8e6323751",
+        "previous_membership_id": null,
+        "reason": "Owner policy: only explicitly authorized current project work scopes participate. System administration and independent infrastructure installation are not project work scopes.",
+        "recorded_at": "2026-12-28T19:42:24.234904+00:00",
+        "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
+        "schema_version": 1,
+        "scope_ids": [],
+        "state": "Not Participating",
+        "workspace_id": "ws_2bfaffd012e04f4d922916bdf3d5eb87"
+      },
+      "decision_path": "workspace/memberships/mem_7e8776428fc1447dbdc235e8e6323751.json",
       "disposition": "Active",
       "effective_membership": "Unresolved",
       "freshness": "fresh",
       "historical_scopes": [],
       "integration": "Unknown",
-      "membership_history": [],
+      "membership_history": [
+        "workspace/memberships/mem_7e8776428fc1447dbdc235e8e6323751.json"
+      ],
       "name": "Brand-Identity",
       "observation_path": "observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json",
       "purpose": "Infrastructure",
       "record_path": "branches/records/br_f4b7db0d2f3942cdb261e163153e5fa0.json",
-      "recorded_membership": "Unresolved",
+      "recorded_membership": "Not Participating",
       "reports": [],
       "scopes": [],
       "tip": "87420262c8b06397fa4e6288012042bd5436ceb6",
       "uncertainty": [
-        "membership_not_evidenced",
         "metadata_operation_reconciliation_required"
       ]
     },
