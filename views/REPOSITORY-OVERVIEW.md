@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;PC&#45;Brain
 
-Projection input head: 2eaec31ef28adc9dbfd6b2cb212598da8d28f04a
+Projection input head: bfaec3ac5a35f0efbbe060104a5e022e398ab542
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;41&#58;51&#46;481991&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;41&#58;53&#46;587241&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -32,7 +32,7 @@ Known identities: 8 | Present: 8 | Absent: 0 | Unresolved: 0
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_4f0e9ae79f4d4efe854789dfcd373303.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_edb99aeec4c74811b74b2d8d7128cb09.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_ecb436b20b9e4fdfa786bd41b1094563.json) — 6 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 5 · [Latest recorded receipt](../operations/receipts/op_42267ab46265412e8545f483998355b1.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_ecb436b20b9e4fdfa786bd41b1094563.json) — pending; inspect actual readback; never redispatch automatically.
@@ -43,7 +43,7 @@ Use lifecycle_preflight to explain recorded prerequisites, dependency_review_con
 
 ## Historical investigation
 
-Recorded branch events: 14. Use the machine-readable index, historical_timeline (record-level search) and historical_revisions (exact observed revisions). Recorded time is not occurrence time; source availability remains unverified.
+Recorded branch events: 15. Use the machine-readable index, historical_timeline (record-level search) and historical_revisions (exact observed revisions). Recorded time is not occurrence time; source availability remains unverified.
 
 [Latest observation receipt](../observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json)
 
@@ -91,7 +91,7 @@ Each identity appears once below. Open its record or context for detail; exact o
 - [Lydite](../branches/records/br_0a02d5fdb1df467b892a3bc75449fe9d.json) — present / fresh / identity observed / metadata_operation_reconciliation_required
   - Purpose / disposition / historical role: Infrastructure / Active / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json) · tip 85709533348077d8d7b287f21e2ed29510829efc · [classification](../history/events/evt_4f0e9ae79f4d4efe854789dfcd373303.json) · 2 event(s) · [Unresolved metadata operation](../operations/requests/op_ecb436b20b9e4fdfa786bd41b1094563.json)
+  - [Observation](../observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json) · tip 85709533348077d8d7b287f21e2ed29510829efc · [context](../history/events/evt_edb99aeec4c74811b74b2d8d7128cb09.json) · 3 event(s) · [Unresolved metadata operation](../operations/requests/op_ecb436b20b9e4fdfa786bd41b1094563.json) · [Context](../history/events/evt_edb99aeec4c74811b74b2d8d7128cb09.json): Permanent test&#45;vault and verification evidence infrastructure&#46; (recorded_current_revision)
 - [main](../branches/records/br_97dee437921b4b45a9fdcbada71b3c17.json) (default branch) — present / fresh / identity observed
   - Purpose / disposition / historical role: Unknown / Unknown / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
