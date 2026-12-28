@@ -1,5 +1,5 @@
 {
-  "canonical_digest": "82346b76b880b306f2f7f6db69e131bea9177801e3f2c3e2b7c5e1158c6d96f7",
+  "canonical_digest": "d604cbc388fab1de4c70561d473ea3b71b1d9a537696f06ab7c97602b3c4d5bb",
   "counts": {
     "not_participating": 0,
     "participating": 0,
@@ -8,11 +8,11 @@
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-28T19:41:48.823871+00:00",
+  "generated_at": "2026-12-28T19:41:50.438432+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
-    "history_count": 13,
-    "latest_event_path": "history/events/evt_a9c08aedba984e12b3c8396f5a66ded7.json",
+    "history_count": 14,
+    "latest_event_path": "history/events/evt_4f0e9ae79f4d4efe854789dfcd373303.json",
     "latest_receipt_path": "operations/receipts/op_dc0596c3a26a411f85dd86dd8ecd5946.json",
     "latest_request_path": "operations/requests/op_a2877322043f44d98eea31ce194a789f.json",
     "pending": [
@@ -93,7 +93,7 @@
   "participating": [],
   "repository": "vixttha/PC-Brain",
   "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
-  "source_head": "aa3e0e25e64ae3df8bb936d111c93bc0cab44645",
+  "source_head": "ba651ab8ec0f54f36318d5f07993c41a6781e574",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -240,7 +240,7 @@
       "current_presence": "present",
       "decision": null,
       "decision_path": null,
-      "disposition": "Unknown",
+      "disposition": "Active",
       "effective_membership": "Unresolved",
       "freshness": "fresh",
       "historical_scopes": [],
@@ -248,7 +248,7 @@
       "membership_history": [],
       "name": "Lydite",
       "observation_path": "observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json",
-      "purpose": "Unknown",
+      "purpose": "Infrastructure",
       "record_path": "branches/records/br_0a02d5fdb1df467b892a3bc75449fe9d.json",
       "recorded_membership": "Unresolved",
       "reports": [],

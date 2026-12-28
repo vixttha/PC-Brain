@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: aa3e0e25e64ae3df8bb936d111c93bc0cab44645
+Projection input head: ba651ab8ec0f54f36318d5f07993c41a6781e574
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;41&#58;48&#46;823871&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;41&#58;50&#46;438432&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_a9c08aedba984e12b3c8396f5a66ded7.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_4f0e9ae79f4d4efe854789dfcd373303.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_a2877322043f44d98eea31ce194a789f.json) — 5 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 4 · [Latest recorded receipt](../operations/receipts/op_dc0596c3a26a411f85dd86dd8ecd5946.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_a2877322043f44d98eea31ce194a789f.json) — pending; inspect actual readback; never redispatch automatically.
@@ -82,7 +82,7 @@ None recorded.
   - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
   - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
   - Uncertainty: membership_not_evidenced
-- [Lydite](../branches/records/br_0a02d5fdb1df467b892a3bc75449fe9d.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 85709533348077d8d7b287f21e2ed29510829efc
+- [Lydite](../branches/records/br_0a02d5fdb1df467b892a3bc75449fe9d.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip 85709533348077d8d7b287f21e2ed29510829efc
   - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
 - [main](../branches/records/br_97dee437921b4b45a9fdcbada71b3c17.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip b5abb641336530ffe4e62833374e6007025021fb
   - Uncertainty: membership_not_evidenced
