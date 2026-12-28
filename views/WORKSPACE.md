@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: cc296a5f6defca4be91977a513b484fd785d856d
+Projection input head: 3f1bb47e3b496ddff9f00b3a9d210115f9173e04
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;41&#58;37&#46;682042&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;41&#58;39&#46;138304&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_ebee3c4269ce48cdb004c25b93dc3a51.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_e413929806ef40e68e01ab4fd95acac3.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_8516b6ff39bf4681861ee76a7af9ee80.json) — 1 recorded requests; use operations/requests/ or operation_history for others.
 - [Request requiring reconciliation](../operations/requests/op_8516b6ff39bf4681861ee76a7af9ee80.json) — pending; inspect actual readback; never redispatch automatically.
 
@@ -71,7 +71,7 @@ None recorded.
 
 - [A&#46;R&#46;C&#46;H](../branches/records/br_cd38fea2918141c9b2bb42c9a1fce25f.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4
   - Uncertainty: membership_not_evidenced
-- [Brand&#45;Identity](../branches/records/br_f4b7db0d2f3942cdb261e163153e5fa0.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 87420262c8b06397fa4e6288012042bd5436ceb6
+- [Brand&#45;Identity](../branches/records/br_f4b7db0d2f3942cdb261e163153e5fa0.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip 87420262c8b06397fa4e6288012042bd5436ceb6
   - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
 - [Code&#45;Stack](../branches/records/br_17fc59a253f34c478890dc2313e564a1.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip ae725334aca832338cf959e1b4cf62eb0e2d43de
   - Uncertainty: membership_not_evidenced
