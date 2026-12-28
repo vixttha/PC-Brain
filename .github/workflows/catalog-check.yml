@@ -1,0 +1,29 @@
+name: Provenistem reconciliation check
+on:
+  push:
+    branches: [Provenistem]
+    paths: ['.github/workflows/catalog-check.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: |
+          python3 -B tools/library.py check
+          python3 - <<'PY'
+          import pathlib,re,subprocess
+          p=pathlib.Path('context/RELEASE-SCOPE-v0.0.1.md').read_text()
+          assert 'Rust-first canonical core' in p
+          rows=re.findall(r'^\| \[(FEAT-\d+)\].*?\| (v0\.0\.1 candidate|Deferred roadmap) \|$',p,re.M)
+          assert len(rows)==184 and len(set(x[0] for x in rows))==184
+          assert sum(x[1]=='v0.0.1 candidate' for x in rows)==118
+          assert len(list(pathlib.Path('ideas/records').glob('IDEA-*.json')))==35
+          assert len(list(pathlib.Path('features/records').glob('FEAT-*.json')))==184
+          assert not subprocess.check_output(['git','diff','1cff0f35fa21263a9ea00462ad6726ef5ee3852f','HEAD','--','ideas','features'])
+          print('PASS scope allocation and canonical records preserved')
+          PY
