@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: f746ee2e3efa746c682d525c6f5005cef72ac870
+Projection input head: 1287b7b02c4bbea29ee25b22358f988ee6098331
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;42&#58;09&#46;974359&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;42&#58;12&#46;317229&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_d2f0ca81f18c4f998e9ec94a5c97f903.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_1a2da1afb53b4987bf8b45ef7023c31e.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_3ad291a4e5364479986fb34ff65f6d1e.json) — 12 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 11 · [Latest recorded receipt](../operations/receipts/op_0d66735a65a142c981aa84199dbe94bd.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_3ad291a4e5364479986fb34ff65f6d1e.json) — pending; inspect actual readback; never redispatch automatically.
@@ -100,4 +100,7 @@ None recorded.
   - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
   - Uncertainty: membership_not_evidenced
 - [Veraphify](../branches/records/br_ff810f849a994e77932b179e62583fc7.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip e2dc22c39f7a78ec5a65320836b8f5fb9ec5f020
+  - [Branch context](../history/events/evt_1a2da1afb53b4987bf8b45ef7023c31e.json): Permanent relationship&#44; discovery and snapshot evidence infrastructure&#46; (recorded_current_revision)
+  - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
+  - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
   - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
