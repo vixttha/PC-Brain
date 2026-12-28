@@ -1,35 +1,85 @@
 {
-  "canonical_digest": "f1622e5899211e2651da4a88c9f910ec930502024beb7f30d6efe67badaef4e6",
+  "canonical_digest": "e59de369327322a9b2020a98faf01747884cf89f8067e717e454ec7e53b7b6a3",
   "counts": {
-    "not_participating": 0,
+    "not_participating": 1,
     "participating": 0,
-    "unresolved": 8
+    "unresolved": 7
   },
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-28T19:42:22.720740+00:00",
+  "generated_at": "2026-12-28T19:42:23.484208+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
     "history_count": 23,
     "latest_event_path": "history/events/evt_578b01f26bce473590b5c86675004f24.json",
-    "latest_receipt_path": "operations/receipts/op_7944b13ca3444871ac0373bfefbc77f7.json",
+    "latest_receipt_path": "operations/receipts/op_af5cf5f81c574396a54c8d7ebe62efbb.json",
     "latest_request_path": "operations/requests/op_6228d7004ff747ddb2ed572b9e964770.json",
-    "pending": [
-      {
-        "outcome": "pending",
-        "receipt_paths": [],
-        "request_path": "operations/requests/op_6228d7004ff747ddb2ed572b9e964770.json"
-      }
-    ],
-    "receipt_count": 14,
+    "pending": [],
+    "receipt_count": 15,
     "request_count": 15
   },
   "last_observed_at": "2026-12-28T19:41:36.666436+00:00",
   "last_successful_observation_at": "2026-12-28T19:41:36.666436+00:00",
   "last_successful_observation_id": "obs_1dbeac2c5de04ddab30f4a41c6149347",
   "limitations": [],
-  "not_participating": [],
+  "not_participating": [
+    {
+      "activity": "Unknown",
+      "authority_status": "external_verification_required",
+      "branch_context": null,
+      "branch_id": "br_cd38fea2918141c9b2bb42c9a1fce25f",
+      "completion": "Unknown",
+      "context_status": "not_recorded",
+      "continuation": [],
+      "current_presence": "present",
+      "decision": {
+        "actor": "vixttha",
+        "authorization": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only",
+        "basis": "excluded",
+        "branch_id": "br_cd38fea2918141c9b2bb42c9a1fce25f",
+        "decision_status": "accepted",
+        "evidence": [
+          {
+            "kind": "owner_declaration",
+            "recorded_at": "2026-12-28T19:42:20.843014+00:00",
+            "reference": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only",
+            "revision": "1882a4c46241336f2676bca6c458f1693182faa9",
+            "source": "Owner"
+          }
+        ],
+        "expected_head": "1882a4c46241336f2676bca6c458f1693182faa9",
+        "expected_tip": "6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4",
+        "id": "mem_748b81504b984c31858d73d341e1cf61",
+        "previous_membership_id": null,
+        "reason": "Owner policy: only explicitly authorized current project work scopes participate. System administration and independent infrastructure installation are not project work scopes.",
+        "recorded_at": "2026-12-28T19:42:20.843014+00:00",
+        "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
+        "schema_version": 1,
+        "scope_ids": [],
+        "state": "Not Participating",
+        "workspace_id": "ws_2bfaffd012e04f4d922916bdf3d5eb87"
+      },
+      "decision_path": "workspace/memberships/mem_748b81504b984c31858d73d341e1cf61.json",
+      "disposition": "Unknown",
+      "effective_membership": "Not Participating",
+      "freshness": "fresh",
+      "historical_scopes": [],
+      "integration": "Unknown",
+      "membership_history": [
+        "workspace/memberships/mem_748b81504b984c31858d73d341e1cf61.json"
+      ],
+      "name": "A.R.C.H",
+      "observation_path": "observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json",
+      "purpose": "Unknown",
+      "record_path": "branches/records/br_cd38fea2918141c9b2bb42c9a1fce25f.json",
+      "recorded_membership": "Not Participating",
+      "reports": [],
+      "scopes": [],
+      "tip": "6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4",
+      "uncertainty": []
+    }
+  ],
   "observation_configuration": {
     "host_schedule_activation": "unverified",
     "interval_seconds": null,
@@ -88,71 +138,14 @@
     "latest_attempt_complete": true,
     "live_inventory": "unverified",
     "live_schedule": "unverified",
-    "pending_operations": 1
+    "pending_operations": 0
   },
   "participating": [],
   "repository": "vixttha/PC-Brain",
   "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
-  "source_head": "7d5e1dd7cc306d2d604ebf8d524ee7d9c44d00b0",
+  "source_head": "db157060cf7a38c50653d39934ca28745161d2c0",
   "stale_after_seconds": 604800,
   "unresolved": [
-    {
-      "activity": "Unknown",
-      "authority_status": "external_verification_required",
-      "branch_context": null,
-      "branch_id": "br_cd38fea2918141c9b2bb42c9a1fce25f",
-      "completion": "Unknown",
-      "context_status": "not_recorded",
-      "continuation": [],
-      "current_presence": "present",
-      "decision": {
-        "actor": "vixttha",
-        "authorization": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only",
-        "basis": "excluded",
-        "branch_id": "br_cd38fea2918141c9b2bb42c9a1fce25f",
-        "decision_status": "accepted",
-        "evidence": [
-          {
-            "kind": "owner_declaration",
-            "recorded_at": "2026-12-28T19:42:20.843014+00:00",
-            "reference": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only",
-            "revision": "1882a4c46241336f2676bca6c458f1693182faa9",
-            "source": "Owner"
-          }
-        ],
-        "expected_head": "1882a4c46241336f2676bca6c458f1693182faa9",
-        "expected_tip": "6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4",
-        "id": "mem_748b81504b984c31858d73d341e1cf61",
-        "previous_membership_id": null,
-        "reason": "Owner policy: only explicitly authorized current project work scopes participate. System administration and independent infrastructure installation are not project work scopes.",
-        "recorded_at": "2026-12-28T19:42:20.843014+00:00",
-        "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
-        "schema_version": 1,
-        "scope_ids": [],
-        "state": "Not Participating",
-        "workspace_id": "ws_2bfaffd012e04f4d922916bdf3d5eb87"
-      },
-      "decision_path": "workspace/memberships/mem_748b81504b984c31858d73d341e1cf61.json",
-      "disposition": "Unknown",
-      "effective_membership": "Unresolved",
-      "freshness": "fresh",
-      "historical_scopes": [],
-      "integration": "Unknown",
-      "membership_history": [
-        "workspace/memberships/mem_748b81504b984c31858d73d341e1cf61.json"
-      ],
-      "name": "A.R.C.H",
-      "observation_path": "observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json",
-      "purpose": "Unknown",
-      "record_path": "branches/records/br_cd38fea2918141c9b2bb42c9a1fce25f.json",
-      "recorded_membership": "Not Participating",
-      "reports": [],
-      "scopes": [],
-      "tip": "6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4",
-      "uncertainty": [
-        "metadata_operation_reconciliation_required"
-      ]
-    },
     {
       "activity": "Unknown",
       "authority_status": "external_verification_required",
