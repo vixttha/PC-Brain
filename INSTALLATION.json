@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "tool": "Veraphify",
+  "version": "v0.0.9.6 candidate",
+  "source_repository": "vixttha/Veraphify",
+  "source_commit": "2ec33af2ed07168793f8ccd3f341596ae9260d54",
+  "product_repository": "vixttha/PC-Brain",
+  "product_baseline": "b5abb641336530ffe4e62833374e6007025021fb",
+  "installation_branch": "Veraphify",
+  "files": [
+    {
+      "source_path": ".gitattributes",
+      "path": ".gitattributes",
+      "source_blob": "59f5d2959020374d3b4645f1124666e7a8abdb5a",
+      "installed_blob": "59f5d2959020374d3b4645f1124666e7a8abdb5a",
+      "mode": "100644"
+    },
+    {
+      "source_path": "ENGINEERING-LAWS.md",
+      "path": "ENGINEERING-LAWS.md",
+      "source_blob": "8f1956821ee179334c20e3f4a3d49dae2f5cbaf2",
+      "installed_blob": "8f1956821ee179334c20e3f4a3d49dae2f5cbaf2",
+      "mode": "100644"
+    },
+    {
+      "source_path": "LICENSE",
+      "path": "LICENSE",
+      "source_blob": "1466aeaa07d9f7fd502ca697353b5feace5f4e5a",
+      "installed_blob": "1466aeaa07d9f7fd502ca697353b5feace5f4e5a",
+      "mode": "100644"
+    },
+    {
+      "source_path": "README.md",
+      "path": "README.md",
+      "source_blob": "2fc68e7510dbaf8023846b960e8226822bd14a43",
+      "installed_blob": "2fc68e7510dbaf8023846b960e8226822bd14a43",
+      "mode": "100644"
+    },
+    {
+      "source_path": "docs/adopter-walkthrough.md",
+      "path": "docs/adopter-walkthrough.md",
+      "source_blob": "7d58ddfdb7aae5d2989b151cd75cb725c16f2f20",
+      "installed_blob": "7d58ddfdb7aae5d2989b151cd75cb725c16f2f20",
+      "mode": "100644"
+    },
+    {
+      "source_path": "docs/agent-navigation.md",
+      "path": "docs/agent-navigation.md",
+      "source_blob": "047e62b6555e60852596d4b8bd00cd8926db3f3f",
+      "installed_blob": "047e62b6555e60852596d4b8bd00cd8926db3f3f",
+      "mode": "100644"
+    },
+    {
+      "source_path": "docs/architecture.md",
+      "path": "docs/architecture.md",
+      "source_blob": "151b48177db0fd694deb2b61e23efe9031980610",
+      "installed_blob": "151b48177db0fd694deb2b61e23efe9031980610",
+      "mode": "100644"
+    },
+    {
+      "source_path": "docs/archive-integrity.md",
+      "path": "docs/archive-integrity.md",
+      "source_blob": "a4ecff6da6812b6a6c70cdcdafb9b4645ee2c206",
+      "installed_blob": "a4ecff6da6812b6a6c70cdcdafb9b4645ee2c206",
+      "mode": "100644"
+    },
+    {
+      "source_path": "docs/development-snapshots.md",
+      "path": "docs/development-snapshots.md",
+      "source_blob": "54a53bf5bdd7358e15dc1338a75413c8ea5fdb3b",
+      "installed_blob": "54a53bf5bdd7358e15dc1338a75413c8ea5fdb3b",
+      "mode": "100644"
+    },
+    {
+      "source_path": "docs/plans/v0.0.9.5-development-snapshots.md",
+      "path": "docs/plans/v0.0.9.5-development-snapshots.md",
+      "source_blob": "a2482cd70588d5d618e0b7993cb6e2cd25131216",
+      "installed_blob": "a2482cd70588d5d618e0b7993cb6e2cd25131216",
+      "mode": "100644"
+    },
+    {
+      "source_path": "docs/plans/v0.0.9.6-relationship-discoveries.md",
+      "path": "docs/plans/v0.0.9.6-relationship-discoveries.md",
+      "source_blob": "b3531d924d708143dd950db1fcccad3057bb6ca5",
+      "installed_blob": "b3531d924d708143dd950db1fcccad3057bb6ca5",
+      "mode": "100644"
+    },
+    {
+      "source_path": "docs/product-foundation.md",
+      "path": "docs/product-foundation.md",
+      "source_blob": "13f5bc152acd2cfbc4276215fcd95f3112d9e0a3",
+      "installed_blob": "13f5bc152acd2cfbc4276215fcd95f3112d9e0a3",
+      "mode": "100644"
+    },
+    {
+      "source_path": "docs/relationship-discoveries.md",
+      "path": "docs/relationship-discoveries.md",
+      "source_blob": "5316d71228a83b160d087048b502150bcc147d9b",
+      "installed_blob": "5316d71228a83b160d087048b502150bcc147d9b",
+      "mode": "100644"
+    },
+    {
+      "source_path": "docs/reuse.md",
+      "path": "docs/reuse.md",
+      "source_blob": "0a461af54097f19a92d3949a25a9686996ab33a7",
+      "installed_blob": "0a461af54097f19a92d3949a25a9686996ab33a7",
+      "mode": "100644"
+    },
+    {
+      "source_path": "docs/verification.md",
+      "path": "docs/verification.md",
+      "source_blob": "0fcd7b13c5050b73ac272d3cc041a503d0683443",
+      "installed_blob": "0fcd7b13c5050b73ac272d3cc041a503d0683443",
+      "mode": "100644"
+    },
+    {
+      "source_path": "lib/LYDITE-LICENSE",
+      "path": "lib/LYDITE-LICENSE",
+      "source_blob": "30e65839065c0ea88ca00a2de47d65de4313e154",
+      "installed_blob": "30e65839065c0ea88ca00a2de47d65de4313e154",
+      "mode": "100644"
+    },
+    {
+      "source_path": "lib/archive.mjs",
+      "path": "lib/archive.mjs",
+      "source_blob": "5b211ff9b89425ab322a60e0d81b48c403e2e2eb",
+      "installed_blob": "5b211ff9b89425ab322a60e0d81b48c403e2e2eb",
+      "mode": "100644"
+    },
+    {
+      "source_path": "lib/compare.mjs",
+      "path": "lib/compare.mjs",
+      "source_blob": "75543638a273d902ad790e3cacedbd05d394352e",
+      "installed_blob": "75543638a273d902ad790e3cacedbd05d394352e",
+      "mode": "100644"
+    },
+    {
+      "source_path": "lib/discoveries.mjs",
+      "path": "lib/discoveries.mjs",
+      "source_blob": "5957e36c26972e5d796fb607d38406635a6eb5ce",
+      "installed_blob": "5957e36c26972e5d796fb607d38406635a6eb5ce",
+      "mode": "100644"
+    },
+    {
+      "source_path": "lib/discovery-evidence.mjs",
+      "path": "lib/discovery-evidence.mjs",
+      "source_blob": "4df351ce1b882b06d27f1913d3b6e68fd5dd713e",
+      "installed_blob": "4df351ce1b882b06d27f1913d3b6e68fd5dd713e",
+      "mode": "100644"
+    },
+    {
+      "source_path": "lib/discovery-schema.mjs",
+      "path": "lib/discovery-schema.mjs",
+      "source_blob": "16fdc350d0d9c4d986c6fd51c45d3ef5c939112d",
+      "installed_blob": "16fdc350d0d9c4d986c6fd51c45d3ef5c939112d",
+      "mode": "100644"
+    },
+    {
+      "source_path": "lib/discovery-store.mjs",
+      "path": "lib/discovery-store.mjs",
+      "source_blob": "f113cb0e273645b9b377a9df3b61e47fe0b2fb9f",
+      "installed_blob": "f113cb0e273645b9b377a9df3b61e47fe0b2fb9f",
+      "mode": "100644"
+    },
+    {
+      "source_path": "lib/handoff-profile.json",
+      "path": "lib/handoff-profile.json",
+      "source_blob": "d5bf5921531cf4e4558adeb9dead1626ce8f77dc",
+      "installed_blob": "d5bf5921531cf4e4558adeb9dead1626ce8f77dc",
+      "mode": "100644"
+    },
+    {
+      "source_path": "lib/inspect-evidence.mjs",
+      "path": "lib/inspect-evidence.mjs",
+      "source_blob": "aac3e4db84a88b89483152526cbc9f43f3ded12b",
+      "installed_blob": "aac3e4db84a88b89483152526cbc9f43f3ded12b",
+      "mode": "100644"
+    },
+    {
+      "source_path": "lib/navigation.mjs",
+      "path": "lib/navigation.mjs",
+      "source_blob": "6f50790055bae4621691dcbc1fe1c014d829c409",
+      "installed_blob": "6f50790055bae4621691dcbc1fe1c014d829c409",
+      "mode": "100644"
+    },
+    {
+      "source_path": "lib/snapshots.mjs",
+      "path": "lib/snapshots.mjs",
+      "source_blob": "942da68e03cfb71ed2e9d9ecc0d3a1767ba32270",
+      "installed_blob": "942da68e03cfb71ed2e9d9ecc0d3a1767ba32270",
+      "mode": "100644"
+    },
+    {
+      "source_path": "tests/archive-integrity.test.mjs",
+      "path": "tests/archive-integrity.test.mjs",
+      "source_blob": "29e8995e3acacb206beb791cb0cd1bb7980fd055",
+      "installed_blob": "29e8995e3acacb206beb791cb0cd1bb7980fd055",
+      "mode": "100644"
+    },
+    {
+      "source_path": "tests/build-discovery-handoff.py",
+      "path": "tests/build-discovery-handoff.py",
+      "source_blob": "7ad2013e56fcd80f4be3472e02e93b918cc4a615",
+      "installed_blob": "7ad2013e56fcd80f4be3472e02e93b918cc4a615",
+      "mode": "100644"
+    },
+    {
+      "source_path": "tests/build-discovery-records.mjs",
+      "path": "tests/build-discovery-records.mjs",
+      "source_blob": "839d85e0bc70a2c30a56dfbc5e05e4405b306f3c",
+      "installed_blob": "839d85e0bc70a2c30a56dfbc5e05e4405b306f3c",
+      "mode": "100644"
+    },
+    {
+      "source_path": "tests/build-product-discoveries.mjs",
+      "path": "tests/build-product-discoveries.mjs",
+      "source_blob": "e8fa095a9626bfc868aa80a2ccfdc18a7da70c0a",
+      "installed_blob": "e8fa095a9626bfc868aa80a2ccfdc18a7da70c0a",
+      "mode": "100644"
+    },
+    {
+      "source_path": "tests/build-product-discoveries.py",
+      "path": "tests/build-product-discoveries.py",
+      "source_blob": "4ba517232eaca106c2d62abbf31d6c35cbbbdd84",
+      "installed_blob": "4ba517232eaca106c2d62abbf31d6c35cbbbdd84",
+      "mode": "100644"
+    },
+    {
+      "source_path": "tests/build-snapshot-handoff.py",
+      "path": "tests/build-snapshot-handoff.py",
+      "source_blob": "46439207d2a6b73c2dd96cd98324311cc240063b",
+      "installed_blob": "46439207d2a6b73c2dd96cd98324311cc240063b",
+      "mode": "100644"
+    },
+    {
+      "source_path": "tests/discoveries.test.mjs",
+      "path": "tests/discoveries.test.mjs",
+      "source_blob": "c4fead56a2047ad8a6f03e4482c6dbb9b2d9138d",
+      "installed_blob": "c4fead56a2047ad8a6f03e4482c6dbb9b2d9138d",
+      "mode": "100644"
+    },
+    {
+      "source_path": "tests/discovery-fixture.mjs",
+      "path": "tests/discovery-fixture.mjs",
+      "source_blob": "0ae46d03a95bc13037be143538a2c5d4e39f55d2",
+      "installed_blob": "0ae46d03a95bc13037be143538a2c5d4e39f55d2",
+      "mode": "100644"
+    },
+    {
+      "source_path": "tests/navigation.test.mjs",
+      "path": "tests/navigation.test.mjs",
+      "source_blob": "6dce7fcd03a14ea5bdef727b2804c8ceea42f261",
+      "installed_blob": "6dce7fcd03a14ea5bdef727b2804c8ceea42f261",
+      "mode": "100644"
+    },
+    {
+      "source_path": "tests/replay-discovery-handoff.mjs",
+      "path": "tests/replay-discovery-handoff.mjs",
+      "source_blob": "34e4cae6a8f740b4f9fc5dc5df932daeef7962a6",
+      "installed_blob": "34e4cae6a8f740b4f9fc5dc5df932daeef7962a6",
+      "mode": "100644"
+    },
+    {
+      "source_path": "tests/replay-product-discoveries.mjs",
+      "path": "tests/replay-product-discoveries.mjs",
+      "source_blob": "3866efa0ec090a7ad4ff64033edf8cedee3bb7ec",
+      "installed_blob": "3866efa0ec090a7ad4ff64033edf8cedee3bb7ec",
+      "mode": "100644"
+    },
+    {
+      "source_path": "tests/replay-snapshot-handoff.mjs",
+      "path": "tests/replay-snapshot-handoff.mjs",
+      "source_blob": "f3198b555a8d174271d17fc5169b508897db4ceb",
+      "installed_blob": "f3198b555a8d174271d17fc5169b508897db4ceb",
+      "mode": "100644"
+    },
+    {
+      "source_path": "tests/snapshots.test.mjs",
+      "path": "tests/snapshots.test.mjs",
+      "source_blob": "12962d84765e40c1e1c3d4f063fcd6811e6c690d",
+      "installed_blob": "12962d84765e40c1e1c3d4f063fcd6811e6c690d",
+      "mode": "100644"
+    },
+    {
+      "source_path": "veraphifiy.mjs",
+      "path": "veraphifiy.mjs",
+      "source_blob": "06ee1ef2cba0d23be7cc05ae730593f8ce4a0f78",
+      "installed_blob": "06ee1ef2cba0d23be7cc05ae730593f8ce4a0f78",
+      "mode": "100644"
+    }
+  ],
+  "excluded": [
+    "upstream CI workflows",
+    "upstream product evidence archive (available at pinned source)"
+  ],
+  "status": "development candidate; not a published release; PC-Brain archive not populated",
+  "verification": {
+    "node": "24.24.0",
+    "cli_version": "v0.0.9.6",
+    "tests_passed": 17,
+    "tests_failed": 1,
+    "limitation": "Historical Provenistem fixture fetch blocked by TLS certificate failure; no product failure inferred; integration unverified"
+  }
+}
