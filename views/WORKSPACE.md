@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 42639ab732535da3628aa119f84dd5bd864e5ac5
+Projection input head: b14c86aef390cf952f9c17bb347f1411cb5aa592
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;42&#58;26&#46;927819&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;42&#58;27&#46;678416&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -18,7 +18,7 @@ Last complete observation: 2026&#45;12&#45;28T19&#58;41&#58;36&#46;666436&#43;00
 
 Observation source: github&#58;rest
 
-Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 0
+Live inventory: unverified by saved view | Observation mode: manual | Pending operations: 1
 
 Recorded acceptance references are not independently authenticated. Integration is not release. Relationships are recorded claims, not an exhaustive dependency scan.
 
@@ -31,8 +31,9 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
 - [Latest recorded event](../history/events/evt_578b01f26bce473590b5c86675004f24.json) — use the branch record and machine-readable index to select other events.
-- [Latest operation request](../operations/requests/op_5189fb84e20c4c2d90cb2a6e32e94e55.json) — 16 recorded requests; use operations/requests/ or operation_history for others.
+- [Latest operation request](../operations/requests/op_b082c181f4cb40dc8be69b6db9cca6a2.json) — 17 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 16 · [Latest recorded receipt](../operations/receipts/op_63fc652b286140f0be270c18b0a98dc8.json); historical outcomes are not current host proof.
+- [Request requiring reconciliation](../operations/requests/op_b082c181f4cb40dc8be69b6db9cca6a2.json) — pending; inspect actual readback; never redispatch automatically.
 
 ## Lifecycle investigation
 
@@ -79,7 +80,7 @@ None recorded.
   - [Branch context](../history/events/evt_a9c08aedba984e12b3c8396f5a66ded7.json): Permanent code&#45;stack intelligence infrastructure&#59; separately installed development candidate&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
   - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
-  - Uncertainty: membership_not_evidenced
+  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
 - [Lydite](../branches/records/br_0a02d5fdb1df467b892a3bc75449fe9d.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip 85709533348077d8d7b287f21e2ed29510829efc
   - [Branch context](../history/events/evt_edb99aeec4c74811b74b2d8d7128cb09.json): Permanent test&#45;vault and verification evidence infrastructure&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
