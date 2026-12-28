@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 32d9b963cac9530f5ef264f2b9e27e1ce6dcfac3
+Projection input head: 496cdee811a22187146740565fd06b142bc263cb
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;42&#58;34&#46;812439&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;42&#58;36&#46;699786&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -91,11 +91,12 @@ None recorded.
   - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
   - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
   - Uncertainty: membership_not_evidenced
-- [Provenistem](../branches/records/br_21fdf063c28f4c9ea03d668c69764449.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip 1cff0f35fa21263a9ea00462ad6726ef5ee3852f
+- [Provenistem](../branches/records/br_21fdf063c28f4c9ea03d668c69764449.json) — Unresolved; recorded membership Not Participating; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip 1cff0f35fa21263a9ea00462ad6726ef5ee3852f
   - [Branch context](../history/events/evt_1c979bd7fa7a43e1bd6de2396232b8fe.json): Permanent roadmap and feature&#45;inventory infrastructure&#59; candidate master inventory and version scope retained on its own branch&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
   - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+  - [Latest decision](../workspace/memberships/mem_a3b3d4fb19a74afe8499151f043b9249.json) · basis excluded
+  - Uncertainty: metadata_operation_reconciliation_required
 - [README&#45;HQ](../branches/records/br_217417e52a3e49278537dea9c74dd865.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip 20f74915bc4012a26ed89f490bdc7008055281b5
   - [Branch context](../history/events/evt_5e91acfbbb8c476a83d7fb257fd8af35.json): Permanent README engineering infrastructure&#59; independently installed development candidate&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
