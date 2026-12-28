@@ -1,7 +1,7 @@
 {
   "activity": "Unknown",
   "completion": "Unknown",
-  "disposition": "Unknown",
+  "disposition": "Active",
   "first_seen": "2026-12-28T19:08:18.765917+00:00",
   "historical_role": "Unknown",
   "id": "br_21fdf063c28f4c9ea03d668c69764449",
@@ -13,7 +13,7 @@
   "possible_predecessors": [],
   "presence": "present",
   "previous_names": [],
-  "purpose": "Unknown",
+  "purpose": "Infrastructure",
   "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
   "restrictions": "Unknown",
   "schema_version": 1,
