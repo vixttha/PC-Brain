@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 1882a4c46241336f2676bca6c458f1693182faa9
+Projection input head: 7d5e1dd7cc306d2d604ebf8d524ee7d9c44d00b0
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;42&#58;20&#46;843014&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;42&#58;22&#46;720740&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -70,8 +70,9 @@ None recorded.
 
 ## Unresolved or requiring reconciliation (8)
 
-- [A&#46;R&#46;C&#46;H](../branches/records/br_cd38fea2918141c9b2bb42c9a1fce25f.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4
-  - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
+- [A&#46;R&#46;C&#46;H](../branches/records/br_cd38fea2918141c9b2bb42c9a1fce25f.json) — Unresolved; recorded membership Not Participating; Unknown; present; purpose Unknown; disposition Unknown; completion Unknown; integration Unknown; tip 6f666ebf4aa5ebe81d91fc6bab3884bc01152fa4
+  - [Latest decision](../workspace/memberships/mem_748b81504b984c31858d73d341e1cf61.json) · basis excluded
+  - Uncertainty: metadata_operation_reconciliation_required
 - [Brand&#45;Identity](../branches/records/br_f4b7db0d2f3942cdb261e163153e5fa0.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip 87420262c8b06397fa4e6288012042bd5436ceb6
   - [Branch context](../history/events/evt_c05200131b754e20930c32b2980a331e.json): Permanent brand identity infrastructure&#46; (recorded_current_revision)
   - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
