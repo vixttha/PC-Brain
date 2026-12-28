@@ -4,11 +4,11 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;PC&#45;Brain
 
-Projection input head: 6974a0230e55f73316bdc369c04cf1d422dfe062
+Projection input head: 2047f61b89b69dbdb00de20930be70a5a42e87aa
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;42&#58;37&#46;510943&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;42&#58;38&#46;349152&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -33,8 +33,9 @@ Known identities: 8 | Present: 8 | Absent: 0 | Unresolved: 0
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
 - [Latest recorded event](../history/events/evt_578b01f26bce473590b5c86675004f24.json) — use the branch record and machine-readable index to select other events.
-- [Latest operation request](../operations/requests/op_ed4365d11ea34d0e9e514bbb94654d3e.json) — 19 recorded requests; use operations/requests/ or operation_history for others.
+- [Latest operation request](../operations/requests/op_2af96708808c4cc99c618f79f6015baa.json) — 20 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 19 · [Latest recorded receipt](../operations/receipts/op_1e864093da8e44c7acf0a951af261675.json); historical outcomes are not current host proof.
+- [Request requiring reconciliation](../operations/requests/op_2af96708808c4cc99c618f79f6015baa.json) — pending; inspect actual readback; never redispatch automatically.
 
 ## Lifecycle investigation
 
@@ -49,7 +50,7 @@ Recorded branch events: 23. Use the machine-readable index, historical_timeline 
 
 Observation configuration: manual | External triggering: not established by saved view
 
-Live inventory: unverified by saved view | Pending operations: 0
+Live inventory: unverified by saved view | Pending operations: 1
 
 Scope: visible&#95;repository&#95;heads | Access: authorized&#95;visible
 
@@ -99,10 +100,10 @@ Each identity appears once below. Open its record or context for detail; exact o
   - Purpose / disposition / historical role: Infrastructure / Active / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
   - [Observation](../observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json) · tip 1cff0f35fa21263a9ea00462ad6726ef5ee3852f · [context](../history/events/evt_1c979bd7fa7a43e1bd6de2396232b8fe.json) · 3 event(s) · [Context](../history/events/evt_1c979bd7fa7a43e1bd6de2396232b8fe.json): Permanent roadmap and feature&#45;inventory infrastructure&#59; candidate master inventory and version scope retained on its own branch&#46; (recorded_current_revision)
-- [README&#45;HQ](../branches/records/br_217417e52a3e49278537dea9c74dd865.json) — present / fresh / identity observed
+- [README&#45;HQ](../branches/records/br_217417e52a3e49278537dea9c74dd865.json) — present / fresh / identity observed / metadata_operation_reconciliation_required
   - Purpose / disposition / historical role: Infrastructure / Active / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
-  - [Observation](../observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json) · tip 20f74915bc4012a26ed89f490bdc7008055281b5 · [context](../history/events/evt_5e91acfbbb8c476a83d7fb257fd8af35.json) · 3 event(s) · [Context](../history/events/evt_5e91acfbbb8c476a83d7fb257fd8af35.json): Permanent README engineering infrastructure&#59; independently installed development candidate&#46; (recorded_current_revision)
+  - [Observation](../observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json) · tip 20f74915bc4012a26ed89f490bdc7008055281b5 · [context](../history/events/evt_5e91acfbbb8c476a83d7fb257fd8af35.json) · 3 event(s) · [Unresolved metadata operation](../operations/requests/op_2af96708808c4cc99c618f79f6015baa.json) · [Context](../history/events/evt_5e91acfbbb8c476a83d7fb257fd8af35.json): Permanent README engineering infrastructure&#59; independently installed development candidate&#46; (recorded_current_revision)
 - [Veraphify](../branches/records/br_ff810f849a994e77932b179e62583fc7.json) — present / fresh / identity observed
   - Purpose / disposition / historical role: Infrastructure / Active / Unknown
   - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
