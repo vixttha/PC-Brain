@@ -1,6 +1,25 @@
 {
   "activity": "Unknown",
   "completion": "Unknown",
+  "context": {
+    "data": {
+      "description": "PC-Brain primary product and release coordination branch; no release inferred.",
+      "next_context": "Read the pinned branch source and current owner-authorized task before changing it.",
+      "pull_requests": [],
+      "relationships": [],
+      "remaining": "Future work requires an explicitly authorized revision-bound scope. No unsupported dependency, release or completion claim.",
+      "source_references": [
+        {
+          "path": null,
+          "reference": "https://github.com/vixttha/PC-Brain/commit/b5abb641336530ffe4e62833374e6007025021fb",
+          "revision": "b5abb641336530ffe4e62833374e6007025021fb"
+        }
+      ],
+      "what_happened": "Recovered 1 reachable Git commit(s) at the observed tip; exact source references retained. Installation is not a release or integration claim."
+    },
+    "event_id": "evt_578b01f26bce473590b5c86675004f24",
+    "revision": "b5abb641336530ffe4e62833374e6007025021fb"
+  },
   "disposition": "Active",
   "first_seen": "2026-12-28T19:08:18.765917+00:00",
   "historical_role": "Unknown",

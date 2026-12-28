@@ -4,11 +4,11 @@ Derived navigation; one current unreleased workspace per repository.
 
 [Repository Branch Library](REPOSITORY-OVERVIEW.md) · [Machine-readable workspace](workspace-index.json)
 
-Projection input head: 3c3b64650e3ef9073a8314ba41fbe13557c001ff
+Projection input head: b8fbdf5d3465e5a23b5fd126775070a6e7f373b2
 
 Installed source revision: f4f288ecbce7af4741ee250a18e3374c7f5b548e
 
-Generated: 2026&#45;12&#45;28T19&#58;42&#58;16&#46;890392&#43;00&#58;00
+Generated: 2026&#45;12&#45;28T19&#58;42&#58;19&#46;374941&#43;00&#58;00
 
 Coverage: complete | Freshness: fresh
 
@@ -30,7 +30,7 @@ Recorded acceptance references are not independently authenticated. Integration 
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
-- [Latest recorded event](../history/events/evt_5489edca24f44bfd8a5c4d3a6e199c4d.json) — use the branch record and machine-readable index to select other events.
+- [Latest recorded event](../history/events/evt_578b01f26bce473590b5c86675004f24.json) — use the branch record and machine-readable index to select other events.
 - [Latest operation request](../operations/requests/op_d3ebe49260474294aa6183dd89cc4263.json) — 14 recorded requests; use operations/requests/ or operation_history for others.
 - Operation receipts: 13 · [Latest recorded receipt](../operations/receipts/op_dcd43c0f6bb44b828bed0bb91e9eb5bc.json); historical outcomes are not current host proof.
 - [Request requiring reconciliation](../operations/requests/op_d3ebe49260474294aa6183dd89cc4263.json) — pending; inspect actual readback; never redispatch automatically.
@@ -88,6 +88,9 @@ None recorded.
   - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
   - Uncertainty: membership_not_evidenced
 - [main](../branches/records/br_97dee437921b4b45a9fdcbada71b3c17.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Release; disposition Active; completion Unknown; integration Unknown; tip b5abb641336530ffe4e62833374e6007025021fb
+  - [Branch context](../history/events/evt_578b01f26bce473590b5c86675004f24.json): PC&#45;Brain primary product and release coordination branch&#59; no release inferred&#46; (recorded_current_revision)
+  - Recorded remaining context (does not discharge scope obligations): Future work requires an explicitly authorized revision&#45;bound scope&#46; No unsupported dependency&#44; release or completion claim&#46;
+  - Recorded continuation at current revision: Read the pinned branch source and current owner&#45;authorized task before changing it&#46;
   - Uncertainty: membership_not_evidenced, metadata_operation_reconciliation_required
 - [Provenistem](../branches/records/br_21fdf063c28f4c9ea03d668c69764449.json) — Unresolved; recorded membership Unresolved; Unknown; present; purpose Infrastructure; disposition Active; completion Unknown; integration Unknown; tip 1cff0f35fa21263a9ea00462ad6726ef5ee3852f
   - [Branch context](../history/events/evt_1c979bd7fa7a43e1bd6de2396232b8fe.json): Permanent roadmap and feature&#45;inventory infrastructure&#59; candidate master inventory and version scope retained on its own branch&#46; (recorded_current_revision)

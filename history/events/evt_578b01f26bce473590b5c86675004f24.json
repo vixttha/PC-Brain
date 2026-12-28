@@ -1,0 +1,51 @@
+{
+  "actor": "vixttha",
+  "after": {
+    "name": "main",
+    "presence": "present",
+    "tip": "b5abb641336530ffe4e62833374e6007025021fb"
+  },
+  "after_context": {
+    "description": "PC-Brain primary product and release coordination branch; no release inferred.",
+    "next_context": "Read the pinned branch source and current owner-authorized task before changing it.",
+    "pull_requests": [],
+    "relationships": [],
+    "remaining": "Future work requires an explicitly authorized revision-bound scope. No unsupported dependency, release or completion claim.",
+    "source_references": [
+      {
+        "path": null,
+        "reference": "https://github.com/vixttha/PC-Brain/commit/b5abb641336530ffe4e62833374e6007025021fb",
+        "revision": "b5abb641336530ffe4e62833374e6007025021fb"
+      }
+    ],
+    "what_happened": "Recovered 1 reachable Git commit(s) at the observed tip; exact source references retained. Installation is not a release or integration claim."
+  },
+  "authority_reference": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only; verified owner-triggered GitHub Actions run 52370987985/1",
+  "authorization": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only",
+  "before": {
+    "name": "main",
+    "presence": "present",
+    "tip": "b5abb641336530ffe4e62833374e6007025021fb"
+  },
+  "before_context": null,
+  "branch_id": "br_97dee437921b4b45a9fdcbada71b3c17",
+  "evidence": [
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-28T19:42:16.890392+00:00",
+      "reference": "https://github.com/vixttha/PC-Brain/commit/b5abb641336530ffe4e62833374e6007025021fb",
+      "revision": "b5abb641336530ffe4e62833374e6007025021fb",
+      "source": "GitHub"
+    }
+  ],
+  "expected_head": "3c3b64650e3ef9073a8314ba41fbe13557c001ff",
+  "id": "evt_578b01f26bce473590b5c86675004f24",
+  "kind": "context",
+  "observation_id": "obs_1dbeac2c5de04ddab30f4a41c6149347",
+  "occurred_at": null,
+  "previous_context_id": null,
+  "reason": "Record revision-bound historical source and continuation; do not backdate observations.",
+  "recorded_at": "2026-12-28T19:42:16.890392+00:00",
+  "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
+  "schema_version": 1
+}

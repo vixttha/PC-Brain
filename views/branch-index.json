@@ -64,7 +64,7 @@
       "observation_recorded_at": "2026-12-28T19:41:36.666436+00:00",
       "observation_source": "github:rest",
       "observed_activity": {
-        "age_seconds": 55,
+        "age_seconds": 58,
         "committed_at": "2026-12-28T19:41:21Z",
         "observation_id": "obs_1dbeac2c5de04ddab30f4a41c6149347",
         "source": "github:rest",
@@ -320,7 +320,7 @@
       "observation_recorded_at": "2026-12-28T19:41:36.666436+00:00",
       "observation_source": "github:rest",
       "observed_activity": {
-        "age_seconds": 3537,
+        "age_seconds": 3540,
         "committed_at": "2026-12-28T18:43:19Z",
         "observation_id": "obs_1dbeac2c5de04ddab30f4a41c6149347",
         "source": "github:rest",
@@ -576,7 +576,7 @@
       "observation_recorded_at": "2026-12-28T19:41:36.666436+00:00",
       "observation_source": "github:rest",
       "observed_activity": {
-        "age_seconds": 3271,
+        "age_seconds": 3274,
         "committed_at": "2026-12-28T18:47:45Z",
         "observation_id": "obs_1dbeac2c5de04ddab30f4a41c6149347",
         "source": "github:rest",
@@ -832,7 +832,7 @@
       "observation_recorded_at": "2026-12-28T19:41:36.666436+00:00",
       "observation_source": "github:rest",
       "observed_activity": {
-        "age_seconds": 3551,
+        "age_seconds": 3554,
         "committed_at": "2026-12-28T18:43:05Z",
         "observation_id": "obs_1dbeac2c5de04ddab30f4a41c6149347",
         "source": "github:rest",
@@ -865,7 +865,26 @@
       "bound_default_name": true,
       "classification_provenance": "decision_recorded_not_authenticated",
       "completion": "Unknown",
-      "context_status": "not_recorded",
+      "context": {
+        "data": {
+          "description": "PC-Brain primary product and release coordination branch; no release inferred.",
+          "next_context": "Read the pinned branch source and current owner-authorized task before changing it.",
+          "pull_requests": [],
+          "relationships": [],
+          "remaining": "Future work requires an explicitly authorized revision-bound scope. No unsupported dependency, release or completion claim.",
+          "source_references": [
+            {
+              "path": null,
+              "reference": "https://github.com/vixttha/PC-Brain/commit/b5abb641336530ffe4e62833374e6007025021fb",
+              "revision": "b5abb641336530ffe4e62833374e6007025021fb"
+            }
+          ],
+          "what_happened": "Recovered 1 reachable Git commit(s) at the observed tip; exact source references retained. Installation is not a release or integration claim."
+        },
+        "event_id": "evt_578b01f26bce473590b5c86675004f24",
+        "revision": "b5abb641336530ffe4e62833374e6007025021fb"
+      },
+      "context_status": "recorded_current_revision",
       "current_presence": "present",
       "default_branch": true,
       "disposition": "Active",
@@ -975,6 +994,77 @@
           "path": "history/events/evt_5489edca24f44bfd8a5c4d3a6e199c4d.json",
           "recorded_at": "2026-12-28T19:42:13.703117+00:00",
           "source": "github:rest"
+        },
+        {
+          "after": {
+            "name": "main",
+            "presence": "present",
+            "tip": "b5abb641336530ffe4e62833374e6007025021fb"
+          },
+          "before": {
+            "name": "main",
+            "presence": "present",
+            "tip": "b5abb641336530ffe4e62833374e6007025021fb"
+          },
+          "chronology": "occurrence_unavailable",
+          "context_decision": {
+            "actor": "vixttha",
+            "after": {
+              "name": "main",
+              "presence": "present",
+              "tip": "b5abb641336530ffe4e62833374e6007025021fb"
+            },
+            "after_context": {
+              "description": "PC-Brain primary product and release coordination branch; no release inferred.",
+              "next_context": "Read the pinned branch source and current owner-authorized task before changing it.",
+              "pull_requests": [],
+              "relationships": [],
+              "remaining": "Future work requires an explicitly authorized revision-bound scope. No unsupported dependency, release or completion claim.",
+              "source_references": [
+                {
+                  "path": null,
+                  "reference": "https://github.com/vixttha/PC-Brain/commit/b5abb641336530ffe4e62833374e6007025021fb",
+                  "revision": "b5abb641336530ffe4e62833374e6007025021fb"
+                }
+              ],
+              "what_happened": "Recovered 1 reachable Git commit(s) at the observed tip; exact source references retained. Installation is not a release or integration claim."
+            },
+            "authority_reference": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only; verified owner-triggered GitHub Actions run 52370987985/1",
+            "authorization": "PCB-ARCH-001 Rev 1.0; owner-authorized population and verification only",
+            "before": {
+              "name": "main",
+              "presence": "present",
+              "tip": "b5abb641336530ffe4e62833374e6007025021fb"
+            },
+            "before_context": null,
+            "branch_id": "br_97dee437921b4b45a9fdcbada71b3c17",
+            "evidence": [
+              {
+                "kind": "host_evidence",
+                "recorded_at": "2026-12-28T19:42:16.890392+00:00",
+                "reference": "https://github.com/vixttha/PC-Brain/commit/b5abb641336530ffe4e62833374e6007025021fb",
+                "revision": "b5abb641336530ffe4e62833374e6007025021fb",
+                "source": "GitHub"
+              }
+            ],
+            "expected_head": "3c3b64650e3ef9073a8314ba41fbe13557c001ff",
+            "id": "evt_578b01f26bce473590b5c86675004f24",
+            "kind": "context",
+            "observation_id": "obs_1dbeac2c5de04ddab30f4a41c6149347",
+            "occurred_at": null,
+            "previous_context_id": null,
+            "reason": "Record revision-bound historical source and continuation; do not backdate observations.",
+            "recorded_at": "2026-12-28T19:42:16.890392+00:00",
+            "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
+            "schema_version": 1
+          },
+          "id": "evt_578b01f26bce473590b5c86675004f24",
+          "kind": "context",
+          "observation_path": "observations/runs/obs_1dbeac2c5de04ddab30f4a41c6149347.json",
+          "occurred_at": null,
+          "path": "history/events/evt_578b01f26bce473590b5c86675004f24.json",
+          "recorded_at": "2026-12-28T19:42:16.890392+00:00",
+          "source": "github:rest"
         }
       ],
       "id": "br_97dee437921b4b45a9fdcbada71b3c17",
@@ -990,7 +1080,7 @@
       "observation_recorded_at": "2026-12-28T19:41:36.666436+00:00",
       "observation_source": "github:rest",
       "observed_activity": {
-        "age_seconds": 39746,
+        "age_seconds": 39749,
         "committed_at": "2026-12-28T08:39:50Z",
         "observation_id": "obs_1dbeac2c5de04ddab30f4a41c6149347",
         "source": "github:rest",
@@ -1267,7 +1357,7 @@
       "observation_recorded_at": "2026-12-28T19:41:36.666436+00:00",
       "observation_source": "github:rest",
       "observed_activity": {
-        "age_seconds": 4050,
+        "age_seconds": 4053,
         "committed_at": "2026-12-28T18:34:46Z",
         "observation_id": "obs_1dbeac2c5de04ddab30f4a41c6149347",
         "source": "github:rest",
@@ -1523,7 +1613,7 @@
       "observation_recorded_at": "2026-12-28T19:41:36.666436+00:00",
       "observation_source": "github:rest",
       "observed_activity": {
-        "age_seconds": 3249,
+        "age_seconds": 3252,
         "committed_at": "2026-12-28T18:48:07Z",
         "observation_id": "obs_1dbeac2c5de04ddab30f4a41c6149347",
         "source": "github:rest",
@@ -1779,7 +1869,7 @@
       "observation_recorded_at": "2026-12-28T19:41:36.666436+00:00",
       "observation_source": "github:rest",
       "observed_activity": {
-        "age_seconds": 3498,
+        "age_seconds": 3501,
         "committed_at": "2026-12-28T18:43:58Z",
         "observation_id": "obs_1dbeac2c5de04ddab30f4a41c6149347",
         "source": "github:rest",
@@ -1805,7 +1895,7 @@
       "tip": "e2dc22c39f7a78ec5a65320836b8f5fb9ec5f020"
     }
   ],
-  "canonical_digest": "d22c417b8fa095e41ecc3b3eb538e17bcc2849689ced73b002627eb04701ff2c",
+  "canonical_digest": "47bd1d965711902ca7c168afbd06f6d8db633eac8e00c5ce72f60f08f7cd4b24",
   "counts": {
     "absent": 0,
     "present": 8,
@@ -1814,11 +1904,11 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-28T19:42:16.890392+00:00",
+  "generated_at": "2026-12-28T19:42:19.374941+00:00",
   "installed_source_revision": "f4f288ecbce7af4741ee250a18e3374c7f5b548e",
   "investigation": {
-    "history_count": 22,
-    "latest_event_path": "history/events/evt_5489edca24f44bfd8a5c4d3a6e199c4d.json",
+    "history_count": 23,
+    "latest_event_path": "history/events/evt_578b01f26bce473590b5c86675004f24.json",
     "latest_receipt_path": "operations/receipts/op_dcd43c0f6bb44b828bed0bb91e9eb5bc.json",
     "latest_request_path": "operations/requests/op_d3ebe49260474294aa6183dd89cc4263.json",
     "pending": [
@@ -1897,7 +1987,7 @@
   },
   "repository": "vixttha/PC-Brain",
   "repository_id": "repo_1ae8049c9b694e22812fccb2628adff0",
-  "source_head": "3c3b64650e3ef9073a8314ba41fbe13557c001ff",
+  "source_head": "b8fbdf5d3465e5a23b5fd126775070a6e7f373b2",
   "stale_after_seconds": 604800,
   "view_version": 1
 }
